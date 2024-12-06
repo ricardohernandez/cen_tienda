@@ -1,0 +1,8 @@
+.ast-separate-container .ast-article-post, .ast-separate-container .ast-article-single, .ast-separate-container .ast-author-box, .ast-separate-container .ast-404-layout-1, .ast-separate-container .no-results{
+    padding:0px!important;
+    background-color: red;
+}
+
+.ast-separate-container .ast-article-post, .ast-separate-container .ast-article-single, .ast-separate-container .comment-respond {
+    padding:0px!important;
+}
