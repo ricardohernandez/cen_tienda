@@ -78,6 +78,7 @@ class Importer extends AjaxBase {
 		$this->init_ajax_events( $ajax_events );
 
 		add_action( 'admin_footer', array( $this, 'json_importer_popup_wrapper' ) );
+		add_action( 'wp_ajax_cartflows_install_plugin', 'wp_ajax_install_plugin' );
 	}
 
 	/**
@@ -471,7 +472,7 @@ class Importer extends AjaxBase {
 	/**
 	 * Activate theme
 	 *
-	 * @since x.x.x
+	 * @since 2.0.12
 	 * @return void
 	 */
 	public function activate_theme() {
@@ -580,11 +581,11 @@ class Importer extends AjaxBase {
 						'type'  => 'landing',
 					),
 					'order-form'         => array(
-						'title' => __( 'Checkout (Woo)', 'cartflows' ),
+						'title' => __( 'Checkout', 'cartflows' ),
 						'type'  => 'checkout',
 					),
 					'order-confirmation' => array(
-						'title' => __( 'Thank You (Woo)', 'cartflows' ),
+						'title' => __( 'Thank You', 'cartflows' ),
 						'type'  => 'thankyou',
 					),
 				);
@@ -643,6 +644,12 @@ class Importer extends AjaxBase {
 		}
 
 		update_post_meta( $flow_id, 'wcf-steps', $flow_steps );
+
+		// Checking the default page builder setting and updates the instant checkout status accordingly.
+		$page_builder = \Cartflows_Helper::get_common_setting( 'default_page_builder' );
+		if ( 'bricks-builder' === $page_builder ) {
+			update_post_meta( $flow_id, 'instant-layout-style', 'yes' );
+		}
 
 		/**
 		 * Redirect to the new flow edit screen
@@ -816,6 +823,13 @@ class Importer extends AjaxBase {
 
 		// Set the flag as false once the template import is complete.
 		\CartFlows_Batch_Process::set_is_wcf_template_import( false );
+
+		// Check if the user has imported their first flow.
+		$first_flow_imported = get_option( 'wcf_first_flow_imported', false );
+
+		if ( ! $first_flow_imported ) {
+			update_option( 'wcf_first_flow_imported', true );
+		}
 
 		wcf()->logger->import_log( 'COMPLETE! Importing Flow' );
 

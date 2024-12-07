@@ -2,80 +2,150 @@
 
 namespace Transbank\WooCommerce\WebpayRest\Controllers;
 
+use Transbank\WooCommerce\WebpayRest\Helpers\ErrorUtil;
 use Transbank\WooCommerce\WebpayRest\Helpers\TbkFactory;
 use Transbank\WooCommerce\WebpayRest\Models\Transaction;
 use Transbank\WooCommerce\WebpayRest\Helpers\TbkResponseUtil;
 
 class TransactionStatusController
 {
+    const HTTP_OK = 200;
+    const HTTP_UNPROCESSABLE_ENTITY = 422;
+    const NO_TRANSACTION_ERROR_MESSAGE = 'No hay transacciones webpay aprobadas para esta orden';
+    const BUY_ORDER_MISMATCH_ERROR_MESSAGE = 'El buy_order enviado y el buy_order de la transacción no coinciden';
+    const TOKEN_MISMATCH_ERROR_MESSAGE = 'El token enviado y el token de la transacción no coinciden';
 
+    /**
+     * Log instance.
+     * @var \Transbank\Plugin\Helpers\PluginLogger
+     */
+    private $logger;
 
-    public static function getStatus()
+    /**
+     * Controller for status requests.
+     */
+    public function __construct()
     {
+        $this->logger = TbkFactory::createLogger();
+    }
+
+    public function getStatus(): void
+    {
+        $response = [
+            'body' => [
+                'message' => ErrorUtil::DEFAULT_STATUS_ERROR_MESSAGE
+            ]
+        ];
+
+        $this->logger->logInfo('Obteniendo estado de la transacción.');
+
         // Check for nonce security
         $nonce = sanitize_text_field($_POST['nonce']);
 
         if (!wp_verify_nonce($nonce, 'my-ajax-nonce')) {
+            $this->logger->logError($response['body']['message']);
+            wp_send_json($response['body'], self::HTTP_UNPROCESSABLE_ENTITY);
             return;
         }
 
-        $orderId = filter_input(INPUT_POST, 'order_id', FILTER_SANITIZE_NUMBER_INT);
-        $buyOrder = filter_input(INPUT_POST, 'buy_order', FILTER_SANITIZE_STRING);
-        $token = filter_input(INPUT_POST, 'token', FILTER_SANITIZE_STRING);
+        $orderId = $this->getSecureInputValue('order_id');
+        $buyOrder = $this->getSecureInputValue('buy_order');
+        $token = $this->getSecureInputValue('token');
 
-        $transaction = Transaction::getApprovedByOrderId($orderId);
-        if (!$transaction) {
-            wp_send_json([
-                'message' => 'No hay transacciones webpay aprobadas para esta orden',
-            ], 401);
-        }
+        $requestMethod = $_SERVER['REQUEST_METHOD'];
+        $params = ['orderId' => $orderId, 'buyOrder' => $buyOrder, 'token' => $token];
 
-        if ($transaction->product == Transaction::PRODUCT_WEBPAY_ONECLICK) {
-            if ($transaction->buy_order !== $buyOrder) {
-                wp_send_json([
-                    'message' => 'El buy_order enviado y el buy_order de la transacción no coinciden',
-                ], 401);
-            }
-            $oneclickTransbankSdk = TbkFactory::createOneclickTransbankSdk();
-            $status = $oneclickTransbankSdk->status($orderId, $buyOrder);
-            $statusArray = json_decode(json_encode($status), true);
-            $firstDetail = json_decode(json_encode($status->getDetails()[0]), true);
-
-            $response = array_merge($statusArray, $firstDetail);
-            $formattedDate = TbkResponseUtil::transactionDateToLocalDate($status->getTransactionDate());
-            $response['transactionDate'] = $formattedDate;
-            unset($response['details']);
-            wp_send_json([
-                'product' => $transaction->product,
-                'status'  => $response,
-                'raw'     => $status,
-            ]);
-
-            return;
-        }
-
-        if ($transaction->token !== $token) {
-            wp_send_json([
-                'message' => 'El token enviado y el token de la transacción no coinciden',
-            ], 401);
-        }
+        $this->logger->logDebug("Request: method -> $requestMethod");
+        $this->logger->logDebug('Request: payload -> ' . json_encode($params));
 
         try {
-            $webpayplusTransbankSdk = TbkFactory::createWebpayplusTransbankSdk();
-            $resp = $webpayplusTransbankSdk->status($transaction->order_id, $transaction->token);
-            $formattedDate = TbkResponseUtil::transactionDateToLocalDate($resp->getTransactionDate());
-            $modifiedResponse = clone $resp;
-            $modifiedResponse->setTransactionDate($formattedDate);
-            wp_send_json([
-                'product' => $transaction->product,
-                'status'  => $modifiedResponse,
-                'raw'     => $resp,
-            ]);
+            $transaction = Transaction::getApprovedByOrderId($orderId);
+
+            if (!$transaction) {
+                $response['body']['message'] = self::NO_TRANSACTION_ERROR_MESSAGE;
+                $response['body'] = self::NO_TRANSACTION_ERROR_MESSAGE;
+                wp_send_json($response['body'], self::HTTP_UNPROCESSABLE_ENTITY);
+                return;
+            }
+
+            $response = $this->handleGetStatus($transaction, $orderId, $buyOrder, $token);
+
+            wp_send_json($response['body'], $response['code']);
         } catch (\Exception $e) {
             wp_send_json([
                 'message' => $e->getMessage(),
             ], 422);
         }
     }
-}
 
+    private function handleGetStatus(object $transaction, string $orderId, string $buyOrder, string $token): array
+    {
+        if ($transaction->product == Transaction::PRODUCT_WEBPAY_ONECLICK) {
+            return $this->handleOneclickStatus($orderId, $buyOrder, $transaction->buy_order);
+        }
+
+        return $this->handleWebpayStatus($orderId, $token, $transaction->token);
+    }
+
+    private function handleOneclickStatus(
+        string $orderId,
+        string $requestBuyOrder,
+        string $transactionBuyOrder
+    ): array {
+        if ($transactionBuyOrder !== $requestBuyOrder) {
+            return [
+                'body' => [
+                    'message' => self::BUY_ORDER_MISMATCH_ERROR_MESSAGE
+                ],
+                'code' => self::HTTP_UNPROCESSABLE_ENTITY
+            ];
+        }
+
+        $statusResponse = $this->getStatusForOneclickTransaction($orderId, $transactionBuyOrder);
+
+        return [
+            'body' => TbkResponseUtil::getOneclickStatusFormattedResponse($statusResponse),
+            'code' => self::HTTP_OK
+        ];
+    }
+
+    private function handleWebpayStatus(
+        string $orderId,
+        string $requestToken,
+        string $transactionToken
+    ): array {
+        if ($transactionToken !== $requestToken) {
+            return [
+                'body' => [
+                    'message' => self::TOKEN_MISMATCH_ERROR_MESSAGE
+                ],
+                'code' => self::HTTP_UNPROCESSABLE_ENTITY
+            ];
+        }
+
+        $statusResponse = $this->getStatusForWebpayTransaction($orderId, $transactionToken);
+
+        return [
+            'body' => TbkResponseUtil::getWebpayStatusFormattedResponse($statusResponse),
+            'code' => self::HTTP_OK
+        ];
+    }
+
+    private function getStatusForWebpayTransaction(string $orderId, string $token)
+    {
+        $webpayTransbankSDK = TbkFactory::createWebpayplusTransbankSdk();
+        return $webpayTransbankSDK->status($orderId, $token);
+    }
+
+    private function getStatusForOneclickTransaction(string $orderId, string $buyOrder)
+    {
+        $oneclickTransbankSDK = TbkFactory::createOneclickTransbankSdk();
+        return $oneclickTransbankSDK->status($orderId, $buyOrder);
+    }
+
+    private function getSecureInputValue(string $varName): string
+    {
+        $tmpValue = filter_input(INPUT_POST, $varName, FILTER_DEFAULT);
+        return htmlspecialchars($tmpValue, ENT_QUOTES, 'UTF-8');
+    }
+}

@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Define Constants
  */
-define( 'ASTRA_THEME_VERSION', '4.8.5' );
+define( 'ASTRA_THEME_VERSION', '4.8.7' );
 define( 'ASTRA_THEME_SETTINGS', 'astra-settings' );
 define( 'ASTRA_THEME_DIR', trailingslashit( get_template_directory() ) );
 define( 'ASTRA_THEME_URI', trailingslashit( esc_url( get_template_directory_uri() ) ) );
@@ -75,6 +75,13 @@ require_once ASTRA_THEME_DIR . 'inc/dynamic-css/inline-on-mobile.php';
 require_once ASTRA_THEME_DIR . 'inc/dynamic-css/content-background.php';
 require_once ASTRA_THEME_DIR . 'inc/class-astra-dynamic-css.php';
 require_once ASTRA_THEME_DIR . 'inc/class-astra-global-palette.php';
+
+// Enable NPS Survey only if the starter templates version is < 4.3.7 or > 4.4.4 to prevent fatal error.
+if ( ! defined( 'ASTRA_SITES_VER' ) || version_compare( ASTRA_SITES_VER, '4.3.7', '<' ) || version_compare( ASTRA_SITES_VER, '4.4.4', '>' ) ) {
+	// NPS Survey Integration
+	require_once ASTRA_THEME_DIR . 'inc/lib/class-astra-nps-notice.php';
+	require_once ASTRA_THEME_DIR . 'inc/lib/class-astra-nps-survey.php';
+}
 
 /**
  * Custom template tags for this theme.
@@ -192,6 +199,7 @@ require_once ASTRA_THEME_DIR . 'inc/core/deprecated/deprecated-filters.php';
 require_once ASTRA_THEME_DIR . 'inc/core/deprecated/deprecated-hooks.php';
 require_once ASTRA_THEME_DIR . 'inc/core/deprecated/deprecated-functions.php';
 
+
 // Shortcode personalizado para productos no destacados y en stock
 function productos_no_destacados_en_stock_shortcode( $atts ) {
     $atts = shortcode_atts( array(
@@ -243,14 +251,14 @@ function productos_no_destacados_en_stock_shortcode( $atts ) {
 add_shortcode( 'productos_no_destacados', 'productos_no_destacados_en_stock_shortcode' );
 
 
-add_filter( 'woocommerce_product_single_add_to_cart_text', 'cambiar_texto_add_to_cart' ); // Para la página de producto
-add_filter( 'woocommerce_product_add_to_cart_text', 'cambiar_texto_add_to_cart' ); // Para los listados de productos
+/* add_filter( 'woocommerce_product_single_add_to_cart_text', 'cambiar_texto_add_to_cart' ); 
+add_filter( 'woocommerce_product_add_to_cart_text', 'cambiar_texto_add_to_cart' );  */
 
 
 
-function cambiar_texto_add_to_cart() {
+/* function cambiar_texto_add_to_cart() {
     return __( 'Añadir al carrito', 'woocommerce' );
-}
+} */
 
 
 function custom_admin_menu_style() {

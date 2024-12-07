@@ -187,7 +187,8 @@ class WC_Gateway_Transbank_Oneclick_Mall_REST extends WC_Payment_Gateway_CC
             $this->logger->logInfo('Suscripción autorizada correctamente para la orden #' . $renewalOrder->get_id());
         } catch (Throwable $ex) {
             $this->logger->logError("Error al procesar suscripción: " . $ex->getMessage());
-            $renewalOrder->add_order_note('Error al procesar suscripción, para más detalles revisar el archivo log.');
+            $logsUrl = admin_url('admin.php?page=transbank_webpay_plus_rest&tbk_tab=logs');
+            $this->setOrderAsFailed($renewalOrder, 'Error al procesar suscripción, para más detalles revisar el archivo de <a href=" ' . $logsUrl . '">logs</a>.');
         }
     }
 
@@ -395,6 +396,10 @@ class WC_Gateway_Transbank_Oneclick_Mall_REST extends WC_Payment_Gateway_CC
             $this->logger->logInfo('[Oneclick] Checkout: pagando con el token ID #' . $paymentTokenId);
             $paymentToken = $this->getWcPaymentToken($paymentTokenId);
             $amount = $this->getTotalAmountFromOrder($order);
+
+            if (!$this->validatePayerMatchesCardInscription($paymentToken)) {
+                throw new EcommerceException("Datos incorrectos para autorizar la transacción.");
+            }
 
             $authorizeResponse = $this->oneclickTransbankSdk->authorize(
                 $order->get_id(),
@@ -701,6 +706,22 @@ class WC_Gateway_Transbank_Oneclick_Mall_REST extends WC_Payment_Gateway_CC
     private function getTotalAmountFromOrder(WC_Order $order): int
     {
         return (int) number_format($order->get_total(), 0, ',', '');
+    }
+
+    /**
+     * Validate that the user paying for the order is the same as the one who registered the card.
+     *
+     * @param WC_Payment_Token_Oneclick $inscriptionData The card inscription data.
+     *
+     * @return bool True if the payer matches the card inscription, false otherwise.
+     */
+    private function validatePayerMatchesCardInscription(WC_Payment_Token_Oneclick $paymentToken): bool
+    {
+        $currentUser = wp_get_current_user();
+        $userId = $currentUser->id;
+        $inscriptionId = $paymentToken->get_userId();
+
+        return $userId == $inscriptionId;
     }
 
     public function getOneclickPaymentTokenClass()

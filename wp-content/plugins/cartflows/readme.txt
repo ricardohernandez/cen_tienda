@@ -2,8 +2,8 @@
 Contributors: sujaypawar, wpcrafter
 Tags: woocommerce, funnel builder, sales funnels, elementor, beaver builder
 Requires at least: 5.8
-Tested up to: 6.6
-Stable tag: 2.0.11
+Tested up to: 6.7
+Stable tag: 2.1.3
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -321,6 +321,37 @@ This includes, but is not limited to:
 5. Easily edit anything with your page builder.
 
 == Changelog ==
+= Version 2.1.3 - Tuesday, 19th November 2024 =
+* Improvement: Improved the UI of CartFlows in-plugin notices for better user experience.
+* Fix: Resolved an issue where the order summary price failed to update on mobile after adding an Order Bump.
+* Fix: Addressed a bug in the date filter that caused inaccuracies in analytics data.
+
+= Version 2.1.2 - Wednesday, 13th November 2024 =
+* Fix: Improved the display of express checkout block of Checkout Plugins - Stripe for WooCommerce for Instant Checkout layout.
+* Fix: The next-step button UI of Two Step Checkout layout was not getting displayed properly after latest release of Elementor.
+
+ = Version 2.1.1 - Wednesday, 13th November 2024 =
+* New: Added new options in Funnel's setting to allow configurable logo width and height settings, conditionally applied for block (FSE) themes.
+* Fix: Resolved an issue with logo display on Instant Checkout pages when using the Bricks theme.
+* Fix: Resolved issue with shipping methods not refreshing correctly on the checkout page.
+* Fix: Improved CSS for shipping error messages for better readability and consistent styling in RTL and standard templates.
+
+= Version 2.1.0 - Thursday, 7th November 2024 =
+* New: Instant Checkout & Thank You Layouts for distraction free and conversion focused checkout experience.
+* New: Introduced Bricks Builder integration to easily design and build CartFlows steps.
+* New: Added support for Dynamic Content Tags in CartFlows steps using Bricks Builder.
+* New: SureTriggers Integration for adding workflows for each steps if required.
+* New: Introduced native support for Pinterest Pixel to track activities on CartFlows Optin, Landing, Checkout, and Thank You pages.
+* New: Introduced native support for Snapchat Pixel to track activities on CartFlows Optin, Landing, Checkout, and Thank You pages.
+* Improvement: Enhanced user experience by moving the Shipping Methods section below the checkout fields.
+* Improvement: Enhanced slide-in content display consistency across different funnel steps and tabs.
+* Fix: Resolved the issue of knowledge base articles not being found when searching with lowercase terms.
+
+= Version 2.0.12 - Tuesday, 8th October 2024 =
+* New: Introduced native support for Google Ads to track activities on CartFlows Optin, Landing, Checkout, and Thank You pages.
+* Improvement: Users are now automatically redirected to the default editor if the selected builder plugin is missing.
+* Fix: Addressed an issue where the radio button field wasn't appearing in Optin Forms.
+* Fix: Fixed the loading issue with search functionality and pagination on the CartFlows funnel page (backend).
 
 = Version 2.0.11 - Monday, 16th September 2024 =
 * New: Introduced native support for TikTok Pixel to track activities on CartFlows Optin, Landing, Checkout, and Thank You pages.

@@ -1,0 +1,860 @@
+# Translation of Themes - Storefront in Afrikaans
+# This file is distributed under the same license as the Themes - Storefront package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-12-08 13:45:57+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: af_ZA\n"
+"Project-Id-Version: Themes - Storefront\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Storefront is the perfect theme for your next WooCommerce project. Designed and developed by WooCommerce Core developers, it features a bespoke integration with WooCommerce itself plus many of the most popular customer facing WooCommerce extensions. There are several layout & color options to personalise your shop, multiple widget regions, a responsive design and much more. Developers will love its lean and extensible codebase making it a joy to customize and extend. Looking for a WooCommerce theme? Look no further!"
+msgstr "Storefront is die perfekte tema vir jou volgende WooCommerce-projek. Dis ontwerp en ontwikkel deur WooCommerce-kern programeerders en pasgemaak vir integrasie met WooCommerce en vele van die mees gewildste klantgerigte WooCommerce-uitbreidings. Dit het verskeie uitleg- en kleuropsies om jou winkel mee te personaliseer, verskeie wiggiestreke, 'n reaktiewe ontwerp en baie meer. Programeerders sal ook mal wees oor die skraal en uitbreidbare kodebasis wat dit 'n plesier maak om verder te pasmaak en uitbrei. As jy vir 'n WooCommerce-tema soek, het jy dit gekry!"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Storefront"
+msgstr "Storefront"
+
+#: inc/woocommerce/class-storefront-woocommerce.php:226
+msgid "breadcrumbs"
+msgstr "broodkrummels"
+
+#: inc/nux/class-storefront-nux-admin-inbox-messages-customize.php:35
+msgid "Visit the Storefront settings page to start setup and customization of your shop."
+msgstr "Besoek die Storefront-instellingsbladsy om die opstelling en aanpassing van jou winkel te begin."
+
+#: inc/nux/class-storefront-nux-admin-inbox-messages-customize.php:34
+msgid "Design your store with Storefront 🎨"
+msgstr "Ontwerp jou winkel met Storefront 🎨"
+
+#: inc/nux/class-storefront-nux-admin.php:181
+msgid "Skip"
+msgstr "Hou verby"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:759
+msgid "Cart"
+msgstr "Waentjie"
+
+#. translators: conjunction of two alternative options user can choose (in
+#. missing plugin admin notice). Example: "Activate WooCommerce or learn more"
+#: inc/admin/class-storefront-plugin-install.php:115
+msgid "or"
+msgstr "of"
+
+#: inc/storefront-template-functions.php:144
+msgid "Built with Storefront"
+msgstr "Gebou met Storefront"
+
+#: inc/storefront-template-functions.php:144
+msgid "Storefront -  The perfect platform for your next WooCommerce project."
+msgstr "Storefront - Die perfekte platform vir jou volgende WooCommerce-projek."
+
+#. translators: conjunction of two alternative options user can choose (in
+#. missing plugin admin notice). Example: "Activate WooCommerce or learn more"
+#: inc/admin/class-storefront-plugin-install.php:116
+msgid "learn more"
+msgstr "vind meer uit"
+
+#: inc/class-storefront.php:207
+msgid "Huge"
+msgstr "Reusagtig"
+
+#: inc/class-storefront.php:202
+msgid "Large"
+msgstr "Groot"
+
+#: inc/class-storefront.php:197
+msgid "Medium"
+msgstr "Gemiddeld"
+
+#: inc/class-storefront.php:192
+msgid "Normal"
+msgstr "Normaal"
+
+#: inc/class-storefront.php:187
+msgid "Small"
+msgstr "Klein"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1082
+msgid "You can change this text by editing the \"Welcome\" page via the \"Pages\" menu in your dashboard."
+msgstr "Jy kan hierdie teks verander deur die \"Welkom\"-bladsy van die \"Bladsye\"-kieslys in jou kontroleskerm te wysig."
+
+#: inc/nux/class-storefront-nux-starter-content.php:1078
+msgid "This is your homepage which is what most visitors will see when they first visit your shop."
+msgstr "Dit is jou tuisblad wat die meeste besoekers sal sien wanneer hulle jou winkel die eerste keer besoek."
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/storefront-template-functions.php:523
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr "Wysig <span class=\"screen-reader-text\">%s</span>"
+
+#: inc/storefront-template-functions.php:561
+msgid "Tag:"
+msgid_plural "Tags:"
+msgstr[0] "Etiket:"
+msgstr[1] "Etikette:"
+
+#: inc/storefront-template-functions.php:555
+msgid "Category:"
+msgid_plural "Categories:"
+msgstr[0] "Kategorie:"
+msgstr[1] "Kategorieë:"
+
+#. translators: %s: post date
+#: inc/storefront-template-functions.php:468
+msgid "Posted on %s"
+msgstr "Gepubliseer op %s"
+
+#: inc/storefront-template-functions.php:474
+msgid "by"
+msgstr "deur"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:920
+msgid "Product Brands"
+msgstr "Produk Handelsmerke"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:903
+msgid "Shop by Brand"
+msgstr "Snuffel volgens handelsmerk"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:867
+msgid "You're viewing:"
+msgstr "Jy kyk na:"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:803
+msgid "More products"
+msgstr "Meer produkte"
+
+#: inc/storefront-template-functions.php:594
+msgid "Previous post:"
+msgstr "Vorige bydrae:"
+
+#: inc/storefront-template-functions.php:593
+msgid "Next post:"
+msgstr "Volgende bydrae:"
+
+#: inc/woocommerce/class-storefront-woocommerce-customizer.php:99
+msgid "Displays next and previous links on product pages. A product thumbnail is displayed with the title revealed on hover."
+msgstr "Vertoon volgende en vorige skakels op produkbladsye. 'n Produk-piekieprentjie word vertoon met die titel sigbaar wanneer die muiswyser daaroor sweef."
+
+#: inc/woocommerce/class-storefront-woocommerce-customizer.php:98
+msgid "Product Pagination"
+msgstr "Produkpaginering"
+
+#: inc/woocommerce/class-storefront-woocommerce-customizer.php:88
+msgid "A small content bar at the top of the browser window which includes relevant product information and an add-to-cart button. It slides into view once the standard add-to-cart button has scrolled out of view."
+msgstr "'n Klein inhoudbalk bo-aan die blaaiervenster wat relevante produkinligting en 'n voeg-by-die-waentjie-knoppie insluit. Dit gly in sig sodra die standaard voeg-by-die-mandjie-knoppie buite sig gerol het."
+
+#: inc/woocommerce/class-storefront-woocommerce-customizer.php:87
+msgid "Sticky Add-To-Cart"
+msgstr "Geplakte Voeg-by-die-mandjie"
+
+#: inc/woocommerce/class-storefront-woocommerce-customizer.php:60
+msgid "Product Page"
+msgstr "Produkblad"
+
+#: inc/customizer/class-storefront-customizer.php:342
+msgid "Hero text color"
+msgstr "Heldtekskleur"
+
+#: inc/customizer/class-storefront-customizer.php:311
+msgid "Hero heading color"
+msgstr "Heldopskrifkleur"
+
+#: inc/class-storefront.php:356
+msgid "Collapse child menu"
+msgstr "Vou die sub-lys in"
+
+#: inc/class-storefront.php:355
+msgid "Expand child menu"
+msgstr "Vou die sub-kieslys uit"
+
+#: inc/storefront-template-functions.php:142
+msgid "WooCommerce - The Best eCommerce Platform for WordPress"
+msgstr "WooCommerce - Die beste e-handelsplatform vir WordPress"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:126
+msgid "Organize your menus by adding Pages, Categories, Tags, and Custom Links."
+msgstr "Organiseer jou spyskaarte deur Bladsye, Kategorieë, Etikette en Pasgemaakte Skakels by te voeg."
+
+#: inc/nux/class-storefront-nux-guided-tour.php:125
+msgid "Customize your navigation menus"
+msgstr "Pasmaak jou navigasie-spyskaarte"
+
+#: inc/class-storefront.php:490
+msgid "Post Navigation"
+msgstr "Bydraenavigasie"
+
+#: comments.php:60
+msgid "Comment Navigation Below"
+msgstr "Kommentaarnavigasie Hieronder"
+
+#: comments.php:40
+msgid "Comment Navigation Above"
+msgstr "Kommentaarnavigasie Hierbo"
+
+#: comments.php:21
+msgid "Post Comments"
+msgstr "Bydrae Opmerkings"
+
+#: 404.php:39
+msgid "Promoted Products"
+msgstr "Uitgeligte Produkte"
+
+#: inc/admin/class-storefront-admin.php:191
+#: inc/admin/class-storefront-plugin-install.php:62
+msgid "Activated"
+msgstr "Geaktiveer"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:603
+msgid "Best Selling Products"
+msgstr "Topverkoper Produkte"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:548
+msgid "On Sale Products"
+msgstr "Op Verkope Produkte"
+
+#: inc/storefront-template-functions.php:310
+msgid "Edit this section"
+msgstr "Wysig hierdie afdeling"
+
+#: inc/nux/class-storefront-nux-starter-content.php:952
+msgid "Vneck Tshirt"
+msgstr "Vnek T-hemp"
+
+#: inc/nux/class-storefront-nux-starter-content.php:931
+msgid "Tshirt"
+msgstr "T-hemp"
+
+#: inc/nux/class-storefront-nux-starter-content.php:910
+msgid "Polo"
+msgstr "Polo"
+
+#: inc/nux/class-storefront-nux-starter-content.php:889
+msgid "Long Sleeve Tee"
+msgstr "Langmou T-hemp"
+
+#: inc/nux/class-storefront-nux-starter-content.php:867
+msgid "Hoodie"
+msgstr "Hoodie"
+
+#: inc/nux/class-storefront-nux-starter-content.php:846
+msgid "Hoodie with Zipper"
+msgstr "Hoodie met ritssluiting"
+
+#: inc/nux/class-storefront-nux-starter-content.php:824
+msgid "Hoodie with Pocket"
+msgstr "Hoodie met sakkie"
+
+#: inc/nux/class-storefront-nux-starter-content.php:803
+msgid "Hoodie with Logo"
+msgstr "Hoodie met logo"
+
+#: inc/nux/class-storefront-nux-starter-content.php:782
+msgid "Sunglasses"
+msgstr "Sonbril"
+
+#: inc/nux/class-storefront-nux-starter-content.php:760
+msgid "Cap"
+msgstr "Pet"
+
+#: inc/nux/class-storefront-nux-starter-content.php:738
+msgid "Belt"
+msgstr "Gordel"
+
+#: inc/nux/class-storefront-nux-starter-content.php:716
+msgid "Beanie"
+msgstr "Mussie"
+
+#: inc/nux/class-storefront-nux-starter-content.php:710
+msgid "Tshirts"
+msgstr "T-hemde"
+
+#: inc/nux/class-storefront-nux-starter-content.php:707
+msgid "Hoodies"
+msgstr "Hoodies"
+
+#: inc/nux/class-storefront-nux-starter-content.php:705
+#: inc/nux/class-storefront-nux-starter-content.php:708
+#: inc/nux/class-storefront-nux-starter-content.php:711
+msgid "A short category description"
+msgstr "'n Kort kategoriebeskrywing"
+
+#: inc/nux/class-storefront-nux-starter-content.php:704
+msgid "Accessories"
+msgstr "Bykomstighede"
+
+#: inc/nux/class-storefront-nux-starter-content.php:77
+msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
+msgstr "Dit is 'n bladsy met basiese kontakinligting soos 'n adres en telefoonnommer. Jy kan ook 'n kontakvorm byvoeg met 'n uitebreiding."
+
+#: inc/nux/class-storefront-nux-starter-content.php:76
+msgid "Contact"
+msgstr "Kontak"
+
+#: inc/nux/class-storefront-nux-starter-content.php:72
+msgid "You might be an artist who would like to introduce yourself and your work here or maybe you&rsquo;re a business with a mission to describe."
+msgstr "Dalk is jy 'n kunstenaar wat jouself en jou werk hier wil voorstel of dalk is jy 'n besigheid met 'n missie om te beskryf."
+
+#: inc/nux/class-storefront-nux-starter-content.php:71
+msgid "About"
+msgstr "Maak kennis"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1074
+msgid "Welcome"
+msgstr "Welkom"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:147
+msgid "Done"
+msgstr "Klaar"
+
+#. translators: 1: open <strong> tag, 2: close <strong> tag, 3: 'End Of Line'
+#. symbol
+#: inc/nux/class-storefront-nux-guided-tour.php:145
+msgid "All set! Remember to %1$ssave & publish%2$s your changes when you're done.%3$sYou can return to your dashboard by clicking the X in the top left corner."
+msgstr "Alles is reg! Onthou om jou veranderinge te %1$sstoor en publiseer%2$s wanneer jy klaar is.%3$sJy kan na jou kontroleskerm terugkeer deur op die X in die boonste linkerhoek te klik."
+
+#: inc/nux/class-storefront-nux-guided-tour.php:138
+msgid "Choose colors for your button backgrounds and text. Once again, brand colors are good choices here."
+msgstr "Kies kleure vir jou knoppie agtergronde en teks. Hier ook is handelsmerkkleure weereens 'n goeie keuse."
+
+#: inc/nux/class-storefront-nux-guided-tour.php:137
+msgid "Color your buttons"
+msgstr "Verkleur jou knoppie"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:132
+msgid "In the typography panel you can specify an accent color which will be applied to things like links and star ratings. We recommend using your brand color for this setting."
+msgstr "In die tipografiepaneel kan jy 'n aksentkleur spesifiseer wat op goed soos skakels en stergraderings toegepas sal word. Ons beveel aan om jou handelsmerkkleur vir hierdie instelling te gebruik."
+
+#: inc/nux/class-storefront-nux-guided-tour.php:131
+msgid "Choose your accent color"
+msgstr "Kies jou aksentkleur"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:119
+msgid "Open the Site Identity Panel, then click the 'Select Logo' button to upload your logo."
+msgstr "Maak die webwerfidentiteitspaneel oop en klik op die 'Kies Logo'-knoppie om jou logo op te laai."
+
+#. translators: %s: 'End Of Line' symbol
+#: inc/nux/class-storefront-nux-guided-tour.php:111
+msgid "Here you can control the overall look and feel of your store.%sTo get started, let's add your logo"
+msgstr "Hier kan jy die algehele voorkoms en gevoel van jou winkel beheer.%sKom ons begin deur jou logo by te voeg"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:109
+msgid "Welcome to the Customizer"
+msgstr "Welkom by die Pasmaker"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:91
+msgid "Skip this step"
+msgstr "Slaan die stap oor"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:89
+msgid "No thanks, skip the tour"
+msgstr "Nee dankie, slaan die toer oor"
+
+#: inc/nux/class-storefront-nux-admin-inbox-messages-customize.php:42
+#: inc/nux/class-storefront-nux-admin.php:180
+#: inc/nux/class-storefront-nux-guided-tour.php:112
+msgid "Let's go!"
+msgstr "Laat waai!"
+
+#: inc/nux/class-storefront-nux-admin.php:174
+msgid "Add example products"
+msgstr "Voeg voorbeeldprodukte by"
+
+#: inc/nux/class-storefront-nux-admin.php:164
+msgid "Create a homepage using Storefront's homepage template"
+msgstr "Skep 'n tuisblad met Storefront se tuisbladsjabloon"
+
+#: inc/nux/class-storefront-nux-admin.php:162
+msgid "Apply the Storefront homepage template"
+msgstr "Wend die Storefront tuisbladsjabloon aan"
+
+#: inc/nux/class-storefront-nux-admin.php:140
+msgid "You've set up WooCommerce, now it's time to give it some style! Let's get started by entering the Customizer and adding your logo."
+msgstr "Jy't klaar vir WooCommerce opgestel, nou is dit tyd om dit 'n bietjie styl te gee! Kom ons begin deur die Pasmaker op te bring en jou logo by te voeg."
+
+#: inc/nux/class-storefront-nux-admin.php:138
+msgid "Before you add your first product let's design your store. We'll add some example products for you. When you're ready let's get started by adding your logo."
+msgstr "Voordat jy jou eerste produk byvoeg, laat ons  jou winkel ontwerp. Ons sal 'n paar voorbeeldprodukte vir jou byvoeg. Wanneer jy gereed is dan voeg ons jou logo ook by."
+
+#: inc/nux/class-storefront-nux-admin.php:134
+msgid "Design your store 🎨"
+msgstr "Ontwerp jou winkel 🎨"
+
+#: inc/nux/class-storefront-nux-admin.php:130
+msgid "Activate WooCommerce"
+msgstr "Aktiveer WooCommerce"
+
+#: inc/nux/class-storefront-nux-admin.php:130
+msgid "WooCommerce activated"
+msgstr "WooCommerce is geaktiveer"
+
+#: inc/nux/class-storefront-nux-admin.php:129
+msgid "To enable eCommerce features you need to install the WooCommerce plugin."
+msgstr "Om e-handelkenmerke te aktiveer, moet jy die WooCommerce-uitbreiding installeer."
+
+#: inc/nux/class-storefront-nux-admin.php:128
+msgid "Thanks for installing Storefront, you rock! 🤘"
+msgstr "Dankie dat jy Storefront geïnstalleer het, jy's kief! 🤘"
+
+#. translators: 1: column number, 2: row number
+#: inc/class-storefront.php:281
+msgid "Widgets added here will appear in column %1$d of footer row %2$d."
+msgstr "Wiggies wat hier bygevoeg word sal in kolom %1$d van voetstrook ry %2$d verskyn."
+
+#. translators: 1: row number, 2: column number
+#: inc/class-storefront.php:278
+msgid "Footer Row %1$d - Column %2$d"
+msgstr "Voetstrook Ry %1$d - Kolom %2$d"
+
+#. translators: 1: column number
+#: inc/class-storefront.php:275
+msgid "Widgets added here will appear in column %1$d of the footer."
+msgstr "Wiggies wat hier bygevoeg word sal in kolom %1$d van die voetstrook verskyn."
+
+#. translators: 1: column number
+#: inc/class-storefront.php:272
+msgid "Footer Column %1$d"
+msgstr "Voetstrookkolom %1$d"
+
+#: inc/admin/class-storefront-admin.php:224
+msgid "Learn more"
+msgstr "Vind meer uit"
+
+#: inc/admin/class-storefront-admin.php:217
+#: inc/admin/class-storefront-plugin-install.php:96
+msgid "Install now"
+msgstr "Installeer dit nou"
+
+#: inc/admin/class-storefront-admin.php:153
+msgid "Check 'em out"
+msgstr "Kyk na hulle"
+
+#: inc/admin/class-storefront-admin.php:149
+msgid "Of course they are all fully compatible with each Storefront extension."
+msgstr "Natuurlik is hulle almal ten volle versoenbaar met elke Storefront-uitbreiding."
+
+#: inc/admin/class-storefront-admin.php:145
+msgid "Each has been designed to serve a different industry - from fashion to food."
+msgstr "Elkeen is ontwerp om 'n ander industrie te dien - van mode tot kos."
+
+#: inc/admin/class-storefront-admin.php:141
+msgid "Quickly and easily transform your shops appearance with Storefront child themes."
+msgstr "Verander jou winkel se voorkoms vinnig en maklik met Storefront-sub-temas."
+
+#: inc/admin/class-storefront-admin.php:137
+msgid "Alternate designs"
+msgstr "Alternatiewe ontwerpe"
+
+#: inc/admin/class-storefront-admin.php:133
+msgid "Read more and purchase"
+msgstr "Lees meer en koop"
+
+#: inc/admin/class-storefront-admin.php:128
+msgid "Make it yours without touching code with the Storefront Extensions bundle. Express yourself, optimize conversions, delight customers."
+msgstr "Maak dit joune sonder om aan kode hoef te raak met die Storefront-uitbreidingsbundel. Druk jouself uit, optimeer omskakelings, verheug jou klante."
+
+#: inc/admin/class-storefront-admin.php:124
+msgid "All the tools you'll need to define your style and customize Storefront."
+msgstr "Al die gereedskap wat jy nodig het om jou styl te definieer en Storefront aan te pas."
+
+#: inc/admin/class-storefront-admin.php:118
+msgid "Storefront Extensions Bundle"
+msgstr "Storefront-uitbreidingsbundel"
+
+#: inc/admin/class-storefront-admin.php:107
+msgid "Hello! You might be interested in the following Storefront extensions and designs."
+msgstr "Hallo! Jy mag dalk belangstel in die volgende Storefront-uitbreidings en -ontwerpe."
+
+#: inc/admin/class-storefront-admin.php:105
+msgid "One more thing... You might be interested in the following Storefront extensions and designs."
+msgstr "Nog 'n ding... Jy mag dalk belangstel in die volgende Storefront-uitbreidings en -ontwerpe."
+
+#. translators: 1: HTML, 2: HTML
+#: inc/admin/class-storefront-admin.php:104
+msgid "Setup complete %1$sYour Storefront adventure begins now 🚀%2$s "
+msgstr "Die opstelling is voltooi %1$sJou Strorefront-avontuur begin nou 🚀%2$s "
+
+#: inc/admin/class-storefront-admin.php:76
+msgid "Development blog"
+msgstr "Ontwikkelings-webjoernaal"
+
+#: inc/admin/class-storefront-admin.php:75
+msgid "Documentation"
+msgstr "Dokumentasie"
+
+#: inc/admin/class-storefront-admin.php:74
+msgid "Support"
+msgstr "Ondersteuning"
+
+#: inc/class-storefront.php:259
+msgid "Widgets added to this region will appear beneath the header and above the main content."
+msgstr "Wiggies wat bygevoeg word tot hierdie area, sal onder die hoofstrook verskyn en bo die hoofinhoud."
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:773
+msgid "My Account"
+msgstr "My rekening"
+
+#: 404.php:25 inc/woocommerce/storefront-woocommerce-template-functions.php:743
+msgid "Search"
+msgstr "Soek"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1049
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:582
+msgid "Best Sellers"
+msgstr "Beste verkoopers"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1037
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:470
+msgid "Fan Favorites"
+msgstr "Gunstelinge"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1108
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:414
+msgid "We Recommend"
+msgstr "Ons beveel aan"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1029
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:358
+msgid "New In"
+msgstr "Nuut"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1021
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:303
+msgid "Shop by Category"
+msgstr "Koop volgens kategorie"
+
+#: inc/storefront-template-functions.php:242
+msgid "Menu"
+msgstr "Kieslys"
+
+#: inc/class-storefront.php:257
+msgid "Below Header"
+msgstr "Onder hoofstrook"
+
+#. translators: %s: Storefront
+#: inc/customizer/class-storefront-customizer-control-more.php:36
+msgid "Enjoying %s?"
+msgstr "Geniet jy %s?"
+
+#. translators: %s: Automattic branding
+#: inc/admin/class-storefront-admin.php:162
+msgid "An %s project"
+msgstr "'n %s projek"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:667
+msgid "New In Store"
+msgstr "Nuut in winkel"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:654
+msgid "On Sale Now"
+msgstr "Nou op afslag"
+
+#: inc/storefront-template-functions.php:580
+msgctxt "Previous post"
+msgid "Previous"
+msgstr "Vorige"
+
+#: inc/storefront-template-functions.php:579
+msgctxt "Next post"
+msgid "Next"
+msgstr "Volgende"
+
+#: inc/customizer/class-storefront-customizer.php:357
+msgid "Header background image"
+msgstr "Hoof agtergrond foto"
+
+#: 404.php:60 404.php:62
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:491
+msgid "Popular Products"
+msgstr "Populêre produkte"
+
+#: 404.php:22
+msgid "Nothing was found at this location. Try searching, or check out the links below."
+msgstr "Niks was hier gevind nie. Probeer soek of kyk deur die skakels hier onder. "
+
+#. Template Name of the theme
+#: inc/nux/class-storefront-nux-starter-content.php:66
+msgid "Homepage"
+msgstr "Voorblad"
+
+#. Template Name of the theme
+msgid "Full width"
+msgstr "Volle wydte"
+
+#. translators: %s: search term
+#: search.php:19
+msgid "Search Results for: %s"
+msgstr "Soek resultate vir: %s"
+
+#. translators: %d: number of items in cart
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:93
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d item"
+msgstr[1] "%d items"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:91
+msgid "View your shopping cart"
+msgstr "Kyk na jou inkopie-mandjie"
+
+#: inc/nux/class-storefront-nux-starter-content.php:1043
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:526
+msgid "On Sale"
+msgstr "Op afslag"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:436
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:641
+msgid "Featured Products"
+msgstr "Gewilde produkte"
+
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:379
+msgid "Recent Products"
+msgstr "Onlangse produkte"
+
+#: 404.php:45 404.php:47
+#: inc/woocommerce/storefront-woocommerce-template-functions.php:324
+msgid "Product Categories"
+msgstr "Produkte kategorië"
+
+#: inc/nux/class-storefront-nux-guided-tour.php:83
+msgid "Next"
+msgstr "Volgende"
+
+#: inc/storefront-template-functions.php:483
+msgid "% Comments"
+msgstr "% Opmerkings"
+
+#: inc/storefront-template-functions.php:483
+msgid "1 Comment"
+msgstr "1 Kommentaar"
+
+#: inc/storefront-template-functions.php:483
+msgid "Leave a comment"
+msgstr "Maak 'n opmerking"
+
+#. translators: used between list items, there is a space after the comma
+#: inc/storefront-template-functions.php:546
+#: inc/storefront-template-functions.php:549
+msgid ", "
+msgstr ", "
+
+#. translators: %s: post title
+#: inc/storefront-template-functions.php:418
+msgid "Continue reading %s"
+msgstr "Lees voort %s"
+
+#: inc/storefront-template-functions.php:356
+#: inc/storefront-template-functions.php:427
+msgid "Pages:"
+msgstr "Bladsye:"
+
+#: inc/storefront-template-functions.php:298
+msgid "Skip to content"
+msgstr "Slaan oor na inhoud"
+
+#: inc/storefront-template-functions.php:297
+msgid "Skip to navigation"
+msgstr "Slaan oor na navigasie"
+
+#: inc/storefront-template-functions.php:273
+msgid "Secondary Navigation"
+msgstr "Sekondêre navigasie"
+
+#: inc/storefront-template-functions.php:241
+msgid "Primary Navigation"
+msgstr "Hoof navigasie"
+
+#: inc/storefront-template-functions.php:75
+msgid "Edit"
+msgstr "Wysig"
+
+#: inc/storefront-template-functions.php:48
+msgid "Your comment is awaiting moderation."
+msgstr "Jou aanmerking word na gesien."
+
+#: inc/class-storefront.php:251
+msgid "Sidebar"
+msgstr "Kantkolom"
+
+#: inc/class-storefront.php:97
+#: inc/nux/class-storefront-nux-starter-content.php:192
+msgid "Handheld Menu"
+msgstr "Draagbare kieslys"
+
+#: inc/class-storefront.php:96
+#: inc/nux/class-storefront-nux-starter-content.php:182
+msgid "Secondary Menu"
+msgstr "Sekondêre kieslys"
+
+#: inc/class-storefront.php:95
+#: inc/nux/class-storefront-nux-starter-content.php:162
+msgid "Primary Menu"
+msgstr "Hoof kieslys"
+
+#: inc/customizer/class-storefront-customizer.php:800
+msgid "Looking for more options?"
+msgstr "Opsoek na meer opsies?"
+
+#: inc/customizer/class-storefront-customizer.php:782
+msgid "More"
+msgstr "Nog"
+
+#: inc/customizer/class-storefront-customizer.php:761
+msgid "General Layout"
+msgstr "Algemene uitleg"
+
+#: inc/customizer/class-storefront-customizer.php:734
+msgid "Layout"
+msgstr "Uitleg"
+
+#: inc/customizer/class-storefront-customizer.php:720
+msgid "Alternate button text color"
+msgstr "Wissel knoppie se tekskleur"
+
+#: inc/customizer/class-storefront-customizer.php:689
+msgid "Alternate button background color"
+msgstr "Wissel agtergrond kleur van knoppie"
+
+#: inc/customizer/class-storefront-customizer.php:600
+msgid "Customize the look & feel of your website buttons."
+msgstr "Pasmaak die voorkoms en gevoel van jou webwerf-knoppies."
+
+#: inc/customizer/class-storefront-customizer.php:598
+msgid "Buttons"
+msgstr "Knoppies"
+
+#: inc/customizer/class-storefront-customizer.php:464
+msgid "Customize the look & feel of your website footer."
+msgstr "Pasmaak die voorkoms en gevoel van jou webwerf-knoppies."
+
+#: inc/customizer/class-storefront-customizer.php:462
+msgid "Footer"
+msgstr "Voetstrook"
+
+#: inc/customizer/class-storefront-customizer.php:448
+#: inc/customizer/class-storefront-customizer.php:584
+msgid "Link color"
+msgstr "Skakel kleur"
+
+#: inc/customizer/class-storefront-customizer.php:386
+#: inc/customizer/class-storefront-customizer.php:491
+#: inc/customizer/class-storefront-customizer.php:627
+msgid "Background color"
+msgstr "Agtergrond kleur"
+
+#: inc/customizer/class-storefront-customizer.php:218
+#: inc/customizer/class-storefront-customizer.php:522
+msgid "Heading color"
+msgstr "Hoofstrook kleur"
+
+#: inc/customizer/class-storefront-customizer.php:249
+#: inc/customizer/class-storefront-customizer.php:417
+#: inc/customizer/class-storefront-customizer.php:553
+#: inc/customizer/class-storefront-customizer.php:658
+msgid "Text color"
+msgstr "Teks kleur"
+
+#: inc/customizer/class-storefront-customizer.php:280
+msgid "Link / accent color"
+msgstr "Skakel / aksent kleur"
+
+#: inc/customizer/class-storefront-customizer.php:190
+msgid "Typography"
+msgstr "Tipografie"
+
+#: inc/customizer/class-storefront-customizer.php:134
+msgid "Header"
+msgstr "Kopstrook"
+
+#: inc/customizer/class-storefront-customizer.php:130
+msgid "Background"
+msgstr "Agtergrond"
+
+#. translators: 1: start <a> tag, 2: end <a> tag
+#: inc/customizer/class-storefront-customizer-control-more.php:43
+msgid "Why not leave us a review on %1$sWordPress.org%2$s?  We'd really appreciate it!"
+msgstr "Los asseblief vir ons 'n resensie op %1$sWordPress.org%2$s. Ons sal dit opreg waardeer!"
+
+#. translators: 1: Storefront, 2: start <a> tag, 3: Storefront, 4: end <a> tag
+#: inc/customizer/class-storefront-customizer-control-more.php:29
+msgid "There's a range of %1$s extensions available to put additional power in your hands. Check out the %2$s%3$s%4$s page in your dashboard for more information."
+msgstr "Daar's 'n reeks van %1$s uitbreidings beskikbaar wat bykomende krag in jou hande kan plaas. Kyk na die %2$s%3$s%4$s bladsy in jou kontroleskerm vir meer inligting."
+
+#: inc/nux/class-storefront-nux-guided-tour.php:118
+msgid "Add your logo"
+msgstr "Voeg jou logo by"
+
+#: inc/nux/class-storefront-nux-admin.php:130
+msgid "Install WooCommerce"
+msgstr "Installeer WooCommerce"
+
+#: inc/admin/class-storefront-admin.php:200
+#: inc/admin/class-storefront-plugin-install.php:75
+msgid "Activate"
+msgstr "Aktiveer"
+
+#: content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Dit lyk nie of ons het wat jy verwag het nie. Miskien kan jy daarvoor soek."
+
+#: content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Jammer, maar niks pas by jou soek terme nie. Probeer asseblief weer met ander sleutewoorde."
+
+#. translators: 1: URL
+#: content-none.php:23
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Gereed om jou eerste bydrae te publiseer? <a href=\"%1$s\">Spring hier weg</a>."
+
+#: content-none.php:14
+msgid "Nothing Found"
+msgstr "Niks was gevind nie"
+
+#: comments.php:72
+msgid "Comments are closed."
+msgstr "Aanmerkings is gesluit."
+
+#: comments.php:43 comments.php:63
+msgid "Newer Comments &rarr;"
+msgstr "Nuwer aanmerkings &rarr;"
+
+#: comments.php:42 comments.php:62
+msgid "&larr; Older Comments"
+msgstr "&larr; ouer aanmerkings"
+
+#: comments.php:41 comments.php:61
+msgid "Comment navigation"
+msgstr "Aanmerkings navigasie"
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:31
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s gedagte oor &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s gedagtes oor &ldquo;%2$s&rdquo;"
+
+#: 404.php:19
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oeps! Daardie bladsy kon nie gevind word nie."
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "Automattic"
+msgstr "Automattic"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://woocommerce.com/"
+msgstr "https://woocommerce.com/"
