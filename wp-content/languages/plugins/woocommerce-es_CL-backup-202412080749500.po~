@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-12-08 04:47+0000\n"
+"PO-Revision-Date: 2024-12-08 07:48+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -3992,6 +3992,13 @@ msgstr ""
 #: assets/client/blocks/checkout.js:13
 msgid "Add a note to your order"
 msgstr ""
+"Añade una nota a tu pedido.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: assets/client/blocks/wc-shipping-method-pickup-location.js:83
 msgid "Add a price for customers who choose local pickup"
@@ -19298,6 +19305,13 @@ msgstr ""
 #: assets/client/blocks/checkout.js:13
 msgid "Enter the billing address that matches your payment method."
 msgstr ""
+"Ingresa la dirección de facturación que coincida con tu método de pago.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: assets/client/blocks/checkout-blocks/billing-address-frontend.js:1
 #: assets/client/blocks/checkout.js:13
@@ -33727,10 +33741,12 @@ msgstr ""
 #: assets/client/blocks/product-collection-no-results.js:1
 msgid "No results found"
 msgstr ""
+"No se encontraron resultados\n"
 
 #: assets/client/blocks/product-template.js:1
 msgid "No results found."
 msgstr ""
+"No se encontraron resultados\n"
 
 #: assets/client/admin/components/index.js:2
 msgid "No results."
@@ -35981,6 +35997,13 @@ msgstr "Pedido enviado."
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:19
 msgid "Order summary"
 msgstr ""
+"Resumen del pedido\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: src/Admin/API/Reports/Taxes/Controller.php:233
 #: assets/client/admin/chunks/analytics-report-taxes.js:1
@@ -37281,7 +37304,7 @@ msgstr ""
 #: assets/client/blocks/checkout-blocks/payment-frontend.js:1
 #: assets/client/blocks/checkout.js:28
 msgid "Payment options"
-msgstr ""
+msgstr "Opciones de pago"
 
 #. translators: %s: pending reason.
 #. translators: 1: Pending reason
@@ -55571,6 +55594,7 @@ msgid ""
 "Toggle to display the total price of products in the shopping cart. If no "
 "products have been added, the price will not display."
 msgstr ""
+"No hay productos en el carrito.\n"
 
 #: assets/client/blocks/mini-cart.js:1
 msgid ""

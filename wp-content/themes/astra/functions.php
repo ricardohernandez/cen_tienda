@@ -252,6 +252,14 @@ function cambiar_texto_add_to_cart() {
     return __( 'Añadir al carrito', 'woocommerce' );
 }
 
+add_filter( 'wc_empty_cart_message', 'cambiar_texto_continue_shopping' );
+
+function cambiar_texto_continue_shopping( $message ) {
+    return 'Seguir comprando.';
+}
+
+
+
 
 function custom_admin_menu_style() {
     echo '<style>

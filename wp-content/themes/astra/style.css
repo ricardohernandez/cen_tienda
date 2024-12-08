@@ -223,7 +223,14 @@ header.entry-header .entry-title{
 .menu-link{
     font-size: 16px!important;
 }
+.ast-separate-container .ast-article-single:not(.ast-related-post){
+    background:#F5F5F5;
+    padding:10px;
+}
 
+.ast-builder-menu{
+    margin-bottom: 10px!important;
+}
 .sub-menu li a{
     color:green!important;
  }
