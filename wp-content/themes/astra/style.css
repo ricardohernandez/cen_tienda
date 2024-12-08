@@ -71,6 +71,7 @@ Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE 
     --button-bgcolor: #6E30E8;
     --button-second-bgcolor: #94EBEB;
     --border-color: #94EBEB;
+    --bg-body :#F5F5F5;
 }
 .wc-block-components-sidebar-layout .wc-block-components-main {
     box-sizing: border-box;
@@ -80,6 +81,24 @@ Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE 
     padding-left: 30px;
 }
 
+.wc-block-components-sidebar{
+    padding-right: 20px;
+}
+
+.wc-block-components-sidebar{
+    margin-top: 0px!important;
+    padding-left: 2.2641509434%;
+    padding: 10px!important;;
+    width: 35%;
+}
+
+header.entry-header .entry-title{
+    font-size: 1.5rem;
+}
+
+.page .entry-header{
+    margin-bottom: 1em;
+}
 /* Estilo para los enlaces principales del menú */
 .main-header-menu .menu-link {
     color: var(--nav-color) !important; 
@@ -288,6 +307,9 @@ ul.products li.product .button:hover {
     }
 }
 
+.ast-separate-container{
+    background:var(--bg-body);
+}
 .titulo-ofertas-container {
     text-align: center; /* Centra todo el contenido horizontalmente */
     margin: 30px 0; /* Espaciado superior e inferior */
@@ -362,6 +384,60 @@ ul.products li.product .button:hover {
     border-radius: 15px;
     height: 20px!important;
     width: 20px!important;
+}
+
+.ast-separate-container .ast-woocommerce-container {
+    padding: .5em!important;
+}
+
+.woocommerce .woocommerce-ordering {
+    float: right;
+    margin-bottom: .5em;
+}
+.woocommerce-page ul.products li.product {
+    text-align: left;
+    margin-bottom: .5em;
+}
+
+.woocommerce-result-count{
+    font-size: 90%;
+}
+
+#ast-scroll-top {
+    font-size: 22px;
+}
+
+.ast-site-header-cart .widget_shopping_cart, .woocommerce .ast-site-header-cart .widget_shopping_cart {
+    width: 350px!important;
+   
+}
+
+.wc-block-components-sidebar{
+    background: #fff;
+    margin-left: 20px;
+}
+
+.wc-block-components-main{
+    background: #fff;
+
+}
+
+.site-header-below-section-center{
+    margin-bottom: -8px;
+}
+
+.wc-block-components-totals-shipping__change-address__link{
+    color:var(--text-color)!important;
+    font-size:90%!important;
+}
+
+.wc-block-cart-items__header th , .wc-block-cart__totals-title,.wc-block-cart__totals-title{
+    padding: 18px 16px 18px 0!important;
+    font-size: 18px!important;  ;
+}
+
+.wc-block-components-totals-shipping__change-address__link:hover{
+    background:none!important;
 }
 
 

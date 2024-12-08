@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-12-07 22:47+0000\n"
+"PO-Revision-Date: 2024-12-08 04:48+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -905,8 +905,8 @@ msgstr ""
 #: assets/client/blocks/product-button.js:2
 msgid "%d in cart"
 msgid_plural "%d in cart"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1$s en el carro"
+msgstr[1] "%1$s en el carro"
 
 #: assets/client/admin/chunks/0.js:1
 msgid "%d in stock"
@@ -3958,7 +3958,7 @@ msgstr ""
 #: assets/client/blocks/cart.js:21 assets/client/blocks/checkout.js:13
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:25
 msgid "Add a coupon"
-msgstr ""
+msgstr "Agregar cupón"
 
 #: assets/client/admin/components/index.js:2
 msgid "Add a filter"
@@ -3992,6 +3992,13 @@ msgstr ""
 #: assets/client/blocks/checkout.js:13
 msgid "Add a note to your order"
 msgstr ""
+"Añade una nota a tu pedido.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: assets/client/blocks/wc-shipping-method-pickup-location.js:83
 msgid "Add a price for customers who choose local pickup"
@@ -13261,7 +13268,7 @@ msgstr "La clave secreta de cliente no es válida."
 #: assets/client/blocks/checkout-blocks/contact-information-frontend.js:2
 #: assets/client/blocks/checkout.js:13
 msgid "Contact information"
-msgstr ""
+msgstr "Información de contacto"
 
 #: assets/client/admin/wp-admin-scripts/wc-addons-tour.js:1
 msgid "Contact support"
@@ -16060,7 +16067,7 @@ msgstr "Delimitador"
 #: assets/client/blocks/cart.js:33 assets/client/blocks/checkout.js:18
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:30
 msgid "Delivers to %s"
-msgstr ""
+msgstr "Enviar a %s"
 
 #: assets/client/blocks/cart.js:37
 #: assets/client/blocks/checkout-blocks/shipping-method-frontend.js:1
@@ -19221,7 +19228,7 @@ msgstr "Introduce el ID del adjunto o la URL a una imagen"
 #: assets/client/blocks/cart.js:21 assets/client/blocks/checkout.js:13
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:25
 msgid "Enter code"
-msgstr ""
+msgstr "Introducir código"
 
 #: assets/client/admin/components/index.js:2
 msgid "Enter key"
@@ -19286,6 +19293,13 @@ msgstr "Introduce la acción que activará esta webhook."
 #: assets/client/blocks/checkout.js:9
 msgid "Enter the address where you want your order delivered."
 msgstr ""
+"Ingresa la dirección donde deseas que se entregue tu pedido.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: assets/client/blocks/checkout-blocks/billing-address-frontend.js:1
 #: assets/client/blocks/checkout.js:13
@@ -27793,7 +27807,7 @@ msgstr ""
 #: assets/client/blocks/all-products.js:19
 #: assets/client/blocks/all-products.js:20
 msgid "Latest"
-msgstr "Ultimos"
+msgstr "Últimos"
 
 #: includes/rest-api/Controllers/Version2/class-wc-rest-system-status-v2-controller.php:391
 #: includes/rest-api/Controllers/Version2/class-wc-rest-system-status-v2-controller.php:434
@@ -37274,7 +37288,7 @@ msgstr ""
 #: assets/client/blocks/checkout-blocks/payment-frontend.js:1
 #: assets/client/blocks/checkout.js:28
 msgid "Payment options"
-msgstr ""
+msgstr "Opciones de pago"
 
 #. translators: %s: pending reason.
 #. translators: 1: Pending reason
@@ -46212,6 +46226,13 @@ msgstr[1] ""
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:30
 msgid "Shipping options"
 msgstr ""
+"Opciones de envío.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: assets/client/blocks/checkout-blocks/shipping-method-frontend.js:1
 #: assets/client/blocks/checkout-blocks/shipping-method-style.js:1
@@ -57678,6 +57699,13 @@ msgstr ""
 #: assets/client/blocks/checkout.js:9
 msgid "Use same address for billing"
 msgstr ""
+"Usar la misma dirección para la facturación.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: includes/admin/settings/views/html-admin-page-shipping-classes.php:20
 msgid ""
@@ -59330,6 +59358,14 @@ msgstr ""
 #: assets/client/blocks/checkout.js:13
 msgid "We'll use this email to send you details and updates about your order."
 msgstr ""
+"Usaremos este correo electrónico para enviarte detalles y actualizaciones "
+"sobre tu pedido.\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
+"\n"
 
 #: assets/client/admin/chunks/5771.js:1
 msgid ""
