@@ -99,6 +99,10 @@ header.entry-header .entry-title{
 .page .entry-header{
     margin-bottom: 1em;
 }
+
+.n2-section-smartslider{
+    margin-top: 10px!important;
+}
 /* Estilo para los enlaces principales del menú */
 .main-header-menu .menu-link {
     color: var(--nav-color) !important; 
@@ -107,6 +111,14 @@ header.entry-header .entry-title{
     border-radius: 8px !important; 
     text-decoration: none !important;
     transition: background-color 0.3s ease, color 0.3s ease !important;
+}
+
+.ast-header-search .ast-icon {
+    color:var(--nav-color);
+}
+
+.ast-header-search .search-field::placeholder, .ast-header-search {
+    color:var(--button-bgcolor);
 }
 
 /* Estilo para el enlace activo y al pasar el cursor en el menú principal */
@@ -148,6 +160,7 @@ header.entry-header .entry-title{
 .main-header-menu .sub-menu .current_page_item .menu-link {
 	padding:5px!important;
 	border-bottom-width: 0px!important;
+    
 }
 
 
@@ -175,7 +188,41 @@ header.entry-header .entry-title{
     padding: 20px !important;
 
 }
+.ast-single-product-payments legend{
+    padding:0px;
+}
+.ast-single-product-payments{
+    margin-top:50px;
+    padding:13px 0px 13px;
+}
 
+.ast-single-product-payments {
+    display: flex;
+    justify-content: flex-start; /* Alinea a la izquierda */
+    align-items: center; /* Alinea verticalmente si es necesario */
+}
+
+.related  h2{
+    font-size: 26px!important;
+}
+.ast-single-product-payments img {
+    margin-right: 10px; /* Espacio entre las imágenes */
+}
+
+.entry-summary{
+    background: #fff;
+    padding: 20px;
+}
+.woocommerce-js div.product .product_title{
+    font-size: 1.3rem!important;
+}
+
+.ast-single-product-payments legend{
+    text-align: left;
+}
+.menu-link{
+    font-size: 16px!important;
+}
 
 .sub-menu li a{
     color:green!important;
