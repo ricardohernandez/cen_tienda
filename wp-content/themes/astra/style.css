@@ -153,6 +153,8 @@ Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE 
 
 .ast-builder-menu-1 .menu-link, .ast-builder-menu-1 .inline-on-mobile{
     color:var(--text-color2)!important;
+    padding: 20px !important;
+
 }
 
 
@@ -324,9 +326,12 @@ ul.products li.product .button:hover {
 }
 
 .ast-builder-grid-row.ast-grid-center-col-layout-only{
-    margin-top: 10px;
+    margin-bottom: 3px;
 }
- 
+
+.n2-ss-slider {
+    margin-top: -20px!important;  
+}
 
 .elements-wrapper .layout-{
     background-color: red !important;
@@ -354,9 +359,9 @@ ul.products li.product .button:hover {
 }
 
 .splide__pagination button {
-    border-radius: 20px;
-    height: 25px!important;
-    width: 25px!important;
+    border-radius: 15px;
+    height: 20px!important;
+    width: 20px!important;
 }
 
 
@@ -381,4 +386,10 @@ ul.products li.product .button:hover {
 
 .ast-site-header-cart .widget_shopping_cart .buttons .checkout{
     color: var(--nav-color)!important;
+}
+
+.ast-builder-menu-1 .menu-item.current-menu-item > .menu-link{
+    color: var(--text-color);
+    background: var(--nav-color);
+    padding: 20px !important;
 }
