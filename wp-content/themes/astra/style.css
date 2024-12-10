@@ -274,7 +274,13 @@ ul.products li.product {
     }
 }
 
+.woocommerce-js .astra-cart-drawer .astra-cart-drawer-content .woocommerce-mini-cart__buttons .button:not(.checkout):not(.ast-continue-shopping), .ast-site-header-cart .widget_shopping_cart .buttons .button:not(.checkout), .ast-site-header-cart .ast-site-header-cart-data .ast-mini-cart-empty .woocommerce-mini-cart__buttons a.button{
+    color:#fff;
+}
 
+.woocommerce-products-header__title{
+    font-size: 1.5rem;  
+}
 
 /* Efecto hover */
 ul.products li.product:hover {

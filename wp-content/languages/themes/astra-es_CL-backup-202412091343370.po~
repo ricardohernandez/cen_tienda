@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2024-10-07T10:30:07+00:00\n"
-"PO-Revision-Date: 2024-12-06 18:53+0000\n"
+"PO-Revision-Date: 2024-12-09 13:28+0000\n"
 "X-Generator: Loco https://localise.biz/\n"
 "X-Domain: astra\n"
 "Language: es_CL\n"
@@ -556,7 +556,7 @@ msgstr ""
 
 #: inc/compatibility/woocommerce/woocommerce-common-functions.php:136
 msgid "Availability:"
-msgstr ""
+msgstr "Disponibilidad:"
 
 #: inc/customizer/configurations/builder/header/configs/account.php:141
 #: inc/customizer/configurations/builder/header/configs/account.php:171
@@ -1294,7 +1294,7 @@ msgstr ""
 #: inc/core/builder/class-astra-builder-helper.php:729
 #: inc/customizer/configurations/builder/header/configs/woo-cart.php:66
 msgid "Cart"
-msgstr ""
+msgstr "carro"
 
 #: inc/customizer/configurations/builder/header/configs/woo-cart.php:785
 msgid "Cart Button"
@@ -1303,7 +1303,7 @@ msgstr ""
 #: inc/compatibility/edd/customizer/sections/layout/class-astra-edd-archive-layout-configs.php:127
 #: inc/compatibility/woocommerce/customizer/sections/layout/class-astra-woo-shop-cart-layout-configs.php:55
 msgid "Cart Button Text"
-msgstr ""
+msgstr "carro"
 
 #: inc/customizer/configurations/builder/header/configs/woo-cart.php:172
 msgid "Cart Click"
@@ -1840,7 +1840,7 @@ msgstr ""
 
 #: inc/compatibility/woocommerce/class-astra-woocommerce.php:3474
 msgid "Continue Shopping"
-msgstr ""
+msgstr "Seguir comprando"
 
 #: inc/compatibility/woocommerce/customizer/sections/layout/class-astra-woo-shop-cart-layout-configs.php:129
 msgid "Convert more, earn more with extensive cart conversion features"
@@ -4311,7 +4311,7 @@ msgstr ""
 
 #: inc/compatibility/woocommerce/class-astra-woocommerce.php:3470
 msgid "No products in the cart."
-msgstr ""
+msgstr "No hay productos en el carrito."
 
 #: inc/customizer/extend-custom-controls/build/index.js:1
 #: inc/metabox/extend-metabox/build/index.js:1
@@ -6703,10 +6703,12 @@ msgstr ""
 #: inc/core/builder/class-astra-builder-helper.php:719
 msgid "Woo Cart"
 msgstr ""
+"Ver carrito\n"
 
 #: inc/customizer/configurations/builder/header/configs/woo-cart.php:549
 msgid "Woo Cart Icon Color"
 msgstr ""
+"Ver carrito\n"
 
 #: inc/customizer/configurations/builder/header/configs/account.php:48
 msgid "WooCommerce"
@@ -6714,7 +6716,7 @@ msgstr ""
 
 #: inc/customizer/configurations/builder/header/configs/woo-cart.php:601
 msgid "WooCommerce Cart"
-msgstr ""
+msgstr "Ver carrito"
 
 #: inc/compatibility/woocommerce/class-astra-woocommerce.php:3509
 msgctxt "WooCommerce Cart: Cart Button Text"

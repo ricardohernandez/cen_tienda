@@ -251,15 +251,7 @@ add_filter( 'woocommerce_product_add_to_cart_text', 'cambiar_texto_add_to_cart' 
 function cambiar_texto_add_to_cart() {
     return __( 'Añadir al carrito', 'woocommerce' );
 }
-
-add_filter( 'wc_empty_cart_message', 'cambiar_texto_continue_shopping' );
-
-function cambiar_texto_continue_shopping( $message ) {
-    return 'Seguir comprando.';
-}
-
-
-
+ 
 
 function custom_admin_menu_style() {
     echo '<style>
@@ -307,3 +299,19 @@ add_action('wp_enqueue_scripts', 'enqueue_custom_theme_style');
 
 add_action('admin_head', 'custom_admin_menu_style'); // Aplica el estilo en el área de administración
 add_action('customize_controls_print_styles', 'custom_admin_menu_style'); // Aplica el estilo en el personalizador
+
+
+function cambiar_texto_continue_shopping_on_hover() {
+    ?>
+    <script type="text/javascript">
+        jQuery(document).ready(function($) {
+            $(".ast-site-header-cart-li").hover(function() {
+                $(".ast-continue-shopping").text("Seguir comprando")
+            });
+        });
+    </script>
+    <?php
+}
+add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
+
+
