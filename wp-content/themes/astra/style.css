@@ -104,19 +104,35 @@ header.entry-header .entry-title{
     margin-top: 10px!important;
 }
 /* Estilo para los enlaces principales del menú */
-.main-header-menu .menu-link {
+#ast-hf-menu-2 .menu-link:not(.sub-menu .menu-link) {
     color: var(--nav-color) !important; 
-    padding: 12px 30px !important; 
-    margin: 0px 5px;
+    padding: 2px 30px !important; 
+    margin: 0px 5px;    margin-top: 10px!important;
     border-radius: 8px !important; 
     text-decoration: none !important;
     transition: background-color 0.3s ease, color 0.3s ease !important;
+}
+
+@media (min-width: 480px) {
+    .ast-cart-mobile-position-{
+        font-size: 16px;
+    }
+    
+}
+
+@media (max-width: 480px) {
+    .ast-cart-mobile-position-{
+        font-size: 12px;
+    }
 }
 
 .ast-header-search .ast-icon {
     color:var(--nav-color);
 }
 
+#menu-item-339 .menu-link{
+    margin-top: 5px;
+}
 .ast-header-search .search-field::placeholder, .ast-header-search {
     color:var(--button-bgcolor);
 }
