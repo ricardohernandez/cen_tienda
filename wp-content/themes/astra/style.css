@@ -72,6 +72,8 @@ Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE 
     --button-second-bgcolor: #94EBEB;
     --border-color: #94EBEB;
     --bg-body :#F5F5F5;
+    --bg-actions-button :#060097;
+    #
 }
 .wc-block-components-sidebar-layout .wc-block-components-main {
     box-sizing: border-box;
@@ -237,7 +239,7 @@ header.entry-header .entry-title{
     text-align: left;
 }
 .menu-link{
-    font-size: 16px!important;
+    font-size: 1rem!important;
 }
 .ast-separate-container .ast-article-single:not(.ast-related-post){
     background:#F5F5F5;
@@ -332,11 +334,11 @@ ul.products li.product .button {
     background-color: var(--button-bgcolor) !important;
     color: var(--nav-color) !important;
     border: none !important;
-    padding: 8px 12px !important;
+    padding: 8px 4px !important;
     border-radius: 4px !important;
     text-transform: uppercase !important;
 	text-decoration: none !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     font-weight: bold !important;
     margin-top: 10px !important;
     transition: background-color 0.3s ease !important;
@@ -346,6 +348,78 @@ ul.products li.product .button:hover {
     background-color: var(--nav-bgcolor) !important;
 }
 
+#secondary button{
+    font-size: .7rem;
+}
+
+.wp-block-heading{
+    font-size: .9rem;
+}
+
+.wpc-filters-section{
+    margin-bottom: 1em;
+}
+.wpc-posts-found{
+    display:none;
+}
+
+.widget-title{
+    font-size: .9rem;
+}
+
+#secondary input{
+    font-size: .7rem;
+}
+
+.wpc-filters-submit-button{
+    font-size: 12px;
+    padding: 2px;
+}
+.wpc-filters-reset-button{
+    font-size: 12px;
+    padding: 2px;
+}
+.wpc-filters-section{
+    margin-bottom: .5em;
+}
+
+.widget-title .wpc-filter-title{
+    margin-bottom: 1em;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.widget-title{
+    font-size: .9rem;
+    color:#1e293b;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 600;
+}
+
+.wc-block-components-price-slider__range-text{
+    margin: 10px 0; 
+}
+
+.wc-block-components-price-slider__actions button,.wpc-filters-submit-button{
+    background-color:var(--bg-actions-button);
+}
+
+.wpc-filters-submit-button{
+    background-color:var(--bg-actions-button)!important;
+}
+a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
+    padding: 0px 4px!important;   
+}
+
+
+.wpc-filter-chips-list li, body .wpc-filter-chips-list li.wpc-filter-chip, li.wpc-filter-chip{
+    font-size:.7rem!important;
+}
+.woocommerce-breadcrumb{
+    display:none;
+}
 .add_to_cart_inline .button{
     background-color: var(--button-bgcolor) !important;
     color: var(--nav-color) !important;
@@ -544,4 +618,50 @@ ul.products li.product .button:hover {
     color: var(--text-color);
     background: var(--nav-color);
     padding: 20px !important;
+}
+
+
+
+.woocommerce .content-area {
+    width: 75%; /* Ajusta el ancho de los productos (10 columnas) */
+    float: right; /* Mueve a la derecha */
+}
+
+.woocommerce .sidebar {
+    width: 25%; /* Ajusta el ancho del sidebar (2 columnas) */
+    float: left; /* Mueve a la izquierda */
+}
+
+.woocommerce .products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Cambia el número de columnas */
+    gap: 20px;
+}
+
+.wc-block-components-filter-reset-button{
+    padding:10px!important;
+    font-size:14px!important;
+    text-decoration: none!important;
+}
+
+.ast-woo-sidebar-widget{
+    background-color: #fff !important;
+    border-radius:8px!important;
+    /* border :1px solid #e0e0e0; */
+    padding:20px!important;
+}
+
+.wc-block-components-price-slider{
+    margin-bottom: 5px!important;
+}
+
+.wc-block-product-categories-list li a{
+    font-size:16px!important;
+}
+.wc-block-product-categories-list li ul li a{
+    font-size:13px!important;
+}
+
+.wc-block-product-categories-list-item-count{
+    font-size:13px!important;
 }

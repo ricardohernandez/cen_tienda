@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2024-10-07T10:30:07+00:00\n"
-"PO-Revision-Date: 2024-12-09 13:43+0000\n"
+"PO-Revision-Date: 2024-12-13 01:41+0000\n"
 "X-Generator: Loco https://localise.biz/\n"
 "X-Domain: astra\n"
 "Language: es_CL\n"
@@ -10831,7 +10831,7 @@ msgstr ""
 #: inc/customizer/extend-custom-controls/build/index.js:1
 #: inc/metabox/extend-metabox/build/index.js:1
 msgid "Reset"
-msgstr ""
+msgstr "Resetear"
 
 #: assets/svg/logo-svg-icons/icons-v6-2.php:5834
 msgid "Resolving"

@@ -252,6 +252,13 @@ function cambiar_texto_add_to_cart() {
     return __( 'Añadir al carrito', 'woocommerce' );
 }
  
+add_filter('gettext', function ($translated_text, $text, $domain) {
+    if ($text === 'Filters') { // Cambia 'Filters' por el texto exacto en inglés
+        return 'Filtros'; // Traducción en español
+    }
+    return $translated_text;
+}, 10, 3);
+
 
 function custom_admin_menu_style() {
     echo '<style>
