@@ -259,6 +259,13 @@ add_filter('gettext', function ($translated_text, $text, $domain) {
     return $translated_text;
 }, 10, 3);
 
+ 
+add_filter('gettext', function ($translated_text, $text, $domain) {
+    if ($text === 'Reset all') { // Cambia 'Filters' por el texto exacto en inglés
+        return 'Resetear'; // Traducción en español
+    }
+    return $translated_text;
+}, 10, 3);
 
 function custom_admin_menu_style() {
     echo '<style>
@@ -322,3 +329,4 @@ function cambiar_texto_continue_shopping_on_hover() {
 add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
 
 
+ 

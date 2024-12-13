@@ -253,6 +253,39 @@ header.entry-header .entry-title{
     color:green!important;
  }
 
+ @media (min-width: 922px) {
+    .ast-woo-shop-archive .site-content > .ast-container {
+        max-width: 1474px;
+    }
+}
+
+@media (min-width: 922px) {
+    #secondary {
+        width: 20%;
+    }
+}
+
+body.post-type-archive-product #primary {
+    width: 80%;
+}
+
+.wpc-inner-widget-chips-wrapper{
+    display: none;
+}
+
+.wpc-filter-chips-list{
+    margin-bottom: -5px !important;
+}
+
+.ast-filter-wrap{
+    margin-top: -16px;
+}
+@media (min-width: 993px) {
+    .ast-left-sidebar #secondary {
+        padding-right: 20px;
+    }
+}
+
 
 /* Contenedor de productos en tienda y shortcode */
 ul.products {
@@ -334,7 +367,9 @@ ul.products li.product .button {
     background-color: var(--button-bgcolor) !important;
     color: var(--nav-color) !important;
     border: none !important;
-    padding: 8px 4px !important;
+    text-align: center;
+    padding: 12px 4px !important;
+    width: 100%;
     border-radius: 4px !important;
     text-transform: uppercase !important;
 	text-decoration: none !important;
@@ -343,6 +378,14 @@ ul.products li.product .button {
     margin-top: 10px !important;
     transition: background-color 0.3s ease !important;
 }
+
+.button.product_type_simple.add_to_cart_button.ajax_add_to_cart:before {
+    font-family: "Font Awesome 5 Free"; /* Asegúrate de que Font Awesome esté cargado */
+    content: "\f07a"; /* Código del ícono del carrito */
+    margin-right: 8px;
+    font-weight: 900; /* Hace que el ícono sea sólido */
+}
+
 
 ul.products li.product .button:hover {
     background-color: var(--nav-bgcolor) !important;
