@@ -73,7 +73,8 @@ Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE 
     --border-color: #94EBEB;
     --bg-body :#F5F5F5;
     --bg-actions-button :#060097;
-    #
+    --price-color:#77a464;
+    
 }
 .wc-block-components-sidebar-layout .wc-block-components-main {
     box-sizing: border-box;
@@ -339,6 +340,11 @@ ul.products li.product:hover {
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15) !important;
 }
 
+.elements-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15) !important;
+}
+
 /* Imagen de producto */
 ul.products li.product .woocommerce-loop-product__link img {
     max-width: 100%;
@@ -350,16 +356,35 @@ ul.products li.product .woocommerce-loop-product__link img {
 /* Nombre del producto */
 ul.products li.product h2.woocommerce-loop-product__title {
     font-size: 16px !important;
-    color: #333 !important;
+    color: var(--text-color) !important;
     margin: 10px 0 5px !important;
     font-weight: 600 !important;
 }
 
 /* Precio del producto */
-ul.products li.product .price {
-    font-size: 14px !important;
+
+.wcps-items-title{
+    font-size: 16px !important;
+    color: var(--text-color) !important;
+    margin: 10px 0 5px !important;
+    font-weight: 600 !important;
+}
+.layout- .element-8{
+    color: var(--price-color) !important; /* Color personalizado */
+    font-weight: bold !important;
+    font-size: 16px !important;
+}
+.woocommerce-js ul.products li.product .price{
+    font-size: 16px !important;
     color: var(--bgcolor-bg) !important; /* Color personalizado */
     font-weight: bold !important;
+    margin-top:5px!important;
+}
+
+.woocommerce-Price-amount .amount{
+    color: var(--price-color) !important; /* Color personalizado */
+    font-weight: bold !important;
+    font-size: 16px !important;
 }
 
 /* Botón de añadir al carrito */
@@ -379,6 +404,7 @@ ul.products li.product .button {
     transition: background-color 0.3s ease !important;
 }
 
+
 .button.product_type_simple.add_to_cart_button.ajax_add_to_cart:before {
     font-family: "Font Awesome 5 Free"; /* Asegúrate de que Font Awesome esté cargado */
     content: "\f07a"; /* Código del ícono del carrito */
@@ -386,6 +412,12 @@ ul.products li.product .button {
     font-weight: 900; /* Hace que el ícono sea sólido */
 }
 
+.add_to_cart_inline .button{
+    width: 100%!important;
+    text-align: center!important;
+    background-color:#6E30E8!important;
+    font-size: 12px !important;
+}
 
 ul.products li.product .button:hover {
     background-color: var(--nav-bgcolor) !important;
@@ -471,9 +503,10 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     border-radius: 4px !important;
     text-transform: uppercase !important;
 	text-decoration: none !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     font-weight: bold !important;
     margin-top: 10px !important;
+    padding:12px 4px !important;;
     transition: background-color 0.3s ease !important;
 }
 .added_to_cart {
@@ -529,15 +562,18 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 
 .wps-slider img {
     width: 100%;  
-    height:350px!important;  
+    height:280px!important;  
     object-fit: cover;  
 }
 .wcps-container-399 .elements-wrapper img{
-    height: 300px!important;  
+    height: 280px!important;  
 }       
+.elements-wrapper{
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
 
 .elements-wrapper img{
-    height: 350px!important;  
+    height: 280px!important;  
 }
 
 .ast-builder-grid-row.ast-grid-center-col-layout-only{
@@ -596,6 +632,9 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     font-size: 90%;
 }
 
+.product.woocommerce.add_to_cart_inline a.button {
+    margin-left: 0px;
+}
 #ast-scroll-top {
     font-size: 22px;
 }
