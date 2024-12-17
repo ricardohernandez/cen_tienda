@@ -76,35 +76,94 @@ Licensed under MIT ( https://github.com/WPTT/webfont-loader/blob/master/LICENSE 
     --price-color:#77a464;
     
 }
-.wc-block-components-sidebar-layout .wc-block-components-main {
-    box-sizing: border-box;
-    margin: 0;
-    padding-right:4.5283018868%;
-    width: 60%!important;
-    padding-left: 30px;
-}
+
 
 .wc-block-components-sidebar{
     padding-right: 20px;
 }
 
-.wc-block-components-sidebar{
-    margin-top: 0px!important;
-    padding-left: 2.2641509434%;
-    padding: 10px!important;;
-    width: 35%;
+.wc-block-components-sidebar-layout .wc-block-components-main {
+    box-sizing: border-box;
+    margin: 0;
+    padding-right:4.5283018868%;
+    width: 60%;
+    padding-left: 30px;
 }
 
+.wc-block-components-sidebar{
+    background: #fff;
+}
+
+.wc-block-components-sidebar{
+    margin-top: 0px!important;
+    padding-left: 2%;
+  }
+
+@media (min-width: 480px) {
+    .wc-block-components-sidebar{
+        margin-top:20px;
+        margin-left:10px;
+        width:30%!important;
+    }
+    .ast-separate-container #primary{
+        padding: .5em 0!important;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .wc-block-components-sidebar{
+        width: 100%;
+     }
+    .wc-block-components-sidebar-layout .wc-block-components-main{
+        width: 100%;
+     }
+     .wc-block-components-sidebar{
+        margin-top:20px;
+      }
+    
+}
+
+@media (max-width: 921px) {
+    .ast-separate-container #primary, .ast-separate-container #secondary {
+        padding: .5em 0;
+    }
+}
+
+.is-small.wc-block-components-sidebar-layout .wc-block-components-main{
+    padding: 20px!important;
+}
+
+.is-small.wc-block-components-sidebar-layout .wc-block-components-sidebar{
+    padding: 20px!important;
+}
 header.entry-header .entry-title{
     font-size: 1.5rem;
 }
 
+.is-mobile.wc-block-components-sidebar-layout .wc-block-components-main{
+    padding:5px!important;
+}
 .page .entry-header{
-    margin-bottom: 1em;
+    margin-bottom: .2em;
+    margin-top: .2em;
+}
+.entry-title{
+    margin-bottom: .2em;
+}
+.n2-section-smartslider{
+   /*  margin-top: 10px!important; */
+}
+.is-large .wp-block-woocommerce-checkout-order-summary-block{
+    border:0!important;
 }
 
-.n2-section-smartslider{
-    margin-top: 10px!important;
+.wc-block-components-title.wc-block-components-title{
+    font-size: 1.15em!important;
+}
+
+.wp-block-woocommerce-cart{
+    margin-top: 15px!important;
 }
 /* Estilo para los enlaces principales del menú */
 #ast-hf-menu-2 .menu-link:not(.sub-menu .menu-link) {
@@ -116,19 +175,65 @@ header.entry-header .entry-title{
     transition: background-color 0.3s ease, color 0.3s ease !important;
 }
 
+.wp-block-woocommerce-checkout{
+    padding-top: 8px!important;
+}
 @media (min-width: 480px) {
-    .ast-cart-mobile-position-{
-        font-size: 16px;
+
+    .woocommerce-account .woocommerce-MyAccount-navigation {
+        float: left;
+        width: 20%;
+    }
+}
+
+@media (min-width: 480px) {
+    .woocommerce-account .woocommerce-MyAccount-content {
+        float: right;
+        width: 75%;
+        margin-left:5px;
     }
     
 }
 
+.woocommerce-MyAccount-navigation a{
+    font-size: .9rem;
+}
 @media (max-width: 480px) {
     .ast-cart-mobile-position-{
         font-size: 12px;
     }
 }
 
+.woocommerce-orders-table__cell-order-actions a{
+    font-size: .8rem!important;
+    padding: 5px!important;
+}
+
+.entry-content ul, .entry-content ol{
+        padding: revert;
+        margin: revert;
+        padding-left: 0px!important;
+    }
+
+.woocommerce-order-details__title{
+    font-size: 1.3rem!important;
+}
+
+.woocommerce-Address-title h2{
+    font-size: 1.3rem!important;
+}
+
+.woocommerce-Address-title a{
+    font-size: .9rem!important;
+}
+
+.my_account_orders{
+    background-color:#fff!important;
+}
+
+.woocommerce-column__title{
+    font-size: 1.3rem!important;
+}
 .ast-header-search .ast-icon {
     color:var(--nav-color);
 }
@@ -240,7 +345,7 @@ header.entry-header .entry-title{
     text-align: left;
 }
 .menu-link{
-    font-size: 1rem!important;
+    font-size: .8rem!important;
 }
 .ast-separate-container .ast-article-single:not(.ast-related-post){
     background:#F5F5F5;
@@ -256,7 +361,7 @@ header.entry-header .entry-title{
 
  @media (min-width: 922px) {
     .ast-woo-shop-archive .site-content > .ast-container {
-        max-width: 1474px;
+        max-width: 1574px;
     }
 }
 
@@ -266,9 +371,20 @@ header.entry-header .entry-title{
     }
 }
 
-body.post-type-archive-product #primary {
-    width: 80%;
+@media (max-width: 922px) {
+   
+    body.post-type-archive-product #primary {
+        width: 100%;
+    }
 }
+
+@media (min-width: 922px) {
+    #primary {
+        width: 100%;
+    }
+}
+
+
 
 .wpc-inner-widget-chips-wrapper{
     display: none;
@@ -279,7 +395,7 @@ body.post-type-archive-product #primary {
 }
 
 .ast-filter-wrap{
-    margin-top: -16px;
+    margin-top: -12px;
 }
 @media (min-width: 993px) {
     .ast-left-sidebar #secondary {
@@ -359,6 +475,7 @@ ul.products li.product h2.woocommerce-loop-product__title {
     color: var(--text-color) !important;
     margin: 10px 0 5px !important;
     font-weight: 600 !important;
+    text-decoration: underline;
 }
 
 /* Precio del producto */
@@ -376,11 +493,14 @@ ul.products li.product h2.woocommerce-loop-product__title {
 }
 .woocommerce-js ul.products li.product .price{
     font-size: 16px !important;
-    color: var(--bgcolor-bg) !important; /* Color personalizado */
+    color: var(--price-color) !important; /* Color personalizado */
     font-weight: bold !important;
     margin-top:5px!important;
 }
 
+.woocommerce div.product p.price{
+    color: var(--price-color) !important; /* Color personalizado */
+}
 .woocommerce-Price-amount .amount{
     color: var(--price-color) !important; /* Color personalizado */
     font-weight: bold !important;
@@ -629,9 +749,18 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 }
 
 .woocommerce-result-count{
-    font-size: 90%;
+    font-size: .8rem;
+}
+.orderby{
+    font-size: .8rem; 
+}
+.single .entry-header{
+    margin-bottom: .1rem!important;
 }
 
+.ast-breadcrumbs{
+    margin-top: 10px;
+}
 .product.woocommerce.add_to_cart_inline a.button {
     margin-left: 0px;
 }
@@ -644,10 +773,6 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
    
 }
 
-.wc-block-components-sidebar{
-    background: #fff;
-    margin-left: 20px;
-}
 
 .wc-block-components-main{
     background: #fff;

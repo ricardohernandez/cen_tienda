@@ -267,6 +267,29 @@ add_filter('gettext', function ($translated_text, $text, $domain) {
     return $translated_text;
 }, 10, 3);
 
+ 
+add_filter('gettext', function ($translated_text, $text, $domain) {
+    if ($text === 'search: ') { // Cambia 'Filters' por el texto exacto en inglés
+        return 'Busqueda: '; // Traducción en español
+    }
+    return $translated_text;
+}, 10, 3);
+
+add_filter('gettext', function ($translated_text, $text, $domain) {
+    if ($text === 'Clear search') { // Cambia 'Filters' por el texto exacto en inglés
+        return 'Borrar busqueda'; // Traducción en español
+    }
+    return $translated_text;
+}, 10, 3);
+
+add_filter('gettext', function ($translated_text, $text, $domain) {
+    if ($text === 'Remove') { // Cambia 'Filters' por el texto exacto en inglés
+        return 'Borrar'; // Traducción en español
+    }
+    return $translated_text;
+}, 10, 3);
+
+
 function custom_admin_menu_style() {
     echo '<style>
         /* Ajusta la altura del botón en el menú de personalización del admin */
