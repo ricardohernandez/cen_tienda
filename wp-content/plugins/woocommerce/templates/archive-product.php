@@ -37,6 +37,23 @@ do_action( 'woocommerce_before_main_content' );
  */
 do_action( 'woocommerce_shop_loop_header' );
 
+?>
+
+<!-- <div class="products-skeleton" style="display: none;">
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+    <div class="skeleton-product"></div>
+</div>
+
+<br><br> -->
+
+<?php
+
 if ( woocommerce_product_loop() ) {
 
 	/**
