@@ -353,3 +353,153 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
 
 
  
+
+function procesar_formulario_contacto() {
+    // Validar campos
+    $nombre = sanitize_text_field($_POST['nombre']);
+    $apellido = sanitize_text_field($_POST['apellido']);
+    $telefono = sanitize_text_field($_POST['telefono']);
+    $correo = sanitize_email($_POST['correo']);
+    $mensaje = sanitize_textarea_field($_POST['mensaje']);
+
+    if (!$nombre || !$correo || !$mensaje) {
+        wp_send_json_error(['message' => 'Todos los campos son obligatorios.']);
+    }
+
+    // Enviar correo
+    $to = get_option('admin_email');
+    $subject = "Nuevo mensaje de contacto de $nombre $apellido";
+    $body = "Nombre: $nombre $apellido\nTeléfono: $telefono\nCorreo: $correo\n\nMensaje:\n$mensaje";
+    $headers = array('Content-Type: text/plain; charset=UTF-8');
+
+    if (wp_mail($to, $subject, $body, $headers)) {
+        wp_send_json_success(['message' => 'Mensaje enviado con éxito.']);
+    } else {
+        wp_send_json_error(['message' => 'No se pudo enviar el mensaje. Inténtalo más tarde.']);
+    }
+}
+
+
+
+function mi_funcion_enqueue_scripts() {
+    wp_enqueue_script('jquery');
+    wp_enqueue_script('mi-ajax-script', get_template_directory_uri() . '/js/mi-ajax-script.js', array('jquery'), null, true);
+    
+    // Localizar el script y pasar el ajaxurl a JS
+    wp_localize_script('mi-ajax-script', 'mi_ajax_obj', array(
+        'ajaxurl' => admin_url('admin-ajax.php')
+    ));
+}
+add_action('wp_enqueue_scripts', 'mi_funcion_enqueue_scripts');
+
+
+function cargar_js_contacto() {
+    wp_enqueue_script(
+        'contacto-script',
+        get_template_directory_uri() . '/assets/js/contacto.js', // Ruta correcta del archivo
+        array('jquery'), // Dependencias
+        null, // Versión
+        true  // Cargar en el footer
+    );
+
+    // Pasar la variable `ajaxurl` a JavaScript
+    wp_localize_script('contacto-script', 'ajaxurl', array(
+        'ajax_url' => admin_url('admin-ajax.php')
+    ));
+}
+add_action('wp_enqueue_scripts', 'cargar_js_contacto');
+
+function enviar_contacto() {
+    require_once ABSPATH . 'vendor/autoload.php';
+
+    if (!empty($_POST['nombre']) && !empty($_POST['apellido']) && !empty($_POST['telefono']) && !empty($_POST['email']) && !empty($_POST['mensaje'])) {
+        // Procesar los datos enviados.
+        $nombre = sanitize_text_field($_POST['nombre']);
+        $apellido = sanitize_text_field($_POST['apellido']);
+        $telefono = sanitize_text_field($_POST['telefono']);
+        $email = sanitize_email($_POST['email']);
+        $mensaje = sanitize_textarea_field($_POST['mensaje']);
+
+        // Configurar Twig
+        $template_dir = get_template_directory() . '/templates'; // Carpeta que contiene las plantillas.
+        $loader = new \Twig\Loader\FilesystemLoader($template_dir);
+        $twig = new \Twig\Environment($loader);
+
+        // Datos para la plantilla
+        $data = [
+            'nombre' => $nombre,
+            'apellido' => $apellido,
+            'telefono' => $telefono,
+            'email' => $email,
+            'mensaje' => $mensaje,
+        ];
+
+        try {
+            // Renderizar plantilla Twig
+            $mensaje_html = $twig->render('correo_contacto.html', $data);
+
+            // Configurar correo
+            $asunto = 'Nuevo mensaje de contacto desde el formulario';
+            $destinatario = 'ricardo.hernandez@splice.cl';
+            $headers = [
+                'Content-Type: text/html; charset=UTF-8',
+                'From: ' . $nombre . ' <' . $email . '>',
+            ];
+
+            // Enviar correo
+            $enviado = wp_mail($destinatario, $asunto, $mensaje_html, $headers);
+
+            if ($enviado) {
+                wp_send_json_success(['message' => '¡Mensaje enviado correctamente!']);
+            } else {
+                wp_send_json_error(['message' => 'Hubo un error al enviar el mensaje. Inténtalo más tarde.']);
+            }
+        } catch (\Twig\Error\LoaderError $e) {
+            wp_send_json_error(['message' => 'Error al cargar la plantilla: ' . $e->getMessage()]);
+        } catch (\Twig\Error\RuntimeError $e) {
+            wp_send_json_error(['message' => 'Error al procesar la plantilla: ' . $e->getMessage()]);
+        } catch (\Twig\Error\SyntaxError $e) {
+            wp_send_json_error(['message' => 'Error de sintaxis en la plantilla: ' . $e->getMessage()]);
+        }
+    } else {
+        wp_send_json_error(['message' => 'Faltan campos por llenar.']);
+    }
+
+    wp_die(); // Finaliza correctamente la ejecución de la función AJAX.
+}
+
+
+add_action('wp_ajax_enviar_contacto', 'enviar_contacto');  // Para usuarios registrados
+add_action('wp_ajax_nopriv_enviar_contacto', 'enviar_contacto');  // Para usuarios no registrados
+
+
+
+function mostrar_breadcrumbs_contacto() {
+    if ( is_page( 'contacto' ) ) { // Verifica si estamos en la página de contacto usando el slug
+        ob_start(); // Inicia el buffer de salida
+        if ( function_exists( 'woocommerce_breadcrumb' ) ) {
+            woocommerce_breadcrumb(); // Muestra el breadcrumb de WooCommerce
+        }
+        return ob_get_clean(); // Devuelve el breadcrumb generado
+    }
+}
+add_shortcode( 'breadcrumbs_contacto', 'mostrar_breadcrumbs_contacto' );
+
+function ocultar_breadcrumb_condicional() {
+    if (is_shop()) { // || is_product() || is_product_category()
+        // Si es la tienda, un producto o una categoría de producto, no mostrar el breadcrumb
+        remove_action('woocommerce_before_main_content', 'woocommerce_breadcrumb', 20);
+    }
+}
+add_action('template_redirect', 'ocultar_breadcrumb_condicional');
+
+
+
+function agregar_sweetalert2() {
+    // SweetAlert2 CSS
+    wp_enqueue_style('sweetalert2-css', 'https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css', [], null);
+
+    // SweetAlert2 JS
+    wp_enqueue_script('sweetalert2-js', 'https://cdn.jsdelivr.net/npm/sweetalert2@11', [], null, true);
+}
+add_action('wp_enqueue_scripts', 'agregar_sweetalert2');

@@ -582,7 +582,7 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     font-size:.7rem!important;
 }
 .woocommerce-breadcrumb{
-    display:none;
+   /*  display:none; */
 }
 .add_to_cart_inline .button{
     background-color: var(--button-bgcolor) !important;
@@ -841,59 +841,158 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 .wc-block-product-categories-list-item-count{
     font-size:13px!important;
 }
+ 
 
+/*CONTACTO*/ 
 
-/* Skeleton Loader */
-.products-skeleton {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+ .contenedor-contacto {
+    max-width: 1200px;
+    margin: 5px auto;
+    padding: 10px;
+    overflow: hidden;
 }
 
-.skeleton-product {
-    width: calc(25% - 16px); /* Ajusta al tamaño real de tus productos */
-    height: 300px; /* Altura de los productos */
-    background: linear-gradient(90deg, #f4f4f4 25%, #e0e0e0 50%, #f4f4f4 75%);
-    background-size: 200% 100%;
-    animation: loading 1.5s infinite;
+.fila-contacto {
+    overflow: hidden; 
+}
+
+.formulario-contacto, 
+.mapa-contacto {
+    float: left;
+    width: 50%;
+    box-sizing: border-box; /* Asegura que el padding y border no afecten el ancho */
+    padding: 30px;
+}
+
+ .formulario-contacto {
+    height: 100%;
+}
+
+.mapa-contacto {
+    height: 500px;
+}
+
+ @media (max-width: 768px) {
+    .formulario-contacto, 
+    .mapa-contacto {
+        width: 100%;
+        float: none; /* Remueve el float en pantallas pequeñas */
+    }
+}
+
+ .formulario-contacto form {
+    margin: 0;
+}
+
+.formulario-contacto .form-group {
+    margin-bottom: 15px;
+}
+
+.formulario-contacto label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #495057;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 3px 8px;
+    font-size: 0.8rem;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    color: #495057;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formulario-contacto input[type="text"]:focus,
+.formulario-contacto textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+.formulario-contacto textarea {
+    resize: none;
+    height: 80px;
+}
+
+.formulario-contacto .btn-enviar {
+    display: block; /* Cambiado de inline-block a block para que ocupe el ancho completo disponible */
+    margin: 20px auto; /* Centra el botón horizontalmente */
+    padding:12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
     border-radius: 8px;
+    width: 50%; 
+    transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
-/* Animación del efecto de carga */
-@keyframes loading {
-    from {
-        background-position: 200% 0;
-    }
-    to {
-        background-position: -200% 0;
-    }
+.formulario-contacto .btn-enviar:disabled {
+    background-color: #A1B3C3; 
+    color: #D1D1D1; /* Color de texto gris claro */
+    border-color: #A1B3C3; /* Borde del mismo color que el fondo */
+    cursor: not-allowed; /* Cambia el cursor a "no permitido" */
+    opacity: 0.7; /* Reduce la opacidad para hacerlo ver más tenue */
+}
+
+/* Cuando el botón está deshabilitado y se pasa el mouse por encima */
+.formulario-contacto .btn-enviar:disabled:hover {
+    background-color: #A1B3C3; /* Mantén el mismo color de fondo al hacer hover */
+    color: #D1D1D1; /* Mantén el color de texto gris claro */
+    border-color: #A1B3C3; /* Mantén el borde en el mismo color */
+    opacity: 0.7; /* Asegúrate de que la opacidad siga siendo baja */
 }
 
 
-.products.cargando {
-    position: relative;
-    opacity: 0.5; /* Reduce opacidad mientras carga */
+.formulario-contacto .btn-enviar:hover {
+    background-color: #0056b3;
+    transform: scale(1.02);
+    cursor: pointer;
 }
 
-.products.cargando::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 40px;
-    height: 40px;
-    margin: -20px 0 0 -20px;
-    border: 4px solid #ddd;
-    border-top-color: #007cba; /* Color de WooCommerce */
-    border-radius: 50%;
-    animation: spin 0.8s linear infinite;
+.formulario-contacto .btn-enviar:focus {
+    outline: none;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.5);
 }
 
-@keyframes spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Mapa */
+.mapa-contacto iframe {
+    width: 100%;
+    height: 100%; /* Asegura que el mapa tenga la misma altura que el formulario */
+    border: none; /* Eliminado el borde */
+}
+
+
+.small-popup .swal2-popup {
+    width: 150px!important;
+    padding: 10px!important;
+    font-size: 12px!important;
+}
+
+.swal2-title {
+font-size: 18px!important;
+}
+
+.small-popup .swal2-content {
+    font-size: 16px!important;
+}
+
+.small-popup .swal2-confirm {
+    font-size: 16px!important;
+    padding: 3px 8px!important;
+}
+.swal2-html-container{
+    font-size: 16px!important;
+}
+
+div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm){
+    font-size: .8em!important;
 }

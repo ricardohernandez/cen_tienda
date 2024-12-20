@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuevo Mensaje de Contacto</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4; color: #333;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f4f4f4; padding: 20px;">
+    <tr>
+      <td align="center">
+        <table width="600px" cellpadding="0" cellspacing="0" style="background-color: #ffffff; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); overflow: hidden;">
+          <!-- Header -->
+          <tr>
+            <td style="background-color: #007bff; padding: 20px; text-align: center; color: #ffffff;">
+              <h1 style="margin: 0; font-size: 24px;">Nuevo Mensaje de Contacto</h1>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding: 20px;">
+              <p style="font-size: 16px; margin-bottom: 10px;">Hola, has recibido un nuevo mensaje de contacto. Aquí están los detalles:</p>
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin-top: 20px;">
+                <tr>
+                  <td style="padding: 8px; font-weight: bold; background-color: #f9f9f9;">Nombre:</td>
+                  <td style="padding: 8px; background-color: #f9f9f9;">{{ nombre }}</td>
+                </tr>
+                <tr>
+                  <td style="padding: 8px; font-weight: bold;">Apellido:</td>
+                  <td style="padding: 8px;">{{ apellido }}</td>
+                </tr>
+                <tr>
+                  <td style="padding: 8px; font-weight: bold; background-color: #f9f9f9;">Teléfono:</td>
+                  <td style="padding: 8px; background-color: #f9f9f9;">{{ telefono }}</td>
+                </tr>
+                <tr>
+                  <td style="padding: 8px; font-weight: bold;">Email:</td>
+                  <td style="padding: 8px;">{{ email }}</td>
+                </tr>
+                <tr>
+                  <td style="padding: 8px; font-weight: bold; background-color: #f9f9f9;">Mensaje:</td>
+                  <td style="padding: 8px; background-color: #f9f9f9;">{{ mensaje }}</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color: #007bff; padding: 20px; text-align: center; color: #ffffff; font-size: 14px;">
+              <p style="margin: 0;">Este correo fue generado automáticamente. Por favor, no respondas a este mensaje.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

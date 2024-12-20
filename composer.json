@@ -1,0 +1,12 @@
+{
+    "name": "ricardo/wordpress",
+    "authors": [
+        {
+            "name": "Ricardo Hernandez",
+            "email": "ricardo.hernandez.esp@gmail.com"
+        }
+    ],
+    "require": {
+        "twig/twig": "^3.17"
+    }
+}
