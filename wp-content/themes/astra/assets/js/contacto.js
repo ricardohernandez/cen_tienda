@@ -15,13 +15,17 @@ jQuery(document).ready(function ($) {
             success: function (response) {
                 if (response.success) {
                     Swal.fire({
-                        icon: 'success',
+                        icon: '',
                         title: '¡Mensaje enviado!',
                         text: response.data.message,
                         confirmButtonText: 'Aceptar',
                         confirmButtonColor: '#007bff',
+                        customClass: {
+                            popup: 'small-popup', // Aplicamos la clase personalizada
+                        },
                     });
                     $('#form-contacto')[0].reset(); // Limpia el formulario después de enviarlo correctamente
+                    
                 } else {
                     Swal.fire({
                         icon: 'error',
@@ -29,6 +33,9 @@ jQuery(document).ready(function ($) {
                         text: response.data.message,
                         confirmButtonText: 'Aceptar',
                         confirmButtonColor: '#dc3545',
+                        customClass: {
+                            popup: 'small-popup', // Aplicamos la clase personalizada
+                        },
                     });
                 }
             },
@@ -40,6 +47,9 @@ jQuery(document).ready(function ($) {
                     text: 'Hubo un error al enviar el mensaje. Inténtalo más tarde.',
                     confirmButtonText: 'Aceptar',
                     confirmButtonColor: '#dc3545',
+                    customClass: {
+                        popup: 'small-popup', // Aplicamos la clase personalizada
+                    },
                 });
                 $('#submit-button').html('<i class="fas fa-envelope"></i> Enviar').prop('disabled', false);
             },
