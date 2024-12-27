@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ titulo }}</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4; color: #333;">
+  
+  <!-- Contenedor principal para centrar la tabla -->
+  <div style="width: 100%; background-color: #f4f4f4; padding: 10px; text-align: center;">
+    <h4>{{ titulo }}</h4>
+
+    
+    <table role="presentation" style="width: 90%; max-width: 800px; background-color: #fff; border-radius: 2px; border: 1px solid #ddd; padding: 10px; margin: 0 auto;">
+      <thead>
+          <tr style="background-color: #F5F5F5;">
+              <th colspan="4" style="padding:2px 4px; font-size: 18px; font-weight: bold; color: #333; text-align: center;">
+                  Pedido #{{ numero_pedido }} - {{ fecha }}
+              </th>
+          </tr>
+          <tr style="background-color: #F5F5F5; border-bottom: 2px solid #ddd;">
+            <th style="width: 50%; padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Producto</th>
+            <th style="width: 15%; padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Cantidad</th>
+            <th style="width: 15%; padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Precio</th>
+            <th style="width: 20%; padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Subtotal</th>
+          </tr>
+      </thead>
+      <tbody>
+          {% for producto in productos %}
+          <tr>
+              <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ producto.nombre }}</td>
+              <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ producto.cantidad }}</td>
+              <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ producto.precio }}</td>
+              <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ producto.subtotal }}</td>
+          </tr>
+          {% endfor %}
+          <tr style="background-color: #F5F5F5;">
+              <td colspan="3" style="padding:2px 4px; font-size: 14px; font-weight: bold; text-align: right;">Total:</td>
+              <td style="padding:2px 4px; font-size: 14px; font-weight: bold; text-align: center;">{{ total }}</td>
+          </tr>
+      </tbody>
+  </table>
+
+  <h4>Informacion del cliente</h4>
+
+    <!-- Tabla de cliente reformateada -->
+    <table role="presentation" style="width: 80%; max-width: 800px; background-color: #fff; border-radius: 2px; border: 1px solid #ddd; padding: 10px; margin: 20px auto;">
+        <thead>
+        
+            <tr style="background-color: #F5F5F5; border-bottom: 2px solid #ddd;">
+                <th style="padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Nombre</th>
+                <th style="padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Teléfono</th>
+                <th style="padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Email</th>
+                <th style="padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Dirección</th>
+                <th style="padding:2px 4px; font-size: 14px; font-weight: bold; color: #333; text-align: center;">Pago</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ cliente.nombre }} {{ cliente.apellido }}</td>
+                <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ cliente.telefono }}</td>
+                <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ cliente.email }}</td>
+                <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ cliente.direccion }}</td>
+                <td style="padding:2px 4px; font-size: 14px; color: #555; text-align: center;">{{ metodo_pago }}</td>
+            </tr>
+        </tbody>
+    </table>
+  </div>
+  
+</body>
+</html>

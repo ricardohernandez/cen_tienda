@@ -474,6 +474,143 @@ add_action('wp_ajax_nopriv_enviar_contacto', 'enviar_contacto');  // Para usuari
 
 
 
+// Función para enviar correo cuando se crea un nuevo pedido
+function enviar_correo_nuevo_pedido($order_id) {
+    // Obtener información del pedido
+    $order = wc_get_order($order_id);
+    /*  $to = $order->get_billing_email(); */
+
+    $to = 'ricardo.hernandez@splice.cl';
+
+    $subject = 'Nuevo pedido #' . $order_id;
+    
+    // Obtener datos del cliente
+    $nombre_cliente = $order->get_billing_first_name() . ' ' . $order->get_billing_last_name();
+    
+    // Construir el mensaje
+    $message = "Hola $nombre_cliente,\n\n";
+    $message .= "Tu pedido #$order_id ha sido creado correctamente.\n\n";
+    $message .= "Detalles del pedido:\n";
+    
+    // Agregar productos al mensaje
+    foreach ($order->get_items() as $item) {
+        $product_name = $item->get_name();
+        $quantity = $item->get_quantity();
+        $message .= "- $product_name x $quantity\n";
+    }
+    
+    $message .= "\nTotal: " . $order->get_total() . " " . $order->get_currency();
+    
+    // Cabeceras del correo
+    $headers = array(
+        'Content-Type: text/html; charset=UTF-8',
+        'From: Tu Tienda <ventas@tutienda.com>'
+    );
+    
+    // Enviar correo
+    wp_mail($to, $subject, $message, $headers);
+}
+add_action('woocommerce_new_order', 'enviar_correo_nuevo_pedido');
+
+// Función para enviar correo cuando cambia el estado del pedido
+function enviar_correo_cambio_estado($order_id, $old_status, $new_status) {
+
+    require_once ABSPATH . 'vendor/autoload.php';
+
+
+    // Obtener información del pedido
+    $order = wc_get_order($order_id);
+    /* $to = $order->get_billing_email(); */
+    $to = 'ricardo.hernandez@splice.cl';
+
+    $subject = 'Actualización del pedido #' . $order_id;
+    
+    // Traducir estados a español
+    $estados = array(
+        'pending' => 'pendiente',
+        'processing' => 'procesando',
+        'on-hold' => 'en espera',
+        'completed' => 'completado',
+        'cancelled' => 'cancelado',
+        'refunded' => 'reembolsado',
+        'failed' => 'fallido'
+    );
+    
+    $nuevo_estado = isset($estados[$new_status]) ? $estados[$new_status] : $new_status;
+    
+    // Construir mensaje
+    
+    $productos = array();
+    foreach ($order->get_items() as $item) {
+        $precio_unitario = $item->get_total() / $item->get_quantity();
+        $productos[] = array(
+            'nombre' => $item->get_name(),
+            'cantidad' => $item->get_quantity(),
+            'precio' => formatear_precio_clp($precio_unitario),
+            'subtotal' => formatear_precio_clp($item->get_total())
+        );
+    }
+    
+    $data = array(
+        'titulo' => 'Detalles de tu Pedido #' . $order_id,
+        'numero_pedido' => $order_id,
+        'fecha' => $order->get_date_created()->date('d/m/Y H:i'),
+        'cliente' => array(
+            'nombre' => $order->get_billing_first_name(),
+            'apellido' => $order->get_billing_last_name(),
+            'telefono' => $order->get_billing_phone(),
+            'email' => $order->get_billing_email(),
+            'direccion' => $order->get_formatted_billing_address()
+        ),
+        'productos' => $productos,
+        'total' => formatear_precio_clp($order->get_total()),
+        'metodo_pago' => $order->get_payment_method_title()
+    );
+
+
+    $template_dir = get_template_directory() . '/templates';
+    $loader = new \Twig\Loader\FilesystemLoader($template_dir);
+    $twig = new \Twig\Environment($loader);
+    
+    // Renderizar la plantilla
+
+    
+    // Mensajes personalizados según el estado
+    switch($new_status) {
+        case 'completed':
+            $data["msge"] = "¡Tu pedido ha sido completado con éxito! Gracias por tu compra.\n";
+            break;
+        case 'processing':
+            $data["msge"]= "Estamos procesando tu pedido. Te notificaremos cuando esté listo.\n";
+            break;
+        case 'on-hold':
+            $data["msge"]= "Tu pedido está en espera. Nos pondremos en contacto contigo pronto.\n";
+            break;
+    }
+    
+    $data["titulo"] = "Tu pedido #$order_id ha sido actualizado al estado: $nuevo_estado\n\n"; 
+
+
+    $mensaje_html = $twig->render('correo_creacion_pedido.html', $data);
+
+    
+    // Cabeceras del correo
+    $headers = array(
+        'Content-Type: text/html; charset=UTF-8',
+        'From: Tu Tienda <ventas@tutienda.com>'
+    );
+    
+    // Enviar correo
+    wp_mail($to, $subject, $mensaje_html, $headers);
+}
+
+add_action('woocommerce_order_status_changed', 'enviar_correo_cambio_estado', 10, 3);
+
+function formatear_precio_clp($precio) {
+    return number_format($precio, 0, ',', '.');
+}
+
+
 function mostrar_breadcrumbs_contacto() {
     if ( is_page( 'contacto' ) ) { // Verifica si estamos en la página de contacto usando el slug
         ob_start(); // Inicia el buffer de salida
