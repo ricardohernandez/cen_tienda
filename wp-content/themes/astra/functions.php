@@ -472,74 +472,38 @@ function enviar_contacto() {
 add_action('wp_ajax_enviar_contacto', 'enviar_contacto');  // Para usuarios registrados
 add_action('wp_ajax_nopriv_enviar_contacto', 'enviar_contacto');  // Para usuarios no registrados
 
+ 
 
-
-// Función para enviar correo cuando se crea un nuevo pedido
-function enviar_correo_nuevo_pedido($order_id) {
-    // Obtener información del pedido
-    $order = wc_get_order($order_id);
-    /*  $to = $order->get_billing_email(); */
-
-    $to = 'ricardo.hernandez@splice.cl';
-
-    $subject = 'Nuevo pedido #' . $order_id;
-    
-    // Obtener datos del cliente
-    $nombre_cliente = $order->get_billing_first_name() . ' ' . $order->get_billing_last_name();
-    
-    // Construir el mensaje
-    $message = "Hola $nombre_cliente,\n\n";
-    $message .= "Tu pedido #$order_id ha sido creado correctamente.\n\n";
-    $message .= "Detalles del pedido:\n";
-    
-    // Agregar productos al mensaje
-    foreach ($order->get_items() as $item) {
-        $product_name = $item->get_name();
-        $quantity = $item->get_quantity();
-        $message .= "- $product_name x $quantity\n";
-    }
-    
-    $message .= "\nTotal: " . $order->get_total() . " " . $order->get_currency();
-    
-    // Cabeceras del correo
-    $headers = array(
-        'Content-Type: text/html; charset=UTF-8',
-        'From: Tu Tienda <ventas@tutienda.com>'
-    );
-    
-    // Enviar correo
-    wp_mail($to, $subject, $message, $headers);
-}
-add_action('woocommerce_new_order', 'enviar_correo_nuevo_pedido');
-
-// Función para enviar correo cuando cambia el estado del pedido
-function enviar_correo_cambio_estado($order_id, $old_status, $new_status) {
-
+// Función unificada para envío de correos
+function enviar_correo_pedido($order_id, $old_status = null, $new_status = null) {
     require_once ABSPATH . 'vendor/autoload.php';
 
+    // IMPORTANTE: Si hay cambio de estado y es a pendiente, no enviamos correo
+    // ya que WooCommerce llamará esta función dos veces:
+    // 1. Para el nuevo pedido (old_status y new_status son null)
+    // 2. Para el cambio a pendiente (old_status es null o 'new', new_status es 'pending')
+    if ($new_status === 'pending') {
+        return;
+    }
 
     // Obtener información del pedido
     $order = wc_get_order($order_id);
-    /* $to = $order->get_billing_email(); */
-    $to = 'ricardo.hernandez@splice.cl';
-
-    $subject = 'Actualización del pedido #' . $order_id;
+    $to = 'ricardo.hernandez@splice.cl'; // Email fijo para pruebas
     
-    // Traducir estados a español
-    $estados = array(
-        'pending' => 'pendiente',
-        'processing' => 'procesando',
-        'on-hold' => 'en espera',
-        'completed' => 'completado',
-        'cancelled' => 'cancelado',
-        'refunded' => 'reembolsado',
-        'failed' => 'fallido'
-    );
+    // Determinar si es nuevo pedido o cambio de estado
+    $es_nuevo_pedido = ($old_status === null && $new_status === null);
     
-    $nuevo_estado = isset($estados[$new_status]) ? $estados[$new_status] : $new_status;
+    // Si no es nuevo pedido y no hay cambio de estado válido, salimos
+    if (!$es_nuevo_pedido && $new_status === null) {
+        return;
+    }
     
-    // Construir mensaje
+    // Configurar asunto según el caso
+    $subject = $es_nuevo_pedido ? 
+        'Nuevo pedido #' . $order_id : 
+        'Actualización del pedido #' . $order_id;
     
+    // Preparar productos
     $productos = array();
     foreach ($order->get_items() as $item) {
         $precio_unitario = $item->get_total() / $item->get_quantity();
@@ -551,6 +515,7 @@ function enviar_correo_cambio_estado($order_id, $old_status, $new_status) {
         );
     }
     
+    // Datos base comunes
     $data = array(
         'titulo' => 'Detalles de tu Pedido #' . $order_id,
         'numero_pedido' => $order_id,
@@ -566,50 +531,78 @@ function enviar_correo_cambio_estado($order_id, $old_status, $new_status) {
         'total' => formatear_precio_clp($order->get_total()),
         'metodo_pago' => $order->get_payment_method_title()
     );
+    
+    
+    // Configurar mensaje según si es nuevo pedido o cambio de estado
+    if ($es_nuevo_pedido) {
+        $data['titulo'] = "¡Gracias por tu pedido #$order_id!";
+        $data['msge'] = "Hemos recibido tu pedido correctamente y te mantendremos informado sobre su estado.";
+    } else {
+        // Traducir estados a español
+        $estados = array(
+            'pending' => 'pendiente',
+            'processing' => 'procesando',
+            'on-hold' => 'en espera',
+            'completed' => 'completado',
+            'cancelled' => 'cancelado',
+            'refunded' => 'reembolsado',
+            'failed' => 'fallido'
+        );
+        
+        $nuevo_estado = isset($estados[$new_status]) ? $estados[$new_status] : $new_status;
+        $data['titulo'] = "Tu pedido #$order_id ha sido actualizado al estado: $nuevo_estado";
+        
+        // Mensajes específicos según el estado
+        switch($new_status) {
+            case 'completed':
+                $data['msge'] = "¡Tu pedido ha sido completado con éxito! Gracias por tu compra.";
+                break;
+            case 'processing':
+                $data['msge'] = "Estamos procesando tu pedido. Te notificaremos cuando esté listo.";
+                break;
+            case 'on-hold':
+                $data['msge'] = "Tu pedido está en espera. Nos pondremos en contacto contigo pronto.";
+                break;
+            default:
+                $data['msge'] = "Tu pedido ha sido actualizado. Te mantendremos informado sobre cualquier cambio.";
+        }
+    }
 
-
+    // Configurar Twig y renderizar
     $template_dir = get_template_directory() . '/templates';
     $loader = new \Twig\Loader\FilesystemLoader($template_dir);
     $twig = new \Twig\Environment($loader);
     
-    // Renderizar la plantilla
-
-    
-    // Mensajes personalizados según el estado
-    switch($new_status) {
-        case 'completed':
-            $data["msge"] = "¡Tu pedido ha sido completado con éxito! Gracias por tu compra.\n";
-            break;
-        case 'processing':
-            $data["msge"]= "Estamos procesando tu pedido. Te notificaremos cuando esté listo.\n";
-            break;
-        case 'on-hold':
-            $data["msge"]= "Tu pedido está en espera. Nos pondremos en contacto contigo pronto.\n";
-            break;
+    try {
+        $mensaje_html = $twig->render('correo_creacion_pedido.html', $data);
+        
+        $headers = array(
+            'Content-Type: text/html; charset=UTF-8',
+            'From: Tu Tienda <ventas@tutienda.com>'
+        );
+        
+        // Enviar correo
+        $enviado = wp_mail($to, $subject, $mensaje_html, $headers);
+        
+        // Log del resultado
+        error_log($enviado ? 
+            "Correo enviado exitosamente para pedido #$order_id" : 
+            "Error al enviar correo para pedido #$order_id"
+        );
+        
+    } catch (\Exception $e) {
+        error_log("Error al generar correo para pedido #$order_id: " . $e->getMessage());
     }
-    
-    $data["titulo"] = "Tu pedido #$order_id ha sido actualizado al estado: $nuevo_estado\n\n"; 
-
-
-    $mensaje_html = $twig->render('correo_creacion_pedido.html', $data);
-
-    
-    // Cabeceras del correo
-    $headers = array(
-        'Content-Type: text/html; charset=UTF-8',
-        'From: Tu Tienda <ventas@tutienda.com>'
-    );
-    
-    // Enviar correo
-    wp_mail($to, $subject, $mensaje_html, $headers);
 }
 
-add_action('woocommerce_order_status_changed', 'enviar_correo_cambio_estado', 10, 3);
-
+add_action('woocommerce_new_order', 'enviar_correo_pedido');
+add_action('woocommerce_order_status_changed', function($order_id, $old_status, $new_status) {
+    enviar_correo_pedido($order_id, $old_status, $new_status);
+}, 10, 3);
+ 
 function formatear_precio_clp($precio) {
-    return number_format($precio, 0, ',', '.');
+    return '$' . number_format($precio, 0, ',', '.');
 }
-
 
 function mostrar_breadcrumbs_contacto() {
     if ( is_page( 'contacto' ) ) { // Verifica si estamos en la página de contacto usando el slug

@@ -842,6 +842,21 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     font-size:13px!important;
 }
  
+@media (min-width: 992px) {
+    .ast-primary-menu-enabled {
+        position: fixed;
+        top: 30px;
+        width: 100%;
+        z-index: 9999; /* Asegura que esté encima de otros elementos */
+        background-color: #ffffff; /* Fondo blanco para evitar superposición visual */
+    }
+
+    /* Evitar que el contenido suba detrás del menú */
+    .site-content {
+        margin-top: 150px; /* Ajusta este valor al alto de tu menú */
+    }
+}
+
 
 /*CONTACTO*/ 
 
@@ -997,3 +1012,4 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm){
         font-size: .8em!important;
     }
+
