@@ -155,10 +155,10 @@ header.entry-header .entry-title{
 }
 
 .entry-content ul, .entry-content ol{
-        padding: revert;
-        margin: revert;
-        padding-left: 0px!important;
-    }
+    padding: revert;
+    margin: revert;
+    /* padding-left: 0px!important; */
+}
 
 .woocommerce-order-details__title{
     font-size: 1.3rem!important;
@@ -1177,7 +1177,14 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
         font-size: 1rem;
     }
 
-    #shipping_method li:first-child {
+    /* #shipping_method li:first-child {
         display: none;
+    } */
+
+    .woocommerce-error, .woocommerce-info, .woocommerce-message{
+        margin: 0 0 .1em;
     }
-    
+
+    .entry-content .woocommerce-message, .entry-content .woocommerce-error, .entry-content .woocommerce-info{
+        padding-bottom: .1em;
+    }

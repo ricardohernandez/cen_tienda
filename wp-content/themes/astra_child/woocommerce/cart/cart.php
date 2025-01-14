@@ -223,20 +223,25 @@ do_action( 'woocommerce_before_cart' ); ?>
     <?php do_action( 'woocommerce_before_cart_collaterals' ); ?>
     <div class="cart-collaterals">
         <h2><?php esc_html_e('Cart totals', 'woocommerce'); ?></h2>
-
-        <?php if (wc_coupons_enabled()) { ?>
-            <div class="coupon">
-                <label for="coupon_code" class="screen-reader-text"><?php esc_html_e('Coupon:', 'woocommerce'); ?></label>
-                <input type="text" name="coupon_code" class="input-text" id="coupon_code" value="" placeholder="<?php esc_attr_e('Coupon code', 'woocommerce'); ?>" />
-                <button type="submit" class="button<?php echo esc_attr(wc_wp_theme_get_element_class_name('button') ? ' ' . wc_wp_theme_get_element_class_name('button') : ''); ?>" name="apply_coupon" value="<?php esc_attr_e('Apply coupon', 'woocommerce'); ?>">
-                    <?php esc_html_e('Apply coupon', 'woocommerce'); ?>
-                </button>
-                <?php do_action('woocommerce_cart_coupon'); ?>
-            </div>
-        <?php } ?>
+        <?php 
+            // Moved coupon form inside cart-collaterals, before the cart totals
+            if (wc_coupons_enabled()) { ?>
+                <form class="woocommerce-coupon-form" action="<?php echo esc_url(wc_get_cart_url()); ?>" method="post">
+                    <div class="coupon">
+                        <label for="coupon_code" class="screen-reader-text"><?php esc_html_e('Coupon:', 'woocommerce'); ?></label>
+                        <input type="text" name="coupon_code" class="input-text" id="coupon_code" value="" placeholder="<?php esc_attr_e('Coupon code', 'woocommerce'); ?>" />
+                        <button type="submit" class="button<?php echo esc_attr(wc_wp_theme_get_element_class_name('button') ? ' ' . wc_wp_theme_get_element_class_name('button') : ''); ?>" name="apply_coupon" value="<?php esc_attr_e('Apply coupon', 'woocommerce'); ?>">
+                            <?php esc_html_e('Apply coupon', 'woocommerce'); ?>
+                        </button>
+                        <?php do_action('woocommerce_cart_coupon'); ?>
+                    </div>
+                </form>
+            <?php } ?>
 
         <?php do_action('woocommerce_cart_collaterals'); ?>
     </div>
 </div>
 
 <?php do_action( 'woocommerce_after_cart' ); ?>
+
+

@@ -470,10 +470,6 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
   
 //CARRITO
 
- 
-
-/* error_log('Product ID: ' . $product_id . ' | Shipping Class Slug: ' . $shipping_class_slug); */
-
   
 add_action('template_redirect', function() {
     // Solo ejecutar si estamos en la página del carrito
@@ -482,8 +478,6 @@ add_action('template_redirect', function() {
         WC()->cart->calculate_shipping();
     }
 });
-
- 
 
 
 add_action('woocommerce_cart_calculate_fees', function($cart) {
@@ -549,15 +543,7 @@ add_action('woocommerce_cart_calculate_fees', function($cart) {
     // Guardar el valor de shipping_total en la sesión
     WC()->session->set('calculated_shipping_total', $shipping_total);
 
-    // Verificar si el método de envío seleccionado es "retiro" y eliminar el costo de envío
-    /* $chosen_shipping_methods = WC()->session->get('chosen_shipping_methods');
-    if (is_array($chosen_shipping_methods) && in_array('local_pickup', $chosen_shipping_methods)) {
-        // Restar el costo de envío si se selecciona "retiro"
-        $cart->add_fee('Costo de envío', 0, true, '');
-    } else {
-        // De lo contrario, agregar el costo de envío calculado
-        $cart->add_fee('Costo de envío', $shipping_total, true, '');
-    } */
+    
 }, 10, 1);
 
 
@@ -575,12 +561,13 @@ add_filter('woocommerce_package_rates', function($rates) {
 
         // Crear una nueva tarifa "flat_rate" con el valor calculado
         $rates['flat_rate'] = new WC_Shipping_Rate('flat_rate', 'Valor de Envío', $shipping_total, array(), 'flat_rate');
+    }else{
+        $rates['flat_rate'] = new WC_Shipping_Rate('flat_rate', 'Envío gratuito', 0, array(), 'free_shipping');
     }
 
     return $rates;
 }, 10, 2);
 
- 
 
 add_filter('woocommerce_shipping_methods', 'remove_free_shipping_option', 10, 1);
 
@@ -591,6 +578,19 @@ function remove_free_shipping_option($methods) {
 
     return $methods;
 } 
+
+
+
+/* error_log('Product ID: ' . $product_id . ' | Shipping Class Slug: ' . $shipping_class_slug); */
+
+/* $chosen_shipping_methods = WC()->session->get('chosen_shipping_methods');
+if (is_array($chosen_shipping_methods) && in_array('local_pickup', $chosen_shipping_methods)) {
+    // Restar el costo de envío si se selecciona "retiro"
+    $cart->add_fee('Costo de envío', 0, true, '');
+} else {
+    // De lo contrario, agregar el costo de envío calculado
+    $cart->add_fee('Costo de envío', $shipping_total, true, '');
+} */
 
 
 
