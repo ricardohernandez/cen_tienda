@@ -1176,3 +1176,8 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     .woocommerce-cart .wc-proceed-to-checkout a.checkout-button{
         font-size: 1rem;
     }
+
+    #shipping_method li:first-child {
+        display: none;
+    }
+    

@@ -34,12 +34,42 @@ do_action( 'woocommerce_before_cart' ); ?>
                         <th class="product-price"><?php esc_html_e( 'Price', 'woocommerce' ); ?></th>
                         <th class="product-quantity"><?php esc_html_e( 'Quantity', 'woocommerce' ); ?></th>
                         <th class="product-subtotal"><?php esc_html_e( 'Subtotal', 'woocommerce' ); ?></th>
+                        <th class="product-shipping"><?php esc_html_e( 'Shipping', 'woocommerce' ); ?></th>
                     </tr>
                 </thead>
                 <tbody>
                     <?php do_action( 'woocommerce_before_cart_contents' ); ?>
 
                     <?php
+
+                    
+                    // Obtener todas las zonas de envío
+                    $shipping_zones = WC_Shipping_Zones::get_zones();
+                    /* $default_shipping_cost = 3000;  */
+
+                    // Buscar la tarifa plana en las zonas de envío
+                    foreach ($shipping_zones as $zone) {
+                        $shipping_methods = $zone['shipping_methods'];
+                        foreach ($shipping_methods as $method) {
+                            if ($method->id === 'flat_rate' && $method->is_enabled()) {
+                                $default_shipping_cost = $method->get_option('cost');
+                                break 2;
+                            }
+                        }
+                    }
+
+                    // Si no se encontró en las zonas, buscar en la zona 0 (resto del mundo)
+                    if (!$default_shipping_cost) {
+                        $zone_0 = new WC_Shipping_Zone(0);
+                        $shipping_methods = $zone_0->get_shipping_methods();
+                        foreach ($shipping_methods as $method) {
+                            if ($method->id === 'flat_rate' && $method->is_enabled()) {
+                                $default_shipping_cost = $method->get_option('cost');
+                                break;
+                            }
+                        }
+                    }
+
                     foreach ( WC()->cart->get_cart() as $cart_item_key => $cart_item ) {
                         $_product   = apply_filters( 'woocommerce_cart_item_product', $cart_item['data'], $cart_item, $cart_item_key );
                         $product_id = apply_filters( 'woocommerce_cart_item_product_id', $cart_item['product_id'], $cart_item, $cart_item_key );
@@ -149,6 +179,22 @@ do_action( 'woocommerce_before_cart' ); ?>
                                         echo apply_filters( 'woocommerce_cart_item_subtotal', WC()->cart->get_product_subtotal( $_product, $cart_item['quantity'] ), $cart_item, $cart_item_key ); // PHPCS: XSS ok.
                                     ?>
                                 </td>
+
+                                <td class="product-shipping" data-title="<?php esc_attr_e( 'Shipping', 'woocommerce' ); ?>">
+                                    <?php
+                                    // Obtener la clase de envío del producto
+                                    $shipping_class_slug = $_product->get_shipping_class();
+                                    
+                                    if ($shipping_class_slug === 'despacho-gratis') {
+                                        echo '<span class="free-shipping">' . esc_html__('Free Shipping', 'woocommerce') . '</span>';
+                                    } else {
+                                        // Mostrar el costo de envío por defecto
+                                        echo wc_price($default_shipping_cost);
+                                        /* echo wc_price($default_shipping_cost * $cart_item['quantity']); */
+                                    }
+                                    ?>
+                                </td>
+
                             </tr>
                             <?php
                         }
@@ -174,24 +220,23 @@ do_action( 'woocommerce_before_cart' ); ?>
     </div>
 
     <div class="woocommerce-cart-totals">
-        <?php do_action( 'woocommerce_before_cart_collaterals' ); ?>
-            <div class="cart-collaterals">
-                <h2><?php esc_html_e('Cart totals', 'woocommerce'); ?></h2>
+    <?php do_action( 'woocommerce_before_cart_collaterals' ); ?>
+    <div class="cart-collaterals">
+        <h2><?php esc_html_e('Cart totals', 'woocommerce'); ?></h2>
 
-                <?php if (wc_coupons_enabled()) { ?>
-                    <div class="coupon">
-                        <label for="coupon_code" class="screen-reader-text"><?php esc_html_e('Coupon:', 'woocommerce'); ?></label>
-                        <input type="text" name="coupon_code" class="input-text" id="coupon_code" value="" placeholder="<?php esc_attr_e('Coupon code', 'woocommerce'); ?>" />
-                        <button type="submit" class="button<?php echo esc_attr(wc_wp_theme_get_element_class_name('button') ? ' ' . wc_wp_theme_get_element_class_name('button') : ''); ?>" name="apply_coupon" value="<?php esc_attr_e('Apply coupon', 'woocommerce'); ?>">
-                            <?php esc_html_e('Apply coupon', 'woocommerce'); ?>
-                        </button>
-                        <?php do_action('woocommerce_cart_coupon'); ?>
-                    </div>
-                <?php } ?>
-
-
-                <?php do_action('woocommerce_cart_collaterals'); ?>
+        <?php if (wc_coupons_enabled()) { ?>
+            <div class="coupon">
+                <label for="coupon_code" class="screen-reader-text"><?php esc_html_e('Coupon:', 'woocommerce'); ?></label>
+                <input type="text" name="coupon_code" class="input-text" id="coupon_code" value="" placeholder="<?php esc_attr_e('Coupon code', 'woocommerce'); ?>" />
+                <button type="submit" class="button<?php echo esc_attr(wc_wp_theme_get_element_class_name('button') ? ' ' . wc_wp_theme_get_element_class_name('button') : ''); ?>" name="apply_coupon" value="<?php esc_attr_e('Apply coupon', 'woocommerce'); ?>">
+                    <?php esc_html_e('Apply coupon', 'woocommerce'); ?>
+                </button>
+                <?php do_action('woocommerce_cart_coupon'); ?>
             </div>
+        <?php } ?>
+
+        <?php do_action('woocommerce_cart_collaterals'); ?>
     </div>
+</div>
 
 <?php do_action( 'woocommerce_after_cart' ); ?>
