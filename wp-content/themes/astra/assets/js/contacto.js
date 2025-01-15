@@ -1,5 +1,6 @@
 jQuery(document).ready(function ($) {
-    $('#form-contacto').on('submit', function (e) {
+
+     $('#form-contacto').on('submit', function (e) {
         e.preventDefault(); // Evita el envío tradicional del formulario
 
         const formData = new FormData(this);
