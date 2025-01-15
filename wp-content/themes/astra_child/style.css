@@ -1025,6 +1025,19 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 
     /**CARRITO****/
 
+    .woocommerce-js table.shop_table td, .woocommerce-js table.shop_table th, .woocommerce-page table.shop_table td, .woocommerce-page table.shop_table th{
+        padding: .2em .2em!important;;
+    }
+
+    .woocommerce-js table.shop_table{
+         border: 0!important;
+    }
+    .woocommerce-js a.remove .ahfb-svg-iconset .ast-close-svg {
+        width: 100%;
+        height: 100%;
+        color: red;
+    }
+
 
     @media (max-width: 768px) {
         .woocommerce-cart-wrapper {
@@ -1081,10 +1094,27 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
             background: #fff;
         }
     
-        .shop_table {
+        .shop_table{
             width: 100%;
             border-collapse: collapse;
         }
+
+        .shop_table thead th{
+            font-size: 16px!important;
+          }
+
+        .shop_table tbody td{
+            font-size: 16px!important;
+        }
+
+        /* cart_totals  */
+
+
+
+        .woocommerce-js .quantity .qty {
+             font-size: 14px;
+        }
+
     }
     
 
@@ -1099,7 +1129,7 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 
     .shop_table th,
     .shop_table td {
-        padding: 10px;
+        padding: 5px;
     }
 
     .shop_table tbody tr {
@@ -1125,22 +1155,48 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
         margin-bottom: 10px;
     }
 
-   
-     .coupon {
+    .cart-subtotal,.woocommerce-shipping-totals,.order-total,.cart-discount{
+        font-size: 16px;
+    }
+
+    /* Estilo para la etiqueta "Total" */
+    .woocommerce-cart .cart_totals .order-total th {
+        padding-top: 20px !important;
+        margin-top: 20px !important;
+        font-size: 18px !important;
+        font-weight: bold !important;    
+        color: rgba(0, 0, 0, .9);
+     }
+
+
+    /* Estilo para el total del carrito */
+    .woocommerce-cart .cart_totals .order-total td {
+        padding-top: 20px !important;
+        margin-top: 20px !important;
+        font-size: 18px!important;
+        font-weight: bold !important;
+        color: rgba(0, 0, 0, .9);
+    }    
+
+    .woocommerce-cart table.shop_table .woocommerce-Price-amount {
+        font-weight: bold;
+    }
+    
+    .coupon {
         display: flex;
         align-items: center;
         gap: 10px; 
         padding: 5px 20px;
     }
 
-     .coupon .input-text {
+    .coupon .input-text {
         width: 50%;
         padding: 8px;
         border: 1px solid #d1d5db;
         border-radius: 4px;
     }
 
-     .coupon .button {
+    .coupon .button {
         width: 50%;
         padding: 8px 16px;
         background-color: #4f46e5;
@@ -1160,7 +1216,7 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     }
 
     .entry-content p {
-        font-size: .9em;
+        font-size: 14px;
         margin-bottom: 1em;
     }
 
@@ -1170,9 +1226,16 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 
 
     .woocommerce-shipping-methods label{
-        font-size: .9rem;
+        font-size: 16px;
     }
 
+    .woocommerce-cart .wc-proceed-to-checkout{
+        padding: 1em 0 0;
+    }
+
+    .woocommerce-cart .wc-proceed-to-checkout a.checkout-button{
+        margin-bottom: 0;
+    }
     .woocommerce-cart .wc-proceed-to-checkout a.checkout-button{
         font-size: 1rem;
     }

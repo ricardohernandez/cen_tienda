@@ -469,18 +469,17 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
 
   
 //CARRITO
+
 /* add_action('woocommerce_before_cart', function() {
     foreach (WC()->cart->get_cart() as $cart_item) {
         $product = wc_get_product($cart_item['product_id']);
         $shipping_class_id = $product->get_shipping_class_id();
         echo 'Clase de envío: ' . $shipping_class_id . '<br>';
     }
-});
-add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2); */
+}); */
 
 add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
 
- 
 function custom_adjust_shipping_methods($rates, $package) {
     $all_products_free_shipping = true;
     $free_shipping_slug = 'despacho-gratis';
@@ -547,182 +546,4 @@ function get_shipping_cost_for_class($class_id) {
 
     return null; // No se encontró un costo definido
 }
-
-/* add_action('template_redirect', function() {
-    // Solo ejecutar si estamos en la página del carrito
-    if (is_cart()) {
-        // Forzar la recalculación de las tarifas de envío
-        WC()->cart->calculate_shipping();
-    }
-});
-
-
-add_action('woocommerce_cart_calculate_fees', function($cart) {
-    if (is_admin() && !defined('DOING_AJAX')) return; // Evitar que se ejecute en el admin
-
-    // Definir el costo de envío
-    $default_shipping_cost = 0;
-    $shipping_total = 0;
-    $counted_products = array(); // Array para trackear productos ya contados
-
-    // Obtener el costo de envío por defecto
-    $shipping_zones = WC_Shipping_Zones::get_zones();
-    foreach ($shipping_zones as $zone) {
-        $shipping_methods = $zone['shipping_methods'];
-        foreach ($shipping_methods as $method) {
-            if ($method->id === 'flat_rate' && $method->is_enabled()) {
-                $default_shipping_cost = floatval($method->get_option('cost'));
-                break 2;
-            }
-        }
-    }
-
-    // Si no se encontró en las zonas, buscar en la zona 0 (resto del mundo)
-    if (!$default_shipping_cost) {
-        $zone_0 = new WC_Shipping_Zone(0);
-        $shipping_methods = $zone_0->get_shipping_methods();
-        foreach ($shipping_methods as $method) {
-            if ($method->id === 'flat_rate' && $method->is_enabled()) {
-                $default_shipping_cost = floatval($method->get_option('cost'));
-                break;
-            }
-        }
-    }
-
-    // Calcular el total de envío solo para los productos que no tengan "despacho-gratis"
-    foreach (WC()->cart->get_cart() as $cart_item_key => $cart_item) {
-        $_product = $cart_item['data'];
-        $product_id = $_product->get_id();
-
-        // Verificar si el producto ya fue contado
-        if (!in_array($product_id, $counted_products)) {
-            // Obtener la clase de envío por ID
-            $shipping_class_id = $_product->get_shipping_class_id();
-
-            // Verificar si la clase de envío no está asignada
-            if ($shipping_class_id) {
-                // Si el producto tiene clase de envío, obtener el objeto de la clase
-                $shipping_class = get_term($shipping_class_id, 'product_shipping_class');
-                // Verificar si el slug de la clase es "despacho-gratis"
-                if ($shipping_class && $shipping_class->slug !== 'despacho-gratis') {
-                    $shipping_total += $default_shipping_cost; // Establecer el costo de envío para productos que no tienen clase 'despacho-gratis'
-                }
-            } else {
-                // Si no tiene clase de envío, asumir costo de envío estándar
-                $shipping_total += $default_shipping_cost;
-            }
-
-            // Marcar este producto como contado
-            $counted_products[] = $product_id;
-        }
-    }
-
-    // Guardar el valor de shipping_total en la sesión
-    WC()->session->set('calculated_shipping_total', $shipping_total);
-
-    
-}, 10, 1);
-
-
-add_filter('woocommerce_package_rates', function($rates) {
-    // Obtener el valor calculado de shipping_total desde la sesión
-    $shipping_total = WC()->session->get('calculated_shipping_total', 0);
-    error_log("total".$shipping_total);
-
-    // Verificar si se obtuvo un valor válido para el costo de envío calculado
-    if ($shipping_total > 0) {
-        // Eliminar la tarifa "flat_rate" original
-        if (isset($rates['flat_rate'])) {
-            unset($rates['flat_rate']);
-        }
-
-        // Crear una nueva tarifa "flat_rate" con el valor calculado
-        $rates['flat_rate'] = new WC_Shipping_Rate('flat_rate', 'Valor de Envío', $shipping_total, array(), 'flat_rate');
-    }else{
-        $rates['flat_rate'] = new WC_Shipping_Rate('flat_rate', 'Envío gratuito', 0, array(), 'free_shipping');
-    }
-
-    return $rates;
-}, 10, 2);
-
-
-add_filter('woocommerce_shipping_methods', 'remove_free_shipping_option', 10, 1);
-
-function remove_free_shipping_option($methods) {
-    if (isset($methods['free_shipping'])) {
-        unset($methods['free_shipping']); 
-     }
-
-    return $methods;
-} 
- */
-
-
-/* error_log('Product ID: ' . $product_id . ' | Shipping Class Slug: ' . $shipping_class_slug); */
-
-/* $chosen_shipping_methods = WC()->session->get('chosen_shipping_methods');
-if (is_array($chosen_shipping_methods) && in_array('local_pickup', $chosen_shipping_methods)) {
-    // Restar el costo de envío si se selecciona "retiro"
-    $cart->add_fee('Costo de envío', 0, true, '');
-} else {
-    // De lo contrario, agregar el costo de envío calculado
-    $cart->add_fee('Costo de envío', $shipping_total, true, '');
-} */
-
-
-
-
-/* add_filter('woocommerce_package_rates', function($rates) {
-    // Obtener el método de envío seleccionado
-    $chosen_shipping_methods = WC()->session->get('chosen_shipping_methods');
-    
-    // Si no se ha seleccionado "Retiro en tienda", eliminamos las tarifas de envío predeterminadas
-    if (isset($chosen_shipping_methods[0]) && 'local_pickup' !== $chosen_shipping_methods[0]) {
-        foreach ($rates as $rate_id => $rate) {
-            if ($rate->method_id === 'flat_rate') {
-                // Eliminamos las tarifas predeterminadas
-                unset($rates[$rate_id]);
-            }
-        }
-    }
-    return $rates;
-}, 10, 1); */
-// Filtro para eliminar el valor predeterminado de las tarifas de envío
-/* 
- */
-
-/* add_filter( 'woocommerce_cart_shipping_method_full_label', function( $label, $method ) {
-    // Verificar si el método de envío es 'free_shipping'
-    if ( 'free_shipping' === $method->id ) {
-        $label = str_replace('Envío gratuito', 'Despacho', $label); // Reemplazar el texto
-    }
-
-    return $label;
-}, 10, 2 ); */
-
-/* add_filter('woocommerce_shipping_methods', 'remove_free_shipping_option', 10, 1);
-
-function remove_free_shipping_option($methods) {
-    if (isset($methods['free_shipping'])) {
-        unset($methods['free_shipping']); // Eliminar "Envío gratuito"
-    }
-    return $methods;
-} */
-
-/* add_filter('woocommerce_package_rates', 'add_custom_shipping_option', 10, 2);
-
-function add_custom_shipping_option($rates, $package) {
-    // Solo agregar el método "Envío especial" si no existe ya en el carrito
-    if (!isset($rates['despacho'])) {
-        // Crear una nueva opción ficticia llamada "Envío especial"
-        $rates['despacho'] = new WC_Shipping_Rate(
-            'despacho', // ID del método
-            'Despacho', // Nombre del método de envío
-            0, // Costo del método (1000 en este caso)
-            array(), // No hay zonas ni clases de envío para este caso
-            'flat_rate' // Método de envío usado (esto es solo para que sea agregado correctamente)
-        );
-    }
-    return $rates;
-}
- */
+ 
