@@ -469,9 +469,86 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
 
   
 //CARRITO
+/* add_action('woocommerce_before_cart', function() {
+    foreach (WC()->cart->get_cart() as $cart_item) {
+        $product = wc_get_product($cart_item['product_id']);
+        $shipping_class_id = $product->get_shipping_class_id();
+        echo 'Clase de envío: ' . $shipping_class_id . '<br>';
+    }
+});
+add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2); */
 
-  
-add_action('template_redirect', function() {
+add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
+
+ 
+function custom_adjust_shipping_methods($rates, $package) {
+    $all_products_free_shipping = true;
+    $free_shipping_slug = 'despacho-gratis';
+    $flat_rate_method = 'flat_rate';  // Método de envío "Precio Fijo"
+
+    // Verificar si todos los productos califican para "Envío gratis"
+    foreach (WC()->cart->get_cart() as $cart_item) {
+        $product = wc_get_product($cart_item['product_id']);
+        $shipping_class_slug = $product->get_shipping_class();
+
+        // Si algún producto no tiene la clase "despacho-gratis", no se aplica "Envío gratis"
+        if ($shipping_class_slug !== $free_shipping_slug) {
+            $all_products_free_shipping = false;
+            break;
+        }
+    }
+
+    // Si todos los productos son "despacho-gratis", eliminar "Precio Fijo" y mostrar "Envío Gratis"
+    if ($all_products_free_shipping) {
+        foreach ($rates as $rate_id => $rate) {
+            // Eliminar todos los métodos que no sean "Envío gratis"
+            if ($rate->method_id !== 'free_shipping') {
+                unset($rates[$rate_id]);
+            } else {
+                // Seleccionar "Envío Gratis" por defecto
+                $rates[$rate_id]->cost = 0; // Asegura que el costo sea 0
+            }
+        }
+    } else {
+        // Si hay productos que no son "despacho-gratis", eliminar "Envío gratis" y dejar los demás métodos
+        foreach ($rates as $rate_id => $rate) {
+            if ($rate->method_id === 'free_shipping') {
+                unset($rates[$rate_id]);
+            }
+        }
+    }
+
+    return $rates;
+}
+
+
+
+// Función para obtener el costo de envío según la clase de envío
+function get_shipping_cost_for_class($class_id) {
+    if (!$class_id) {
+        return null; // Sin clase de envío asignada
+    }
+
+    // Obtener zonas de envío y métodos disponibles
+    $zones = WC_Shipping_Zones::get_zones();
+
+    foreach ($zones as $zone) {
+        foreach ($zone['shipping_methods'] as $method) {
+            // Verificar si el método tiene configuraciones de costos por clase
+            if ($method->supports('shipping-zones') && isset($method->instance_id)) {
+                $class_costs = $method->get_option('class_cost_' . $class_id); // Obtener el costo de la clase
+                if ($class_costs) {
+                    // Extraer el valor numérico del costo (eliminar etiquetas como "[qty]")
+                    return wc_format_decimal(preg_replace('/\D/', '', $class_costs));
+                }
+            }
+        }
+    }
+
+    return null; // No se encontró un costo definido
+}
+
+/* add_action('template_redirect', function() {
     // Solo ejecutar si estamos en la página del carrito
     if (is_cart()) {
         // Forzar la recalculación de las tarifas de envío
@@ -578,7 +655,7 @@ function remove_free_shipping_option($methods) {
 
     return $methods;
 } 
-
+ */
 
 
 /* error_log('Product ID: ' . $product_id . ' | Shipping Class Slug: ' . $shipping_class_slug); */

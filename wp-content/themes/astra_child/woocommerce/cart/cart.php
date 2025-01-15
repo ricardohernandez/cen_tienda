@@ -42,34 +42,7 @@ do_action( 'woocommerce_before_cart' ); ?>
 
                     <?php
 
-                    
-                    // Obtener todas las zonas de envío
-                    $shipping_zones = WC_Shipping_Zones::get_zones();
-                    /* $default_shipping_cost = 3000;  */
-
-                    // Buscar la tarifa plana en las zonas de envío
-                    foreach ($shipping_zones as $zone) {
-                        $shipping_methods = $zone['shipping_methods'];
-                        foreach ($shipping_methods as $method) {
-                            if ($method->id === 'flat_rate' && $method->is_enabled()) {
-                                $default_shipping_cost = $method->get_option('cost');
-                                break 2;
-                            }
-                        }
-                    }
-
-                    // Si no se encontró en las zonas, buscar en la zona 0 (resto del mundo)
-                    if (!$default_shipping_cost) {
-                        $zone_0 = new WC_Shipping_Zone(0);
-                        $shipping_methods = $zone_0->get_shipping_methods();
-                        foreach ($shipping_methods as $method) {
-                            if ($method->id === 'flat_rate' && $method->is_enabled()) {
-                                $default_shipping_cost = $method->get_option('cost');
-                                break;
-                            }
-                        }
-                    }
-
+                   
                     foreach ( WC()->cart->get_cart() as $cart_item_key => $cart_item ) {
                         $_product   = apply_filters( 'woocommerce_cart_item_product', $cart_item['data'], $cart_item, $cart_item_key );
                         $product_id = apply_filters( 'woocommerce_cart_item_product_id', $cart_item['product_id'], $cart_item, $cart_item_key );
@@ -182,18 +155,18 @@ do_action( 'woocommerce_before_cart' ); ?>
 
                                 <td class="product-shipping" data-title="<?php esc_attr_e( 'Shipping', 'woocommerce' ); ?>">
                                     <?php
-                                    // Obtener la clase de envío del producto
-                                    $shipping_class_slug = $_product->get_shipping_class();
-                                    
-                                    if ($shipping_class_slug === 'despacho-gratis') {
-                                        echo '<span class="free-shipping">' . esc_html__('Free Shipping', 'woocommerce') . '</span>';
+                                    $shipping_class_id = $_product->get_shipping_class_id();
+                                    $shipping_cost = get_shipping_cost_for_class( $shipping_class_id ); 
+                                    error_log("costo:".$shipping_cost);
+
+                                    if ( $shipping_cost !== null ) {
+                                        echo wc_price( $shipping_cost );
                                     } else {
-                                        // Mostrar el costo de envío por defecto
-                                        echo wc_price($default_shipping_cost);
-                                        /* echo wc_price($default_shipping_cost * $cart_item['quantity']); */
+                                        echo __( 'Envio gratuito', 'woocommerce' );
                                     }
                                     ?>
                                 </td>
+
 
                             </tr>
                             <?php
