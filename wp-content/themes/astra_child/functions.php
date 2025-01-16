@@ -478,7 +478,7 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
     }
 });  */
 
-add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
+/* add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
 
 function custom_adjust_shipping_methods($rates, $package) {
     $all_products_free_shipping = true;
@@ -544,7 +544,7 @@ function get_shipping_cost_for_class($class_id) {
     }
 
     return null; // No se encontró un costo definido
-}
+} */
  
 add_action('woocommerce_after_cart', 'mostrar_productos_similares_carrito');
 

@@ -1689,3 +1689,77 @@ Integration: none
 2025-01-16T06:49:25+00:00 DEBUG Shipping method ID: flexible_shipping_single:8 CONTEXT: {"uid":"ac455ea","section":"the result of shipping method's usage"}
 2025-01-16T06:49:25+00:00 DEBUG Shipping method title: envio express (gratis) CONTEXT: {"uid":"ac455ea","section":"the result of shipping method's usage"}
 2025-01-16T06:49:25+00:00 DEBUG Shipping cost added. CONTEXT: {"uid":"ac455ea","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Method settings:
+ Enabled: yes
+ Method Title: Costo de envío
+ Method Description: 
+ Tax status: Taxable
+ Costs includes tax: no
+ Free Shipping: 40000
+ Free Shipping Label: Gratis
+ 'Left to free shipping' notice: yes
+ Rules Calculation: Sum
+ Cart Calculation: Package value
+ Visibility (Show only for logged in users): no
+ Default: no
+ Debug mode: no
+Integration: none
+ CONTEXT: {"uid":"98022f0","section":"shipping method configuration"}
+2025-01-16T06:51:30+00:00 DEBUG Contents value: 49000 CLP CONTEXT: {"uid":"98022f0","section":"input data"}
+2025-01-16T06:51:30+00:00 DEBUG Contents weight: N/D CONTEXT: {"uid":"98022f0","section":"input data"}
+2025-01-16T06:51:30+00:00 DEBUG Rule 1: CONTEXT: {"uid":"98022f0","section":"rules (not triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Condition: Price; min: 0; max: 29999; input data: 49000; matched: no CONTEXT: {"uid":"98022f0","section":"rules (not triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG Rule 2: CONTEXT: {"uid":"98022f0","section":"rules (not triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Condition: Price; min: 30000; max: 39999; input data: 49000; matched: no CONTEXT: {"uid":"98022f0","section":"rules (not triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG Rule 3: CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Condition: Price; min: 40000; max: 3999999; input data: 49000; matched: yes CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Matched items: prod 10 (qty: 2), prod 6 (qty: 1), prod3 (qty: 1), prod5 (qty: 4) CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Matched items cost: 49000 CLP CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Matched items weight: N/D CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Rule costs: CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG     rule cost is: 0 CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG    Calculated rule cost: 0 CLP CONTEXT: {"uid":"98022f0","section":"rules (triggered)"}
+2025-01-16T06:51:30+00:00 DEBUG Used and displayed in the cart/checkout: yes CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Calculated shipping cost: 0 CLP CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Free shipping: yes CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Shipping cost after free shipping applied: 0 CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Shipping method ID: flexible_shipping_single:8 CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Shipping method title: Costo de envío (Gratis) CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:30+00:00 DEBUG Shipping cost added. CONTEXT: {"uid":"98022f0","section":"the result of shipping method's usage"}
+2025-01-16T06:51:36+00:00 DEBUG Method settings:
+ Enabled: yes
+ Method Title: Costo de envío
+ Method Description: 
+ Tax status: Taxable
+ Costs includes tax: no
+ Free Shipping: 40000
+ Free Shipping Label: Gratis
+ 'Left to free shipping' notice: yes
+ Rules Calculation: Sum
+ Cart Calculation: Package value
+ Visibility (Show only for logged in users): no
+ Default: no
+ Debug mode: no
+Integration: none
+ CONTEXT: {"uid":"bfab24b","section":"shipping method configuration"}
+2025-01-16T06:51:36+00:00 DEBUG Contents value: 44000 CLP CONTEXT: {"uid":"bfab24b","section":"input data"}
+2025-01-16T06:51:36+00:00 DEBUG Contents weight: N/D CONTEXT: {"uid":"bfab24b","section":"input data"}
+2025-01-16T06:51:36+00:00 DEBUG Rule 1: CONTEXT: {"uid":"bfab24b","section":"rules (not triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Condition: Price; min: 0; max: 29999; input data: 44000; matched: no CONTEXT: {"uid":"bfab24b","section":"rules (not triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG Rule 2: CONTEXT: {"uid":"bfab24b","section":"rules (not triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Condition: Price; min: 30000; max: 39999; input data: 44000; matched: no CONTEXT: {"uid":"bfab24b","section":"rules (not triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG Rule 3: CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Condition: Price; min: 40000; max: 3999999; input data: 44000; matched: yes CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Matched items: prod 10 (qty: 2), prod 6 (qty: 1), prod3 (qty: 1), prod5 (qty: 3) CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Matched items cost: 44000 CLP CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Matched items weight: N/D CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Rule costs: CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG     rule cost is: 0 CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG    Calculated rule cost: 0 CLP CONTEXT: {"uid":"bfab24b","section":"rules (triggered)"}
+2025-01-16T06:51:36+00:00 DEBUG Used and displayed in the cart/checkout: yes CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
+2025-01-16T06:51:36+00:00 DEBUG Calculated shipping cost: 0 CLP CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
+2025-01-16T06:51:36+00:00 DEBUG Free shipping: yes CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
+2025-01-16T06:51:36+00:00 DEBUG Shipping cost after free shipping applied: 0 CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
+2025-01-16T06:51:36+00:00 DEBUG Shipping method ID: flexible_shipping_single:8 CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
+2025-01-16T06:51:36+00:00 DEBUG Shipping method title: Costo de envío (Gratis) CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
+2025-01-16T06:51:37+00:00 DEBUG Shipping cost added. CONTEXT: {"uid":"bfab24b","section":"the result of shipping method's usage"}
