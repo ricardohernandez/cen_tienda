@@ -393,3 +393,168 @@
 [16-Jan-2025 05:06:30 UTC] costo:1
 [16-Jan-2025 05:06:30 UTC] costo:2
 [16-Jan-2025 05:06:30 UTC] costo:2
+[16-Jan-2025 05:09:07 UTC] costo:
+[16-Jan-2025 05:09:07 UTC] costo:3
+[16-Jan-2025 05:09:07 UTC] costo:3
+[16-Jan-2025 05:09:07 UTC] costo:1
+[16-Jan-2025 05:09:07 UTC] costo:2
+[16-Jan-2025 05:09:07 UTC] costo:2
+[16-Jan-2025 05:09:44 UTC] costo:
+[16-Jan-2025 05:09:44 UTC] costo:3
+[16-Jan-2025 05:09:44 UTC] costo:3
+[16-Jan-2025 05:09:44 UTC] costo:1
+[16-Jan-2025 05:09:44 UTC] costo:2
+[16-Jan-2025 05:09:44 UTC] costo:2
+[16-Jan-2025 05:11:22 UTC] costo:
+[16-Jan-2025 05:11:22 UTC] costo:3
+[16-Jan-2025 05:11:22 UTC] costo:3
+[16-Jan-2025 05:11:22 UTC] costo:1
+[16-Jan-2025 05:11:22 UTC] costo:2
+[16-Jan-2025 05:11:22 UTC] costo:2
+[16-Jan-2025 05:58:42 UTC] costo:
+[16-Jan-2025 05:58:42 UTC] costo:3
+[16-Jan-2025 05:58:42 UTC] costo:3
+[16-Jan-2025 05:58:42 UTC] costo:1
+[16-Jan-2025 05:58:42 UTC] costo:2
+[16-Jan-2025 05:58:42 UTC] costo:2
+[16-Jan-2025 05:59:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_shipping_cost_for_class() in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\woocommerce\cart\cart.php:159
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php(345): include()
+#1 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\shortcodes\class-wc-shortcode-cart.php(101): wc_get_template('cart/cart.php')
+#2 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-shortcodes.php(72): WC_Shortcode_Cart::output(Array)
+#3 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-shortcodes.php(85): WC_Shortcodes::shortcode_wrapper(Array)
+#4 C:\xampp\htdocs\wordpress\wp-includes\shortcodes.php(434): WC_Shortcodes::cart(Array, '', 'woocommerce_car...')
+#5 [internal function]: do_shortcode_tag(Array)
+#6 C:\xampp\htdocs\wordpress\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(woocom...', 'do_shortcode_ta...', '[woocommerce_ca...')
+#7 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): do_shortcode('[woocommerce_ca...')
+#8 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(205): WP_Hook->apply_filters('[woocommerce_ca...', Array)
+#9 C:\xampp\htdocs\wordpress\wp-includes\post-template.php(256): apply_filters('the_content', '<!-- wp:shortco...')
+#10 C:\xampp\htdocs\wordpress\wp-content\themes\astra\template-parts\single\content-header.php(37): the_content()
+#11 C:\xampp\htdocs\wordpress\wp-includes\template.php(812): require('C:\\xampp\\htdocs...')
+#12 C:\xampp\htdocs\wordpress\wp-includes\template.php(745): load_template('C:\\xampp\\htdocs...', false, Array)
+#13 C:\xampp\htdocs\wordpress\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#14 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\template-parts.php(374): get_template_part('template-parts/...')
+#15 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): astra_entry_content_single_page_template('')
+#16 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#17 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#18 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\core\theme-hooks.php(450): do_action('astra_entry_con...')
+#19 C:\xampp\htdocs\wordpress\wp-content\themes\astra\template-parts\content-page.php(28): astra_entry_content_single_page()
+#20 C:\xampp\htdocs\wordpress\wp-includes\template.php(812): require('C:\\xampp\\htdocs...')
+#21 C:\xampp\htdocs\wordpress\wp-includes\template.php(745): load_template('C:\\xampp\\htdocs...', false, Array)
+#22 C:\xampp\htdocs\wordpress\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#23 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(110): get_template_part('template-parts/...', 'page')
+#24 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Astra_Loop->template_parts_page('')
+#25 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#26 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#27 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(198): do_action('astra_page_temp...')
+#28 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(175): Astra_Loop->loop_markup(true)
+#29 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Astra_Loop->loop_markup_page('')
+#30 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#31 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#32 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\core\theme-hooks.php(265): do_action('astra_content_p...')
+#33 C:\xampp\htdocs\wordpress\wp-content\themes\astra\page.php(32): astra_content_page_loop()
+#34 C:\xampp\htdocs\wordpress\wp-includes\template-loader.php(106): include('C:\\xampp\\htdocs...')
+#35 C:\xampp\htdocs\wordpress\wp-blog-header.php(19): require_once('C:\\xampp\\htdocs...')
+#36 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#37 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\woocommerce\cart\cart.php on line 159
+[16-Jan-2025 06:00:27 UTC] costo:
+[16-Jan-2025 06:00:27 UTC] costo:3
+[16-Jan-2025 06:00:27 UTC] costo:3
+[16-Jan-2025 06:00:27 UTC] costo:1
+[16-Jan-2025 06:00:27 UTC] costo:2
+[16-Jan-2025 06:00:27 UTC] costo:2
+[16-Jan-2025 06:00:49 UTC] costo:
+[16-Jan-2025 06:00:49 UTC] costo:3
+[16-Jan-2025 06:00:49 UTC] costo:3
+[16-Jan-2025 06:00:49 UTC] costo:1
+[16-Jan-2025 06:00:49 UTC] costo:2
+[16-Jan-2025 06:00:49 UTC] costo:2
+[16-Jan-2025 06:01:25 UTC] costo:
+[16-Jan-2025 06:01:25 UTC] costo:3
+[16-Jan-2025 06:01:25 UTC] costo:3
+[16-Jan-2025 06:01:25 UTC] costo:1
+[16-Jan-2025 06:01:25 UTC] costo:2
+[16-Jan-2025 06:01:25 UTC] costo:2
+[16-Jan-2025 06:01:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_shipping_cost_for_class() in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\woocommerce\cart\cart.php:159
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php(345): include()
+#1 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\shortcodes\class-wc-shortcode-cart.php(101): wc_get_template('cart/cart.php')
+#2 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-shortcodes.php(72): WC_Shortcode_Cart::output(Array)
+#3 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-shortcodes.php(85): WC_Shortcodes::shortcode_wrapper(Array)
+#4 C:\xampp\htdocs\wordpress\wp-includes\shortcodes.php(434): WC_Shortcodes::cart(Array, '', 'woocommerce_car...')
+#5 [internal function]: do_shortcode_tag(Array)
+#6 C:\xampp\htdocs\wordpress\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(woocom...', 'do_shortcode_ta...', '[woocommerce_ca...')
+#7 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): do_shortcode('[woocommerce_ca...')
+#8 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(205): WP_Hook->apply_filters('[woocommerce_ca...', Array)
+#9 C:\xampp\htdocs\wordpress\wp-includes\post-template.php(256): apply_filters('the_content', '<!-- wp:shortco...')
+#10 C:\xampp\htdocs\wordpress\wp-content\themes\astra\template-parts\single\content-header.php(37): the_content()
+#11 C:\xampp\htdocs\wordpress\wp-includes\template.php(812): require('C:\\xampp\\htdocs...')
+#12 C:\xampp\htdocs\wordpress\wp-includes\template.php(745): load_template('C:\\xampp\\htdocs...', false, Array)
+#13 C:\xampp\htdocs\wordpress\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#14 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\template-parts.php(374): get_template_part('template-parts/...')
+#15 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): astra_entry_content_single_page_template('')
+#16 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#17 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#18 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\core\theme-hooks.php(450): do_action('astra_entry_con...')
+#19 C:\xampp\htdocs\wordpress\wp-content\themes\astra\template-parts\content-page.php(28): astra_entry_content_single_page()
+#20 C:\xampp\htdocs\wordpress\wp-includes\template.php(812): require('C:\\xampp\\htdocs...')
+#21 C:\xampp\htdocs\wordpress\wp-includes\template.php(745): load_template('C:\\xampp\\htdocs...', false, Array)
+#22 C:\xampp\htdocs\wordpress\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#23 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(110): get_template_part('template-parts/...', 'page')
+#24 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Astra_Loop->template_parts_page('')
+#25 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#26 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#27 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(198): do_action('astra_page_temp...')
+#28 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(175): Astra_Loop->loop_markup(true)
+#29 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Astra_Loop->loop_markup_page('')
+#30 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#31 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#32 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\core\theme-hooks.php(265): do_action('astra_content_p...')
+#33 C:\xampp\htdocs\wordpress\wp-content\themes\astra\page.php(32): astra_content_page_loop()
+#34 C:\xampp\htdocs\wordpress\wp-includes\template-loader.php(106): include('C:\\xampp\\htdocs...')
+#35 C:\xampp\htdocs\wordpress\wp-blog-header.php(19): require_once('C:\\xampp\\htdocs...')
+#36 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#37 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\woocommerce\cart\cart.php on line 159
+[16-Jan-2025 06:02:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_shipping_cost_for_class() in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\woocommerce\cart\cart.php:159
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php(345): include()
+#1 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\shortcodes\class-wc-shortcode-cart.php(101): wc_get_template('cart/cart.php')
+#2 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-shortcodes.php(72): WC_Shortcode_Cart::output(Array)
+#3 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-shortcodes.php(85): WC_Shortcodes::shortcode_wrapper(Array)
+#4 C:\xampp\htdocs\wordpress\wp-includes\shortcodes.php(434): WC_Shortcodes::cart(Array, '', 'woocommerce_car...')
+#5 [internal function]: do_shortcode_tag(Array)
+#6 C:\xampp\htdocs\wordpress\wp-includes\shortcodes.php(273): preg_replace_callback('/\\[(\\[?)(woocom...', 'do_shortcode_ta...', '[woocommerce_ca...')
+#7 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): do_shortcode('[woocommerce_ca...')
+#8 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(205): WP_Hook->apply_filters('[woocommerce_ca...', Array)
+#9 C:\xampp\htdocs\wordpress\wp-includes\post-template.php(256): apply_filters('the_content', '<!-- wp:shortco...')
+#10 C:\xampp\htdocs\wordpress\wp-content\themes\astra\template-parts\single\content-header.php(37): the_content()
+#11 C:\xampp\htdocs\wordpress\wp-includes\template.php(812): require('C:\\xampp\\htdocs...')
+#12 C:\xampp\htdocs\wordpress\wp-includes\template.php(745): load_template('C:\\xampp\\htdocs...', false, Array)
+#13 C:\xampp\htdocs\wordpress\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#14 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\template-parts.php(374): get_template_part('template-parts/...')
+#15 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): astra_entry_content_single_page_template('')
+#16 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#17 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#18 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\core\theme-hooks.php(450): do_action('astra_entry_con...')
+#19 C:\xampp\htdocs\wordpress\wp-content\themes\astra\template-parts\content-page.php(28): astra_entry_content_single_page()
+#20 C:\xampp\htdocs\wordpress\wp-includes\template.php(812): require('C:\\xampp\\htdocs...')
+#21 C:\xampp\htdocs\wordpress\wp-includes\template.php(745): load_template('C:\\xampp\\htdocs...', false, Array)
+#22 C:\xampp\htdocs\wordpress\wp-includes\general-template.php(206): locate_template(Array, true, false, Array)
+#23 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(110): get_template_part('template-parts/...', 'page')
+#24 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Astra_Loop->template_parts_page('')
+#25 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#26 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#27 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(198): do_action('astra_page_temp...')
+#28 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\class-astra-loop.php(175): Astra_Loop->loop_markup(true)
+#29 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Astra_Loop->loop_markup_page('')
+#30 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#31 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#32 C:\xampp\htdocs\wordpress\wp-content\themes\astra\inc\core\theme-hooks.php(265): do_action('astra_content_p...')
+#33 C:\xampp\htdocs\wordpress\wp-content\themes\astra\page.php(32): astra_content_page_loop()
+#34 C:\xampp\htdocs\wordpress\wp-includes\template-loader.php(106): include('C:\\xampp\\htdocs...')
+#35 C:\xampp\htdocs\wordpress\wp-blog-header.php(19): require_once('C:\\xampp\\htdocs...')
+#36 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#37 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\woocommerce\cart\cart.php on line 159

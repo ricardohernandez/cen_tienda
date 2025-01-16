@@ -34,7 +34,7 @@ do_action( 'woocommerce_before_cart' ); ?>
                         <th class="product-price"><?php esc_html_e( 'Price', 'woocommerce' ); ?></th>
                         <th class="product-quantity"><?php esc_html_e( 'Quantity', 'woocommerce' ); ?></th>
                         <th class="product-subtotal"><?php esc_html_e( 'Subtotal', 'woocommerce' ); ?></th>
-                        <th class="product-shipping"><?php esc_html_e( 'Shipping', 'woocommerce' ); ?></th>
+                       <!--  <th class="product-shipping"><?php esc_html_e( 'Shipping', 'woocommerce' ); ?></th> -->
                     </tr>
                 </thead>
                 <tbody>
@@ -155,7 +155,7 @@ do_action( 'woocommerce_before_cart' ); ?>
 
                                 <td class="product-shipping" data-title="<?php esc_attr_e( 'Shipping', 'woocommerce' ); ?>">
                                     <?php
-                                    $shipping_class_id = $_product->get_shipping_class_id();
+                                   /*  $shipping_class_id = $_product->get_shipping_class_id();
                                     $shipping_cost = get_shipping_cost_for_class( $shipping_class_id ); 
                                     error_log("costo:".$shipping_cost);
 
@@ -163,7 +163,7 @@ do_action( 'woocommerce_before_cart' ); ?>
                                         echo wc_price( $shipping_cost );
                                     } else {
                                         echo __( 'Envio gratuito', 'woocommerce' );
-                                    }
+                                    } */
                                     ?>
                                 </td>
 

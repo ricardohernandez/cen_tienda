@@ -1219,9 +1219,9 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
         font-weight: bold;
     }
     
-    /* button[name="update_cart"] {
+    /*  button[name="update_cart"] {
         display: none !important;
-    } */
+    }   */
 
     .coupon {
         display: flex;

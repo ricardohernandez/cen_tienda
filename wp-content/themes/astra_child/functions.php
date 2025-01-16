@@ -476,7 +476,7 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
         $shipping_class_id = $product->get_shipping_class_id();
         echo 'Clase de envío: ' . $shipping_class_id . '<br>';
     }
-}); */
+});  */
 
 add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
 
@@ -519,7 +519,6 @@ function custom_adjust_shipping_methods($rates, $package) {
 
     return $rates;
 }
-
 
 
 // Función para obtener el costo de envío según la clase de envío
