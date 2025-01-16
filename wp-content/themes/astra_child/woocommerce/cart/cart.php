@@ -177,7 +177,6 @@ do_action( 'woocommerce_before_cart' ); ?>
 
                     <tr>
                         <td colspan="6" class="actions">
-
                             <button type="submit" class="button<?php echo esc_attr( wc_wp_theme_get_element_class_name( 'button' ) ? ' ' . wc_wp_theme_get_element_class_name( 'button' ) : '' ); ?>" name="update_cart" value="<?php esc_attr_e( 'Update cart', 'woocommerce' ); ?>"><?php esc_html_e( 'Update cart', 'woocommerce' ); ?></button>
                             <?php do_action( 'woocommerce_cart_actions' ); ?>
                             <?php wp_nonce_field( 'woocommerce-cart', 'woocommerce-cart-nonce' ); ?>

@@ -1038,85 +1038,122 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
         color: red;
     }
 
-
-    @media (max-width: 768px) {
-        .woocommerce-cart-wrapper {
-            display: block;  
-            width: 100%;
-        }
-    
-        .woocommerce-cart-totals {
-            width: 100%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-            background: #fff;
-            margin-bottom: 20px;  
-        }
-    
-        .woocommerce .cart-collaterals .cart_totals, 
-        .woocommerce-page .cart-collaterals .cart_totals {
-            width: 100%;
-        }
-    
-        .woocommerce-cart-table {
-            width: 100%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-            background: #fff;
-        }
-    }
-    
     @media (min-width: 768px) {
+        /* Contenedor principal */
         .woocommerce-cart-wrapper {
-            margin-top:10px;
             display: flex;
-            flex-wrap: nowrap;
-            gap: 20px;
+            width: 100%!important;
+            flex-wrap: wrap;
             align-items: flex-start;
+            margin-bottom: 20px;
         }
     
-        .woocommerce-cart-totals {
-            width: 40%;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-            background: #fff;
-        }
-    
-        .woocommerce .cart-collaterals .cart_totals, 
-        .woocommerce-page .cart-collaterals .cart_totals {
-            width: 100%;
-        }
-    
+        /* Tabla de productos: 60% del ancho menos margen derecho */
         .woocommerce-cart-table {
-            width: 60%;
+            width: calc(60% - 10px); /* Resta el margen derecho */
+            margin-right: 10px; /* Espaciado entre tabla y resumen */
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             border-radius: 8px;
             background: #fff;
         }
     
-        .shop_table{
+        /* Resumen: 40% del ancho menos margen izquierdo */
+        .woocommerce-cart-totals {
+            width: calc(40% - 10px); /* Resta el margen izquierdo */
+            margin-left: 10px; /* Espaciado entre tabla y resumen */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            background: #fff;
+        }
+    
+        /* Productos relacionados: ocupa toda la fila */
+        .productos-similares-wrapper {
+            width: 100%;
+            margin-top: 20px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+    
+        /* Diseño de cuadrícula para productos relacionados */
+        .productos-similares-wrapper ul {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+    
+        .productos-similares-titulo {
+            font-size: 18px!important;
+            font-weight: bold!important;
+            margin-bottom: 10px!important;
+        }
+    
+        /* Ajuste de tablas */
+        .shop_table {
             width: 100%;
             border-collapse: collapse;
         }
-
-        .shop_table thead th{
-            font-size: 16px!important;
-          }
-
-        .shop_table tbody td{
+    
+        .shop_table thead th {
             font-size: 16px!important;
         }
-
-        /* cart_totals  */
-
-
-
+    
+        .shop_table tbody td {
+            font-size: 16px!important;
+        }
+    
         .woocommerce-js .quantity .qty {
-             font-size: 14px;
+            font-size: 14px;
         }
 
+        .woocommerce-cart .cart-collaterals .cart_totals{
+            width: 100%;
+        }
     }
     
+    @media (max-width: 768px) {
+        /* Contenedor principal: se apilan los elementos */
+        .woocommerce-cart-wrapper {
+            display: block; /* Los hijos se apilan verticalmente */
+        }
+
+        /* Tabla del carrito ocupa el 100% */
+        .woocommerce-cart-table {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        /* Resumen del carrito ocupa el 100% */
+        .woocommerce-cart-totals {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        /* Productos relacionados ocupa el 100% */
+        .productos-similares-wrapper {
+            width: 100%;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .productos-similares-wrapper ul {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Asegura que se adapte a pantallas pequeñas */
+            gap: 15px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+    }
+
+ 
 
     .woocommerce-cart-form {
         padding: 20px;
@@ -1182,6 +1219,10 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
         font-weight: bold;
     }
     
+    /* button[name="update_cart"] {
+        display: none !important;
+    } */
+
     .coupon {
         display: flex;
         align-items: center;
@@ -1251,3 +1292,5 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     .entry-content .woocommerce-message, .entry-content .woocommerce-error, .entry-content .woocommerce-info{
         padding-bottom: .1em;
     }
+
+ 

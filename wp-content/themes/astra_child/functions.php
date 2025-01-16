@@ -547,3 +547,63 @@ function get_shipping_cost_for_class($class_id) {
     return null; // No se encontró un costo definido
 }
  
+add_action('woocommerce_after_cart', 'mostrar_productos_similares_carrito');
+
+function mostrar_productos_similares_carrito() {
+    // Obtén los productos en el carrito
+    $cart_items = WC()->cart->get_cart();
+    $product_ids = array();
+
+    foreach ($cart_items as $item) {
+        $product_ids[] = $item['product_id'];
+    }
+
+    if (!empty($product_ids)) {
+        // Obtén las categorías de los productos en el carrito
+        $categories = array();
+        foreach ($product_ids as $product_id) {
+            $terms = wp_get_post_terms($product_id, 'product_cat', array('fields' => 'ids'));
+            if (!is_wp_error($terms) && !empty($terms)) {
+                $categories = array_merge($categories, $terms);
+            }
+        }
+
+        // Asegúrate de que no haya categorías duplicadas
+        $categories = array_unique($categories);
+
+        // Configura los argumentos de la consulta
+        $args = array(
+            'post_type' => 'product',
+            'posts_per_page' => 4, // Cambia este valor si quieres mostrar más productos
+            'post__not_in' => $product_ids, // Excluye los productos ya en el carrito
+            'tax_query' => array(
+                array(
+                    'taxonomy' => 'product_cat',
+                    'field' => 'term_id',
+                    'terms' => $categories,
+                ),
+            ),
+        );
+
+        // Realiza la consulta
+        $related_products = new WP_Query($args);
+
+        // Muestra los productos relacionados
+        if ($related_products->have_posts()) {
+            echo '<div class="productos-similares-wrapper">';
+            echo '<h2 class="productos-similares-titulo">' . __('Productos similares', 'woocommerce') . '</h2>';
+            echo '<ul class="productos-similares products">';
+
+            while ($related_products->have_posts()) {
+                $related_products->the_post();
+                wc_get_template_part('content', 'product');
+            }
+
+            echo '</ul>';
+            echo '</div>';
+        }
+
+        wp_reset_postdata();
+    }
+}
+    
