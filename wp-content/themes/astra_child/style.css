@@ -1293,4 +1293,32 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
         padding-bottom: .1em;
     }
 
- 
+    .envio-gratis-barra {
+        padding: 16px 24px 20px;
+        text-align: center;
+        background:#F5F5F5;
+        font-family: Arial, sans-serif;
+    }
+    
+    .barra-progreso {
+        position: relative;
+        height: 10px;
+        background-color: #e0e0e0;
+        border-radius: 10px;
+        overflow: hidden;
+        margin: 10px 0;
+    }
+    
+    .progreso {
+        height: 100%;
+        border-radius: 10px;
+        transition: width 0.3s ease;
+    }
+    
+    .mensaje-envio {
+        font-family:Inter, sans-serif ;
+        font-size: 16px;
+        color: #333;
+    }
+
+    

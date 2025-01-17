@@ -545,6 +545,84 @@ function get_shipping_cost_for_class($class_id) {
 
     return null; // No se encontró un costo definido
 } */
+
+
+// Añadir la barra de progreso como fragmento del carrito
+add_filter('woocommerce_add_to_cart_fragments', 'actualizar_envio_gratis_barra');
+
+function actualizar_envio_gratis_barra($fragments) {
+    // Obtén la configuración del envío gratuito
+    $shipping_settings = get_option('woocommerce_flexible_shipping_single_8_settings');
+    $rules = json_decode($shipping_settings['method_rules'], true);
+    $free_shipping_threshold = $shipping_settings['method_free_shipping'];
+
+    // Obtén el total del carrito sin incluir envío
+    $cart_total_without_shipping = WC()->cart->get_cart_contents_total();
+
+    // Calcula el porcentaje hacia el umbral de envío gratuito
+    $max = $rules[0]['conditions'][0]['max']; // Máximo de la regla
+    $percentage = ($cart_total_without_shipping / $max) * 100;
+
+    // Limita el porcentaje al 100%
+    $percentage = ($percentage > 100) ? 100 : $percentage;
+
+    // Calcula cuánto falta para el envío gratuito
+    $amount_remaining = $max - $cart_total_without_shipping;
+
+    // Define el mensaje de progreso
+    $message = ($percentage == 100) 
+        ? '¡Felicidades! Aprovecha tu envío gratis agregando más productos.' 
+        : 'Añade ' . wc_price($amount_remaining) . ' más para obtener envío gratuito.';
+
+    // Generar el contenido de la barra
+    ob_start();
+    ?>
+    <div class="envio-gratis-barra">
+        <div class="barra-progreso">
+            <div class="progreso" style="width: <?php echo $percentage; ?>%; background-color: <?php echo ($percentage == 100) ? '#4CAF50' : '#6E30E8'; ?>;"></div>
+        </div>
+        <p class="mensaje-envio"><?php echo $message; ?></p>
+    </div>
+    <?php
+    $fragments['.envio-gratis-barra'] = ob_get_clean();
+
+    return $fragments;
+}
+
+
+
+add_filter( 'woocommerce_package_rates', 'check_free_shipping_trigger', 10, 2 );
+
+function check_free_shipping_trigger( $rates, $package ) {
+    foreach ( $rates as $rate_id => $rate ) {
+        // Reemplaza 'free_shipping' con el ID o el nombre del método de envío gratuito configurado
+        if ( strpos( $rate_id, 'table_rate' ) !== false && $rate->method_id === 'table_rate' ) {
+            // Inspecciona las propiedades de $rate para verificar detalles
+            $cost = $rate->cost; // Costo actual de este método
+            $label = $rate->label; // Etiqueta del método de envío
+            $id = $rate->id; // ID del método de envío
+
+            // Si encuentras el método de envío gratuito
+            if ( $label === 'Envío gratuito' || $cost == 0 ) {
+                // Aquí puedes guardar o usar el valor activador
+                error_log( "Envío gratuito activado por regla de Table Rate Shipping." );
+            }
+        }
+    }
+
+    return $rates;
+}
+
+add_action( 'woocommerce_cart_calculate_fees', 'check_free_shipping_threshold' );
+
+function check_free_shipping_threshold() {
+    $cart_subtotal = WC()->cart->get_subtotal();
+    $shipping_total = WC()->cart->get_shipping_total();
+     
+    // Umbral configurado para envío gratuito en el plugin
+    $free_shipping_threshold = 40000; // Cambia este valor al que configuraste en el plugin
+    error_log($free_shipping_threshold." | ".$cart_subtotal." | ".$shipping_total); 
+}
  
 add_action('woocommerce_after_cart', 'mostrar_productos_similares_carrito');
 

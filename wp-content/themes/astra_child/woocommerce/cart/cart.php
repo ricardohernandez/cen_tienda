@@ -18,9 +18,12 @@
 defined( 'ABSPATH' ) || exit;
 
 do_action( 'woocommerce_before_cart' ); ?>
-
+ 
 <div class="woocommerce-cart-wrapper">
      <div class="woocommerce-cart-table">
+     
+        
+
         <form class="woocommerce-cart-form" action="<?php echo esc_url( wc_get_cart_url() ); ?>" method="post">
             <?php do_action( 'woocommerce_before_cart_table' ); ?>
             <h2><?php esc_html_e('Products', 'woocommerce'); ?></h2>
@@ -188,7 +191,12 @@ do_action( 'woocommerce_before_cart' ); ?>
             </table>
             <?php do_action( 'woocommerce_after_cart_table' ); ?>
         </form>
+
+        <div class="envio-gratis-barra"></div>
+
     </div>
+
+    
 
     <div class="woocommerce-cart-totals">
     <?php do_action( 'woocommerce_before_cart_collaterals' ); ?>
