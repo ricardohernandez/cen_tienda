@@ -571,7 +571,7 @@ function actualizar_envio_gratis_barra($fragments) {
 
     // Define el mensaje de progreso
     $message = ($percentage == 100) 
-        ? '¡Felicidades! Aprovecha tu envío gratis agregando más productos.' 
+        ? 'Aprovecha tu envío gratis agregando más productos.' 
         : 'Añade ' . wc_price($amount_remaining) . ' más para obtener envío gratuito.';
 
     // Generar el contenido de la barra
