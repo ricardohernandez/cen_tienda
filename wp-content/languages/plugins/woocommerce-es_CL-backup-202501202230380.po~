@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-12-08 07:50+0000\n"
+"PO-Revision-Date: 2025-01-20 22:29+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -12761,7 +12761,7 @@ msgstr "Retener el IVA"
 #: assets/client/blocks/cart.js:32 assets/client/blocks/checkout.js:17
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:29
 msgid "Collection from %s"
-msgstr ""
+msgstr "Recogida desde %s"
 
 #. Translators: %s location name.
 #: src/Blocks/Shipping/ShippingController.php:130
@@ -13384,7 +13384,8 @@ msgstr ""
 
 #: includes/wc-cart-functions.php:126
 msgid "Continue shopping"
-msgstr "Seguir comprando"
+msgstr ""
+"Seguir comprando\n"
 
 #: assets/client/admin/chunks/multichannel-marketing.js:1
 msgid ""
@@ -16074,7 +16075,7 @@ msgstr "Enviar a %s"
 #: assets/client/blocks/checkout.js:22 assets/client/blocks/checkout.js:28
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:30
 msgid "Delivery"
-msgstr ""
+msgstr "Envío"
 
 #: includes/shipping/legacy-local-delivery/class-wc-shipping-legacy-local-delivery.php:158
 msgid "Delivery fee"
@@ -21344,7 +21345,7 @@ msgstr "Gratis"
 #: assets/client/blocks/checkout-blocks/shipping-method-frontend.js:1
 #: assets/client/blocks/checkout.js:28
 msgid "free"
-msgstr ""
+msgstr "Gratis"
 
 #: assets/client/admin/chunks/marketplace.js:1
 msgid "Free download"
@@ -38260,7 +38261,7 @@ msgstr "Por favor, introduce una contraseña más fuerte."
 #. translators: %s field label
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:39
 msgid "Please enter a valid %s"
-msgstr ""
+msgstr "Por favor, introduce un correcto %s"
 
 #: assets/client/admin/product-editor/blocks/product-fields/schedule-sale/edit.js:1
 #: assets/client/admin/product-editor/index.js:2
@@ -45005,6 +45006,9 @@ msgstr ""
 #: assets/client/blocks/checkout.js:28
 msgid "Select how you would like to receive your order."
 msgstr ""
+"Selecciona cómo te gustaría recibir tu pedido. \n"
+"\n"
+"\n"
 
 #: assets/client/admin/chunks/analytics-report-downloads.js:1
 #: assets/client/admin/chunks/dashboard-charts.js:1
@@ -45858,7 +45862,7 @@ msgstr "Shinyanga"
 #: assets/client/blocks/checkout-blocks/shipping-method-frontend.js:1
 #: assets/client/blocks/checkout.js:28
 msgid "Ship"
-msgstr ""
+msgstr "Enviar"
 
 #: includes/admin/list-tables/class-wc-admin-list-table-orders.php:126
 #: src/Internal/Admin/Orders/ListTable.php:908
