@@ -19,22 +19,24 @@
  */
 
 // ** Database settings - You can get this info from your web host ** //
-/** The name of the database for WordPress */
-define( 'DB_NAME', 'wordpress' );
+ 
+// Detectar entorno (local o servidor)
+if ( $_SERVER['SERVER_NAME'] === 'localhost' || strpos( $_SERVER['SERVER_NAME'], '.local' ) !== false ) {
+    // Configuración para entorno local
+	define( 'DB_NAME', 'wordpress' );
+	define( 'DB_USER', 'root' );
+	define( 'DB_PASSWORD', '' );
+	define( 'DB_HOST', 'localhost' );
+} else {
+    // Configuración para el servidor (producción)
+    define( 'DB_NAME', 'ceningen_tienda' );
+    define( 'DB_USER', 'ceningen_tienda' );
+    define( 'DB_PASSWORD', 'fR{qR5.u8{EX' );
+    define( 'DB_HOST', 'localhost' ); 
+}
 
-/** Database username */
-define( 'DB_USER', 'root' );
 
-/** Database password */
-define( 'DB_PASSWORD', '' );
-
-/** Database hostname */
-define( 'DB_HOST', 'localhost' );
-
-/** Database charset to use in creating database tables. */
 define( 'DB_CHARSET', 'utf8mb4' );
-
-/** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
 
 /**#@+
