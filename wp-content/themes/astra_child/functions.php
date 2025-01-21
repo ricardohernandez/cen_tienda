@@ -685,6 +685,58 @@ function mostrar_productos_similares_carrito() {
 }
     
 
+ add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
+
+/* function custom_shipping_method_script() {
+         wp_enqueue_script(
+            'custom-shipping-method',
+            get_template_directory_uri() . '/js/custom-shipping-method.js',
+            array('jquery'),
+            '1.0',
+            true
+        );
+ } */
+
+
+ function custom_shipping_method_script() {
+    wp_enqueue_script(
+        'custom-shipping-method',
+        get_template_directory_uri() . '/assets/js/custom-shipping-method.js', // Ruta correcta del archivo
+        array('jquery'), // Dependencias
+        null, // Versión
+        true  // Cargar en el footer
+    );
+
+    // Pasar la variable `ajaxurl` a JavaScript
+    wp_localize_script('custom-shipping-method', 'ajaxurl', array(
+        'ajax_url' => admin_url('admin-ajax.php')
+    ));
+}
+
+
+add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
+
+add_action('woocommerce_after_shipping_rate', 'add_store_address_after_pickup_radio_button', 10, 2);
+
+function add_store_address_after_pickup_radio_button($method, $index) {
+    // Comprobar si el método de envío es "Retiro en Tienda"
+    if ('pickup_location:0' === $method->id) {
+        // Obtener la dirección de la tienda desde las configuraciones de WooCommerce
+        $store_address = get_option('woocommerce_store_address');
+        $store_city = get_option('woocommerce_store_city');
+        $store_postcode = get_option('woocommerce_store_postcode');
+        $store_country = WC()->countries->countries[get_option('woocommerce_default_country')];
+
+        // Combinar la dirección completa
+        $full_store_address = "{$store_address}, {$store_city}, {$store_postcode}, {$store_country}";
+
+        // Mostrar el texto con la dirección justo después del radio button
+        echo '<div class="woocommerce-store-address">';
+        echo '<p> ' . esc_html($full_store_address) . '</p>';
+        echo '</div>';
+    }
+}
+
 
 add_action('wp_footer', 'custom_footer_content');
 function custom_footer_content() {
