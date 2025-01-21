@@ -33,6 +33,8 @@ if ( $_SERVER['SERVER_NAME'] === 'localhost' || strpos( $_SERVER['SERVER_NAME'],
     define( 'DB_USER', 'ceningen_tienda' );
     define( 'DB_PASSWORD', 'fR{qR5.u8{EX' );
     define( 'DB_HOST', 'localhost' ); 
+	define( 'WP_HOME', 'https://cen-ingenieria.cl/tienda' );
+	define( 'WP_SITEURL', 'https://cen-ingenieria.cl/tienda' );
 }
 
 

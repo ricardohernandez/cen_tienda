@@ -1,2 +1,28 @@
 /vendor/
 wp-content/debug.log
+
+# Ignorar todo excepto archivos esenciales
+*
+
+# Permitir wp-content y sus subdirectorios
+!wp-content/
+wp-content/advanced-cache.php
+wp-content/cache/
+wp-content/backups/
+wp-content/uploads/
+wp-content/upgrade/
+
+# Configuración local o dependencias temporales (servidor)
+.idea/
+.vscode/
+*.log
+*.sql
+*.sql.gz
+node_modules/
+vendor/
+.env
+
+# Configuración estándar
+<none>`
+
+

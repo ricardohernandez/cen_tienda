@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-20 22:34+0000\n"
+"PO-Revision-Date: 2025-01-21 17:33+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -12766,7 +12766,7 @@ msgstr "Recogida desde %s"
 #. Translators: %s location name.
 #: src/Blocks/Shipping/ShippingController.php:130
 msgid "Collection from <strong>%s</strong>:"
-msgstr "Colección de <strong>%s</strong>:"
+msgstr "Recolección desde <strong>%s</strong>:"
 
 #: i18n/states.php:197
 msgid "Collines"
@@ -37934,7 +37934,7 @@ msgstr "Ubicación de retiro"
 #: assets/client/blocks/checkout.js:29
 #: assets/client/blocks/wc-shipping-method-pickup-location.js:232
 msgid "Pickup locations"
-msgstr ""
+msgstr "Retiro en local"
 
 #: includes/class-wc-countries.php:1230
 msgid "PIN Code"
@@ -46554,7 +46554,7 @@ msgstr ""
 
 #: assets/client/blocks/cart.js:43
 msgid "Shopping cart."
-msgstr ""
+msgstr "Carrito de compras"
 
 #: includes/admin/importers/class-wc-product-csv-importer-controller.php:651
 #: includes/admin/importers/class-wc-product-csv-importer-controller.php:815

@@ -32,5 +32,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 	astra_body_bottom();    
 	wp_footer(); 
 ?>
+
+<script>
+	jQuery(document).ready(function($) {
+		$('.astra-cart-drawer-title').each(function() {
+			if ($.trim($(this).text()) === 'Shopping Cart') {
+				$(this).text('Carrito de compras');
+			}
+		});
+	});
+</script>
+
+
 	</body>
 </html>
