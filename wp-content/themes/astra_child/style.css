@@ -1363,3 +1363,84 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
           }
         
     }
+
+
+    /***FOOTER******/
+
+
+    .custom-footer {
+        background-color: #2b0034;
+        color: white;
+        padding: 40px 20px;
+    }
+    
+    .custom-footer h3, .custom-footer h4 {
+        color: #00d8ff;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+    
+    .footer-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap; /* Permite que las columnas se ajusten en dispositivos pequeños */
+        max-width: 1200px; /* Ajusta el ancho al contenedor principal */
+        margin: 0 auto; /* Centra el contenido */
+        padding: 20px 0;
+        border-bottom: 1px solid #4a4a4a;
+    }
+    
+    .footer-column {
+        flex: 1 1 30%; /* Cada columna ocupa el 30% del ancho como mínimo */
+        padding: 10px;
+        text-align: center;
+    }
+    
+    .footer-column ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .footer-column ul li a {
+        color: white;
+        text-decoration: none;
+        display: block; /* Hace que los enlaces ocupen el ancho completo */
+        margin-bottom: 8px;
+    }
+    
+    .footer-column ul li a:hover {
+        color: #00d8ff;
+    }
+    
+    .footer-payment {
+        text-align: center;
+        padding: 20px 0;
+        border-bottom: 1px solid #4a4a4a; /* Divide la sección de medios de pago del copyright */
+    }
+    
+    .footer-payment h4 {
+        margin-bottom: 15px;
+    }
+    
+    .payment-logos {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap; /* Ajusta los logos en filas si hay poco espacio */
+        gap: 15px;
+    }
+    
+    .payment-logos img {
+        max-height: 40px;
+        height: auto;
+        margin: 5px;
+    }
+    
+    .footer-copyright {
+        text-align: center;
+        font-size: 16px; /* Texto más pequeño */
+        color: #a1a1a1; /* Color gris claro para diferenciarlo del resto del contenido */
+        padding: 15px 0;
+        margin-top: 10px;
+    }
+    

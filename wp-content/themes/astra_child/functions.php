@@ -684,3 +684,55 @@ function mostrar_productos_similares_carrito() {
     }
 }
     
+
+
+add_action('wp_footer', 'custom_footer_content');
+function custom_footer_content() {
+    ?>
+   <footer class="custom-footer">
+    <!-- <div class="footer-container">
+        <div class="footer-column">
+            <h3>Ayuda</h3>
+            <ul>
+                <li><a href="#">Centro de ayuda</a></li>
+                <li><a href="#">Seguimiento de mi compra</a></li>
+                <li><a href="#">Formulario de contacto</a></li>
+                <li><a href="#">Bases de concursos</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Nosotros</h3>
+            <ul>
+                <li><a href="#">Quiénes somos</a></li>
+                <li><a href="#">Ventas corporativas</a></li>
+                <li><a href="#">SP Labs</a></li>
+                <li><a href="#">Términos y Condiciones</a></li>
+                <li><a href="#">Políticas de privacidad</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Comunidad SP</h3>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">SP Labs</a></li>
+                <li><a href="#">Twitch</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-payment">
+        <h4>Medios de pago</h4>
+        <div class="payment-logos">
+            <img src="path-to-webpay-logo" alt="Webpay">
+            <img src="path-to-mercadopago-logo" alt="Mercado Pago">
+            <img src="path-to-santander-logo" alt="Santander">
+            <img src="path-to-bancoestado-logo" alt="BancoEstado">
+            <img src="path-to-transferencia-logo" alt="Transferencia Bancaria">
+        </div>
+    </div> -->
+    <div class="footer-copyright">
+        © 2025 Tu Empresa. Todos los derechos reservados.
+    </div>
+    </footer>
+
+    <?php
+}
