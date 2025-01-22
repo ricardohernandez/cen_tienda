@@ -65,15 +65,38 @@ header.entry-header .entry-title{
 .wp-block-woocommerce-cart{
     margin-top: 15px!important;
 }
-/* Estilo para los enlaces principales del menú */
-#ast-hf-menu-2 .menu-link:not(.sub-menu .menu-link) {
-    color: var(--nav-color) !important; 
-    padding: 2px 30px !important; 
-    margin: 0px 5px;    margin-top: 10px!important;
-    border-radius: 8px !important; 
-    text-decoration: none !important;
-    transition: background-color 0.3s ease, color 0.3s ease !important;
-}
+
+@media (min-width: 768px) {
+    #ast-hf-menu-2 .menu-link:not(.sub-menu .menu-link) {
+        color: var(--nav-color) !important; 
+        padding: 2px 30px !important; 
+        margin: 0px 5px;    margin-top: 10px!important;
+        border-radius: 8px !important; 
+        text-decoration: none !important;
+        transition: background-color 0.3s ease, color 0.3s ease !important;
+    }
+
+    #secondary_menu-site-navigation-mobile #ast-hf-menu-2 li a{
+        color:var(--text-color)!important;
+        font-size: 1rem !important;
+        margin-top: 1px !important;
+    }
+    
+    
+    #secondary_menu-site-navigation-mobile #ast-hf-menu-2 li ul li a{
+        color:var(--text-color)!important;
+        font-size: .8rem !important;
+    }
+    
+    #secondary_menu-site-navigation-mobile #ast-hf-menu-2 .sub-menu .menu-link{
+        color:var(--text-color)!important;
+        font-size: .8rem !important;
+    }
+    
+    
+
+ }  
+
 
 .wp-block-woocommerce-checkout{
     padding-top: 8px!important;
@@ -100,10 +123,14 @@ header.entry-header .entry-title{
 }
 @media (max-width: 480px) {
     .ast-cart-mobile-position-{
-        font-size: 12px;
+        font-size: 14px;
     }
+
 }
 
+.ast-site-header-cart .ast-addon-cart-wrap .ast-icon-shopping-cart:after{
+    background-color: var(--ast-global-color-1)!important;
+}
 .woocommerce-orders-table__cell-order-actions a{
     font-size: .8rem!important;
     padding: 5px!important;
@@ -223,35 +250,59 @@ header.entry-header .entry-title{
   margin-bottom: 0px !important;
 }
 
-#secondary_menu-site-navigation-mobile #ast-hf-menu-2 li a{
-    color:var(--text-color)!important;
-    font-size: 1rem !important;
-    margin-top: 1px !important;
-}
-
-
-#secondary_menu-site-navigation-mobile #ast-hf-menu-2 li ul li a{
-    color:var(--text-color)!important;
-    font-size: .8rem !important;
-}
-
-#secondary_menu-site-navigation-mobile #ast-hf-menu-2 .sub-menu .menu-link{
-    color:var(--text-color)!important;
-    font-size: .8rem !important;
-}
-
-
 
 .ast-header-break-point .main-header-menu {
     background-color: #fff;
     border-top-width: 0;
 }
 
-@media (max-width: 544px) {
+
+@media (max-width: 768px) {
+    #ast-hf-menu-2 .menu-item .menu-link{
+        font-size: .8rem!important;
+        padding: 2px 15px !important;
+    }
+    #ast-hf-menu-2 .menu-item .ast-menu-toggle{
+        right: 0px!important;
+    }
+    .ast-builder-menu{
+       margin-bottom: 0px !important;
+    }
+
     .ast-header-break-point .ast-builder-menu-2 .menu-item.menu-item-has-children > .ast-menu-toggle {
-        top: 5px;
+        top: 0px;
+    }
+
+    .ast-builder-menu{
+        margin-bottom: 0px!important;
+    }
+
+    /* .ast-header-break-point .main-navigation ul .menu-item .menu-link {
+        padding: 0 15px;
+    } */
+
+    .ast-builder-menu-mobile .main-navigation .menu-item.menu-item-has-children > .ast-menu-toggle {
+        top: 3px;
+    }
+    .ast-builder-menu-mobile .main-navigation .main-header-menu .menu-item > .menu-link {
+        color: var(--ast-global-color-2);
+        padding-top: 3px;
+        padding-bottom: 3px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .ast-builder-menu{
+        margin-bottom: 0px!important;
     }
 }
+
+@media (min-width: 768px) {
+    .ast-builder-menu{
+        margin-bottom: 10px!important;
+    }
+}
+
 
 .ast-single-product-payments {
     display: flex;
@@ -281,9 +332,7 @@ header.entry-header .entry-title{
     font-size: .8rem!important;
 }
 
-.ast-builder-menu{
-    margin-bottom: 10px!important;
-}
+
 .sub-menu li a{
     color:green!important;
  }
