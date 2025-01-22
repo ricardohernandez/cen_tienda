@@ -113,21 +113,6 @@ add_filter('gettext', function ($translated_text, $text, $domain) {
 }, 10, 3);
 
 
-add_action('woocommerce_before_checkout_form', function() {
-    echo '<div style="background: #ffeb3b; padding: 10px;">Hook: woocommerce_before_checkout_form</div>';
-});
-
-add_action('woocommerce_after_checkout_form', function() {
-    echo '<div style="background: #ff5722; padding: 10px;">Hook: woocommerce_after_checkout_form</div>';
-});
-
-add_action('woocommerce_checkout_before_customer_details', function() {
-    echo '<div style="background: #8bc34a; padding: 10px;">Hook: woocommerce_checkout_before_customer_details</div>';
-});
-
-add_action('woocommerce_checkout_after_customer_details', function() {
-    echo '<div style="background: #03a9f4; padding: 10px;">Hook: woocommerce_checkout_after_customer_details</div>';
-});
 
 function custom_admin_menu_style() {
     echo '<style>
