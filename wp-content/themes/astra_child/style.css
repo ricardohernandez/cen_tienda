@@ -820,8 +820,16 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 
 /*CONTACTO*/ 
 
+    .custom-page-contact .breadcrumbs {
+        margin-top: 20px;
+    }
+    
+    .custom-page-contact .page-content {
+        margin-top: 20px;
+    }
+
     .contenedor-contacto {
-        max-width: 1200px;
+        max-width: 1300px;
         margin: 5px auto;
         padding: 10px;
         overflow: hidden;
@@ -974,7 +982,7 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     }
 
 
-    /**CARRITO****/
+/**CARRITO****/
 
     .woocommerce-js table.shop_table td, .woocommerce-js table.shop_table th, .woocommerce-page table.shop_table td, .woocommerce-page table.shop_table th{
         padding: .2em .2em!important;;

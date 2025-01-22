@@ -195,23 +195,11 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
         }
     }
 
-
-    function mi_funcion_enqueue_scripts() {
-        wp_enqueue_script('jquery');
-        wp_enqueue_script('mi-ajax-script', get_template_directory_uri() . '/js/mi-ajax-script.js', array('jquery'), null, true);
-        
-        // Localizar el script y pasar el ajaxurl a JS
-        wp_localize_script('mi-ajax-script', 'mi_ajax_obj', array(
-            'ajaxurl' => admin_url('admin-ajax.php')
-        ));
-    }
-    add_action('wp_enqueue_scripts', 'mi_funcion_enqueue_scripts');
-
-
+ 
     function cargar_js_contacto() {
         wp_enqueue_script(
             'contacto-script',
-            get_template_directory_uri() . '/assets/js/contacto.js', // Ruta correcta del archivo
+            get_stylesheet_directory_uri() . '/assets/js/contacto.js', // Ruta correcta del archivo
             array('jquery'), // Dependencias
             null, // Versión
             true  // Cargar en el footer
@@ -228,7 +216,7 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
     function cargar_js_carrito() {
         wp_enqueue_script(
             'carrito-script',
-            get_template_directory_uri() . '/assets/js/carrito.js', // Ruta correcta del archivo
+            get_stylesheet_directory_uri() . '/assets/js/carrito.js', // Ruta correcta del archivo
             array('jquery'), // Dependencias
             null, // Versión
             true  // Cargar en el footer
@@ -255,7 +243,7 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
             $mensaje = sanitize_textarea_field($_POST['mensaje']);
 
             // Configurar Twig
-            $template_dir = get_template_directory() . '/templates'; // Carpeta que contiene las plantillas.
+            $template_dir = get_stylesheet_directory() . '/templates'; // Carpeta que contiene las plantillas en el tema hijo.
             $loader = new \Twig\Loader\FilesystemLoader($template_dir);
             $twig = new \Twig\Environment($loader);
 
@@ -401,7 +389,8 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
         }
 
         // Configurar Twig y renderizar
-        $template_dir = get_template_directory() . '/templates';
+        /* $template_dir = get_template_directory() . '/templates'; */
+        $template_dir = get_stylesheet_directory() . '/templates'; 
         $loader = new \Twig\Loader\FilesystemLoader($template_dir);
         $twig = new \Twig\Environment($loader);
         
@@ -686,26 +675,17 @@ function mostrar_productos_similares_carrito() {
     
 
  add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
-
-/* function custom_shipping_method_script() {
-         wp_enqueue_script(
-            'custom-shipping-method',
-            get_template_directory_uri() . '/js/custom-shipping-method.js',
-            array('jquery'),
-            '1.0',
-            true
-        );
- } */
-
+ 
 
  function custom_shipping_method_script() {
     wp_enqueue_script(
         'custom-shipping-method',
-        get_template_directory_uri() . '/assets/js/custom-shipping-method.js', // Ruta correcta del archivo
+        get_stylesheet_directory_uri() . '/assets/js/custom-shipping-method.js', // Ruta correcta del archivo en el tema hijo
         array('jquery'), // Dependencias
         null, // Versión
         true  // Cargar en el footer
     );
+    
 
     // Pasar la variable `ajaxurl` a JavaScript
     wp_localize_script('custom-shipping-method', 'ajaxurl', array(
