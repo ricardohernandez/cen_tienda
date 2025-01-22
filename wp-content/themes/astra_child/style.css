@@ -24,7 +24,14 @@
 
 
 
-
+body.admin-bar {
+    margin-top: 32px; /* Ajusta si la barra tiene otra altura */
+  }
+  
+  body:not(.admin-bar) {
+    margin-top: 0;
+  }
+  
 @media (max-width: 921px) {
     .ast-separate-container #primary, .ast-separate-container #secondary {
         padding: .5em 0;
@@ -854,7 +861,7 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
 @media (min-width: 992px) {
     .ast-primary-menu-enabled {
         position: fixed;
-        top: 30px;
+       /*  top: 30px; */
         width: 100%;
         z-index: 9999; /* Asegura que esté encima de otros elementos */
         background-color: #ffffff; /* Fondo blanco para evitar superposición visual */
