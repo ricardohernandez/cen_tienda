@@ -40,6 +40,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 				$(this).text('Carrito de compras');
 			}
 		});
+
+		$(document).ready(function () {
+			$('.wpc-filters-button-text').each(function () {
+				if ($(this).text().includes('Filtered')) {
+					$(this).text('Filtrados');
+				}
+			});
+		});
+
 	});
 </script>
 

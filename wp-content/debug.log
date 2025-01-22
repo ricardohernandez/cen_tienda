@@ -1661,3 +1661,147 @@ Stack trace:
 [22-Jan-2025 06:59:50 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 708
 [22-Jan-2025 06:59:57 UTC] 40000 | 9000 | 5000
 [22-Jan-2025 06:59:57 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 708
+[22-Jan-2025 08:09:24 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 08:09:24 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 09:09:54 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\archive-product.php on line 5
+[22-Jan-2025 09:13:40 UTC] [Loco.debug] "Wrote backup: astra-es_CL.po -> astra-es_CL-backup-202501220913400.po~" in src/gettext/Compiler.php:75
+[22-Jan-2025 09:13:40 UTC] [Loco.debug] "Skipping JSON for admin/assets/theme-builder/build/index.js; no translations" in src/gettext/Compiler.php:203
+[22-Jan-2025 16:53:12 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:53:14 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:55:34 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:55:34 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:55:34 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:55:46 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:55:46 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:55:46 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:56:30 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:56:30 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:57:31 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:57:32 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 16:57:32 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:00:50 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:00:50 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:00:50 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:00:59 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:00:59 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:00:59 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:03 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:03 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:44 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:44 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:44 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:52 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:01:52 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:02:18 UTC] PHP Warning:  Undefined variable $checkout in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php on line 9
+[22-Jan-2025 17:02:18 UTC] PHP Warning:  include(C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-login.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:18 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-login.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:18 UTC] PHP Warning:  include(C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-coupon.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:18 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-coupon.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:18 UTC] PHP Warning:  Undefined variable $checkout in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php on line 12
+[22-Jan-2025 17:02:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function is_registration_enabled() on null in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php:12
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-includes\template-loader.php(106): include()
+#1 C:\xampp\htdocs\wordpress\wp-blog-header.php(19): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php on line 12
+[22-Jan-2025 17:02:37 UTC] PHP Warning:  Undefined variable $checkout in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php on line 9
+[22-Jan-2025 17:02:37 UTC] PHP Warning:  include(C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-login.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:37 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-login.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:37 UTC] PHP Warning:  include(C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-coupon.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:37 UTC] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce/templates/checkout/form-coupon.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\wc-core-functions.php on line 345
+[22-Jan-2025 17:02:37 UTC] PHP Warning:  Undefined variable $checkout in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php on line 12
+[22-Jan-2025 17:02:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function is_registration_enabled() on null in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php:12
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-includes\template-loader.php(106): include()
+#1 C:\xampp\htdocs\wordpress\wp-blog-header.php(19): require_once('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\form-checkout.php on line 12
+[22-Jan-2025 17:02:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:02:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:02:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:04:37 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:04:37 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:04:37 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:04:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:04:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:04:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:05:13 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:05:13 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:05:13 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:05:24 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:05:24 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:06:40 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:06:40 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:06:40 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:06:49 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:06:49 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:22 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:22 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:22 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:32 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:32 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:07:32 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:17 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:18 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 577
+[22-Jan-2025 17:08:26 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:26 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:26 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:47 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:47 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:08:47 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:00 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:00 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:00 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:20 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:20 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:20 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:38 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:38 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:38 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:48 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:48 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:48 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:10:53 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:12:16 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:12:16 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:12:17 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:15:57 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:15:57 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:15:57 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:16:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:16:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:16:07 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:17:08 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:17:08 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:19:47 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:19:47 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:19:47 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:20:11 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:20:11 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:20:11 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:20:21 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:20:21 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:20:21 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:21:03 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:21:03 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:21:03 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:22:37 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:22:37 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:22:37 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:23:23 UTC] 40000 | 10000 | 5000
+[22-Jan-2025 17:23:28 UTC] 40000 | 10000 | 5000
+[22-Jan-2025 17:23:28 UTC] 40000 | 10000 | 5000
+[22-Jan-2025 17:23:28 UTC] 40000 | 10000 | 5000
+[22-Jan-2025 17:25:56 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:25:56 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:25:56 UTC] 40000 | 9000 | 5000

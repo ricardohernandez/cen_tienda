@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2024-10-07T10:30:07+00:00\n"
-"PO-Revision-Date: 2024-12-13 01:41+0000\n"
+"PO-Revision-Date: 2025-01-22 09:13+0000\n"
 "X-Generator: Loco https://localise.biz/\n"
 "X-Domain: astra\n"
 "Language: es_CL\n"
@@ -5580,7 +5580,7 @@ msgstr ""
 
 #: assets/svg/logo-svg-icons/icons-v6-1.php:3126
 msgid "Filter"
-msgstr ""
+msgstr "filtro"
 
 #: assets/svg/logo-svg-icons/icons-v6-1.php:3139
 msgid "Filter Circle Dollar"

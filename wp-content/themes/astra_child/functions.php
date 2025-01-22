@@ -105,6 +105,29 @@ add_filter('gettext', function ($translated_text, $text, $domain) {
     return $translated_text;
 }, 10, 3);
 
+add_filter('gettext', function ($translated_text, $text, $domain) {
+    if ($text == 'Filtered') { // Cambia 'Filters' por el texto exacto en inglés
+        return 'Filtrados'; // Traducción en español
+    }
+    return $translated_text;
+}, 10, 3);
+
+
+add_action('woocommerce_before_checkout_form', function() {
+    echo '<div style="background: #ffeb3b; padding: 10px;">Hook: woocommerce_before_checkout_form</div>';
+});
+
+add_action('woocommerce_after_checkout_form', function() {
+    echo '<div style="background: #ff5722; padding: 10px;">Hook: woocommerce_after_checkout_form</div>';
+});
+
+add_action('woocommerce_checkout_before_customer_details', function() {
+    echo '<div style="background: #8bc34a; padding: 10px;">Hook: woocommerce_checkout_before_customer_details</div>';
+});
+
+add_action('woocommerce_checkout_after_customer_details', function() {
+    echo '<div style="background: #03a9f4; padding: 10px;">Hook: woocommerce_checkout_after_customer_details</div>';
+});
 
 function custom_admin_menu_style() {
     echo '<style>
@@ -212,25 +235,7 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
     }
     add_action('wp_enqueue_scripts', 'cargar_js_contacto');
 
-
-    function cargar_js_carrito() {
-        wp_enqueue_script(
-            'carrito-script',
-            get_stylesheet_directory_uri() . '/assets/js/carrito.js', // Ruta correcta del archivo
-            array('jquery'), // Dependencias
-            null, // Versión
-            true  // Cargar en el footer
-        );
-
-        // Pasar la variable `ajaxurl` a JavaScript
-        wp_localize_script('carrito-script', 'ajaxurl', array(
-            'ajax_url' => admin_url('admin-ajax.php')
-        ));
-    }
-    add_action('wp_enqueue_scripts', 'cargar_js_carrito');
-
-
-
+ 
     function enviar_contacto() {
         require_once ABSPATH . 'vendor/autoload.php';
 
@@ -294,132 +299,7 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
     add_action('wp_ajax_nopriv_enviar_contacto', 'enviar_contacto');  // Para usuarios no registrados
 
     
-    // Función unificada para envío de correos
-    function enviar_correo_pedido($order_id, $old_status = null, $new_status = null) {
-        require_once ABSPATH . 'vendor/autoload.php';
 
-        // IMPORTANTE: Si hay cambio de estado y es a pendiente, no enviamos correo
-        // ya que WooCommerce llamará esta función dos veces:
-        // 1. Para el nuevo pedido (old_status y new_status son null)
-        // 2. Para el cambio a pendiente (old_status es null o 'new', new_status es 'pending')
-        if ($new_status === 'pending') {
-            return;
-        }
-
-        // Obtener información del pedido
-        $order = wc_get_order($order_id);
-        $to = 'ricardo.hernandez@splice.cl'; // Email fijo para pruebas
-        
-        // Determinar si es nuevo pedido o cambio de estado
-        $es_nuevo_pedido = ($old_status === null && $new_status === null);
-        
-        // Si no es nuevo pedido y no hay cambio de estado válido, salimos
-        if (!$es_nuevo_pedido && $new_status === null) {
-            return;
-        }
-        
-        // Configurar asunto según el caso
-        $subject = $es_nuevo_pedido ? 
-            'Nuevo pedido #' . $order_id : 
-            'Actualización del pedido #' . $order_id;
-        
-        // Preparar productos
-        $productos = array();
-        foreach ($order->get_items() as $item) {
-            $precio_unitario = $item->get_total() / $item->get_quantity();
-            $productos[] = array(
-                'nombre' => $item->get_name(),
-                'cantidad' => $item->get_quantity(),
-                'precio' => formatear_precio_clp($precio_unitario),
-                'subtotal' => formatear_precio_clp($item->get_total())
-            );
-        }
-        
-        // Datos base comunes
-        $data = array(
-            'titulo' => 'Detalles de tu Pedido #' . $order_id,
-            'numero_pedido' => $order_id,
-            'fecha' => $order->get_date_created()->date('d/m/Y H:i'),
-            'cliente' => array(
-                'nombre' => $order->get_billing_first_name(),
-                'apellido' => $order->get_billing_last_name(),
-                'telefono' => $order->get_billing_phone(),
-                'email' => $order->get_billing_email(),
-                'direccion' => $order->get_formatted_billing_address()
-            ),
-            'productos' => $productos,
-            'total' => formatear_precio_clp($order->get_total()),
-            'metodo_pago' => $order->get_payment_method_title()
-        );
-        
-        
-        // Configurar mensaje según si es nuevo pedido o cambio de estado
-        if ($es_nuevo_pedido) {
-            $data['titulo'] = "¡Gracias por tu pedido #$order_id!";
-            $data['msge'] = "Hemos recibido tu pedido correctamente y te mantendremos informado sobre su estado.";
-        } else {
-            // Traducir estados a español
-            $estados = array(
-                'pending' => 'pendiente',
-                'processing' => 'procesando',
-                'on-hold' => 'en espera',
-                'completed' => 'completado',
-                'cancelled' => 'cancelado',
-                'refunded' => 'reembolsado',
-                'failed' => 'fallido'
-            );
-            
-            $nuevo_estado = isset($estados[$new_status]) ? $estados[$new_status] : $new_status;
-            $data['titulo'] = "Tu pedido #$order_id ha sido actualizado al estado: $nuevo_estado";
-            
-            // Mensajes específicos según el estado
-            switch($new_status) {
-                case 'completed':
-                    $data['msge'] = "¡Tu pedido ha sido completado con éxito! Gracias por tu compra.";
-                    break;
-                case 'processing':
-                    $data['msge'] = "Estamos procesando tu pedido. Te notificaremos cuando esté listo.";
-                    break;
-                case 'on-hold':
-                    $data['msge'] = "Tu pedido está en espera. Nos pondremos en contacto contigo pronto.";
-                    break;
-                default:
-                    $data['msge'] = "Tu pedido ha sido actualizado. Te mantendremos informado sobre cualquier cambio.";
-            }
-        }
-
-        // Configurar Twig y renderizar
-        /* $template_dir = get_template_directory() . '/templates'; */
-        $template_dir = get_stylesheet_directory() . '/templates'; 
-        $loader = new \Twig\Loader\FilesystemLoader($template_dir);
-        $twig = new \Twig\Environment($loader);
-        
-        try {
-            $mensaje_html = $twig->render('correo_creacion_pedido.html', $data);
-            
-            $headers = array(
-                'Content-Type: text/html; charset=UTF-8',
-                'From: Tu Tienda <ventas@tutienda.com>'
-            );
-            
-            // Enviar correo
-            $enviado = wp_mail($to, $subject, $mensaje_html, $headers);
-            
-            // Log del resultado
-            error_log($enviado ? 
-                "Correo enviado exitosamente para pedido #$order_id" : 
-                "Error al enviar correo para pedido #$order_id"
-            );
-            
-        } catch (\Exception $e) {
-            error_log("Error al generar correo para pedido #$order_id: " . $e->getMessage());
-        }
-    }
-
-    add_action('woocommerce_new_order', 'enviar_correo_pedido');
-    add_action('woocommerce_order_status_changed', function($order_id, $old_status, $new_status) {
-        enviar_correo_pedido($order_id, $old_status, $new_status);
-    }, 10, 3);
     
     function formatear_precio_clp($precio) {
         return '$' . number_format($precio, 0, ',', '.');
@@ -693,7 +573,6 @@ function mostrar_productos_similares_carrito() {
     ));
 }
 
-
 add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
 
 add_action('woocommerce_after_shipping_rate', 'add_store_address_after_pickup_radio_button', 10, 2);
@@ -717,6 +596,135 @@ function add_store_address_after_pickup_radio_button($method, $index) {
     }
 }
 
+//***CHECKOUT*********//
+
+    // Función unificada para envío de correos
+    function enviar_correo_pedido($order_id, $old_status = null, $new_status = null) {
+        require_once ABSPATH . 'vendor/autoload.php';
+
+        // IMPORTANTE: Si hay cambio de estado y es a pendiente, no enviamos correo
+        // ya que WooCommerce llamará esta función dos veces:
+        // 1. Para el nuevo pedido (old_status y new_status son null)
+        // 2. Para el cambio a pendiente (old_status es null o 'new', new_status es 'pending')
+        if ($new_status === 'pending') {
+            return;
+        }
+
+        // Obtener información del pedido
+        $order = wc_get_order($order_id);
+        $to = 'ricardo.hernandez@splice.cl'; // Email fijo para pruebas
+        
+        // Determinar si es nuevo pedido o cambio de estado
+        $es_nuevo_pedido = ($old_status === null && $new_status === null);
+        
+        // Si no es nuevo pedido y no hay cambio de estado válido, salimos
+        if (!$es_nuevo_pedido && $new_status === null) {
+            return;
+        }
+        
+        // Configurar asunto según el caso
+        $subject = $es_nuevo_pedido ? 
+            'Nuevo pedido #' . $order_id : 
+            'Actualización del pedido #' . $order_id;
+        
+        // Preparar productos
+        $productos = array();
+        foreach ($order->get_items() as $item) {
+            $precio_unitario = $item->get_total() / $item->get_quantity();
+            $productos[] = array(
+                'nombre' => $item->get_name(),
+                'cantidad' => $item->get_quantity(),
+                'precio' => formatear_precio_clp($precio_unitario),
+                'subtotal' => formatear_precio_clp($item->get_total())
+            );
+        }
+        
+        // Datos base comunes
+        $data = array(
+            'titulo' => 'Detalles de tu Pedido #' . $order_id,
+            'numero_pedido' => $order_id,
+            'fecha' => $order->get_date_created()->date('d/m/Y H:i'),
+            'cliente' => array(
+                'nombre' => $order->get_billing_first_name(),
+                'apellido' => $order->get_billing_last_name(),
+                'telefono' => $order->get_billing_phone(),
+                'email' => $order->get_billing_email(),
+                'direccion' => $order->get_formatted_billing_address()
+            ),
+            'productos' => $productos,
+            'total' => formatear_precio_clp($order->get_total()),
+            'metodo_pago' => $order->get_payment_method_title()
+        );
+        
+        
+        // Configurar mensaje según si es nuevo pedido o cambio de estado
+        if ($es_nuevo_pedido) {
+            $data['titulo'] = "¡Gracias por tu pedido #$order_id!";
+            $data['msge'] = "Hemos recibido tu pedido correctamente y te mantendremos informado sobre su estado.";
+        } else {
+            // Traducir estados a español
+            $estados = array(
+                'pending' => 'pendiente',
+                'processing' => 'procesando',
+                'on-hold' => 'en espera',
+                'completed' => 'completado',
+                'cancelled' => 'cancelado',
+                'refunded' => 'reembolsado',
+                'failed' => 'fallido'
+            );
+            
+            $nuevo_estado = isset($estados[$new_status]) ? $estados[$new_status] : $new_status;
+            $data['titulo'] = "Tu pedido #$order_id ha sido actualizado al estado: $nuevo_estado";
+            
+            // Mensajes específicos según el estado
+            switch($new_status) {
+                case 'completed':
+                    $data['msge'] = "¡Tu pedido ha sido completado con éxito! Gracias por tu compra.";
+                    break;
+                case 'processing':
+                    $data['msge'] = "Estamos procesando tu pedido. Te notificaremos cuando esté listo.";
+                    break;
+                case 'on-hold':
+                    $data['msge'] = "Tu pedido está en espera. Nos pondremos en contacto contigo pronto.";
+                    break;
+                default:
+                    $data['msge'] = "Tu pedido ha sido actualizado. Te mantendremos informado sobre cualquier cambio.";
+            }
+        }
+
+        // Configurar Twig y renderizar
+        /* $template_dir = get_template_directory() . '/templates'; */
+        $template_dir = get_stylesheet_directory() . '/templates'; 
+        $loader = new \Twig\Loader\FilesystemLoader($template_dir);
+        $twig = new \Twig\Environment($loader);
+        
+        try {
+            $mensaje_html = $twig->render('correo_creacion_pedido.html', $data);
+            
+            $headers = array(
+                'Content-Type: text/html; charset=UTF-8',
+                'From: Tu Tienda <ventas@tutienda.com>'
+            );
+            
+            // Enviar correo
+            $enviado = wp_mail($to, $subject, $mensaje_html, $headers);
+            
+            // Log del resultado
+            error_log($enviado ? 
+                "Correo enviado exitosamente para pedido #$order_id" : 
+                "Error al enviar correo para pedido #$order_id"
+            );
+            
+        } catch (\Exception $e) {
+            error_log("Error al generar correo para pedido #$order_id: " . $e->getMessage());
+        }
+    }
+
+    add_action('woocommerce_new_order', 'enviar_correo_pedido');
+    add_action('woocommerce_order_status_changed', function($order_id, $old_status, $new_status) {
+        enviar_correo_pedido($order_id, $old_status, $new_status);
+    }, 10, 3);
+    
 
 add_action('wp_footer', 'custom_footer_content');
 function custom_footer_content() {
