@@ -41,14 +41,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 			}
 		});
 
-		$(document).ready(function () {
-			$('.wpc-filters-button-text').each(function () {
-				if ($(this).text().includes('Filtered')) {
-					$(this).text('Filtrados');
-				}
-			});
+		$('.wpc-filters-button-text').each(function () {
+			var currentText = $(this).text().trim(); // Obtener y limpiar el texto
+			if (currentText.includes('Filtered')) {
+				$(this).text(currentText.replace('Filtered', 'Filtrados'));
+			}
 		});
 
+
+ 
 	});
 </script>
 

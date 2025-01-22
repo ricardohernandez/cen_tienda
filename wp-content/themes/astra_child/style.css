@@ -1190,20 +1190,22 @@ a.wpc-filters-reset-button,.wpc-filters-main-wrap a.wpc-filters-submit-button{
     }
 
     .coupon .input-text {
-        width: 50%;
-        padding: 8px;
+        width: 60%;
+        padding: 4px 6px;
+        font-size: 14px;
         border: 1px solid #d1d5db;
         border-radius: 4px;
     }
 
     .coupon .button {
-        width: 50%;
-        padding: 8px 16px;
+        width: 40%;
+        padding: 4px 6px;
         background-color: #4f46e5;
         color: #fff;
         border: none;
         border-radius: 4px;
         cursor: pointer;
+        font-size: 14px;
         text-align: center;
     }
 

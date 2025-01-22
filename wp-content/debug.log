@@ -1837,3 +1837,15 @@ Stack trace:
 [22-Jan-2025 17:48:01 UTC] 40000 | 9000 | 5000
 [22-Jan-2025 17:48:01 UTC] 40000 | 9000 | 5000
 [22-Jan-2025 17:48:01 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:53:14 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:53:14 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 572
+[22-Jan-2025 17:53:58 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:53:58 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 572
+[22-Jan-2025 17:57:06 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:57:06 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 572
+[22-Jan-2025 17:58:25 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:58:25 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 572
+[22-Jan-2025 17:58:39 UTC] 40000 | 9000 | 5000
+[22-Jan-2025 17:58:39 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 572
+[22-Jan-2025 17:58:49 UTC] 40000 | 9000 | 0
+[22-Jan-2025 17:58:49 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 572
