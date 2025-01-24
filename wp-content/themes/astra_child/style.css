@@ -1040,7 +1040,7 @@ ul.products {
 @media (max-width: 480px) {
     ul.products li.product {
         width: 100% !important; 
-        padding: 3px !important;
+        padding: 20px !important;
     }
 
     .ast-separate-container #primary, .ast-separate-container #secondary {
@@ -1226,7 +1226,7 @@ ul.products {
         }
         .woocommerce-js .quantity .qty{
             min-height: 22px!important;
-            width: 1em;
+            width: 2em;
             font-size:14px;
         }
 
@@ -1245,6 +1245,10 @@ ul.products {
 
         h2, .entry-content h2 {
             font-size: 18px;
+        }
+
+        .shop_table tbody tr{
+            margin-bottom: 10px;
         }
     }
 
@@ -1492,8 +1496,16 @@ ul.products {
         .ast-separate-container #primary{
             padding: .5em 0!important;
         }
- 
-        
+        .products .columns-5 .productos-no-destacados{
+            width: 20%!important;
+        }
+        /* .ast-article-single{
+            width: 20% !important;
+        } */
+       .products .ast-article-single{
+            width: 20% !important;
+            max-width: 20% !important;
+        }
     }
     
     
@@ -1510,14 +1522,29 @@ ul.products {
 
         .ast-separate-container .ast-article-single:not(.ast-related-post){
             background:#F5F5F5;
-            padding:2px!important;
+            /* padding:2px!important; */
         }
         .ast-separate-container #primary, .ast-separate-container.ast-left-sidebar #primary, .ast-separate-container.ast-right-sidebar #primary{
             margin-top: -12px;
         }
-                
-    }
+        .products .columns-5 .productos-no-destacados{
+            width: 100%!important;
+            padding:20px!important;
 
+        }
+        
+        .products .ast-article-single{
+            width: 100% !important;
+            margin:15px!important;
+            padding: 15px !important
+        }
+        ./* woocommerce-js ul.products li.product{
+            width: 100%!important;
+            max-width: 100%!important;
+        } */
+    }   
+
+   
 
 /***FOOTER******/
 
