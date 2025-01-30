@@ -136,7 +136,7 @@ body.admin-bar {
     }
     header.entry-header .entry-title{
         font-size: 1.3rem;
-        margin: 20px;
+        margin: 10px 20px 20px; 
         text-align: center;
     }
 
@@ -1190,6 +1190,9 @@ ul.products {
         .woocommerce-cart-totals {
             width: 100%;
             margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            background: #fff;               
         }
 
         /* Productos relacionados ocupa el 100% */
@@ -1197,7 +1200,7 @@ ul.products {
             width: 100%;
             margin-top: 20px;
             padding: 20px;
-            background-color: #f9f9f9;
+            background-color: #fff;
             border-radius: 8px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
@@ -1269,8 +1272,20 @@ ul.products {
     }
 
     .shop_table tbody tr {
-        border-bottom: 1px solid #e5e7eb;
+       /*  border-bottom: 1px solid #e5e7eb; */
     }
+
+    .woocommerce-js table.shop_table td, .woocommerce-page table.shop_table td{
+        border-top: 0!important;
+    }
+    
+
+    /* @media (min-width: 544px) {
+        .ast-container   ul.products  {
+            display: flex
+            flex-wrap: wrap;
+        }
+    } */
 
     .woocommerce-cart-form .button {
         display: block;
@@ -1532,18 +1547,52 @@ ul.products {
             padding:20px!important;
 
         }
-        
-        .products .ast-article-single{
+
+        .productos-no-destacados .ast-article-single{
             width: 100% !important;
             margin:15px!important;
             padding: 15px !important
         }
-        ./* woocommerce-js ul.products li.product{
+
+        
+        .productos-similares-wrapper .ast-article-single{
+            width: 100% !important;
+            margin:0px!important;
+            padding: 0px !important
+        }
+        /* woocommerce-js ul.products li.product{
             width: 100%!important;
             max-width: 100%!important;
         } */
     }   
 
+
+    
+    @media (min-width: 480px) {
+        
+        .productos-similares{
+          display: flex !important;
+          flex-wrap: wrap !important;
+          list-style: none;
+          padding: 0;
+          margin: 0;
+        }
+        
+        .productos-similares li {
+          flex: 0 0 calc(100% / 3) !important;
+          max-width: calc(100% / 3) !important;
+          box-sizing: border-box !important;
+        }
+        
+  
+        .productos-similares li {
+          float: none !important;
+          display: block !important;
+        }
+        
+        
+  
+  }
    
 
 /***FOOTER******/
