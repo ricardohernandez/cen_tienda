@@ -727,35 +727,35 @@ function add_store_address_after_pickup_radio_button($method, $index) {
     
 /*****************LOGIN Y REGISTRO************/ 
     // Mostrar los campos de nombre, apellido, teléfono, correo y contraseña en el formulario de registro
-    function custom_woocommerce_registration_fields() {
+    /* function custom_woocommerce_registration_fields() {
         ?>
-        <p class="form-row form-row-first">
+        <p class="form-row form-row-wide">
             <label for="reg_first_name"><?php _e( 'Nombre', 'woocommerce' ); ?> <span class="required">*</span></label>
-            <input type="text" class="input-text" name="first_name" id="reg_first_name" value="<?php if ( ! empty( $_POST['first_name'] ) ) echo esc_attr( wp_unslash( $_POST['first_name'] ) ); ?>" />
+            <input type="text" class="woocommerce-Input input-text" name="first_name" id="reg_first_name" value="<?php if ( ! empty( $_POST['first_name'] ) ) echo esc_attr( wp_unslash( $_POST['first_name'] ) ); ?>" />
         </p>
-        <p class="form-row form-row-last">
+        <p class="form-row form-row-wide">
             <label for="reg_last_name"><?php _e( 'Apellido', 'woocommerce' ); ?> <span class="required">*</span></label>
-            <input type="text" class="input-text" name="last_name" id="reg_last_name" value="<?php if ( ! empty( $_POST['last_name'] ) ) echo esc_attr( wp_unslash( $_POST['last_name'] ) ); ?>" />
+            <input type="text" class="woocommerce-Input input-text" name="last_name" id="reg_last_name" value="<?php if ( ! empty( $_POST['last_name'] ) ) echo esc_attr( wp_unslash( $_POST['last_name'] ) ); ?>" />
         </p>
     
         <p class="form-row form-row-wide">
             <label for="reg_phone"><?php _e( 'Teléfono', 'woocommerce' ); ?> <span class="required">*</span></label>
-            <input type="tel" class="input-text" name="phone" id="reg_phone" value="<?php if ( ! empty( $_POST['phone'] ) ) echo esc_attr( wp_unslash( $_POST['phone'] ) ); ?>" />
+            <input type="tel" class="woocommerce-Input input-text" name="phone" id="reg_phone" value="<?php if ( ! empty( $_POST['phone'] ) ) echo esc_attr( wp_unslash( $_POST['phone'] ) ); ?>" />
         </p>
         <p class="form-row form-row-wide">
             <label for="reg_password"><?php _e( 'Contraseña', 'woocommerce' ); ?> <span class="required">*</span></label>
-            <input type="password" class="input-text" name="password" id="reg_password" value="" />
+            <input type="password" class="woocommerce-Input input-text" name="password" id="reg_password" value="" />
             <small><?php _e( 'La contraseña debe tener al menos 8 caracteres, incluir una letra y un número.', 'woocommerce' ); ?></small>
         </p>
         <p class="form-row form-row-wide">
             <label for="reg_password2"><?php _e( 'Repetir Contraseña', 'woocommerce' ); ?> <span class="required">*</span></label>
-            <input type="password" class="input-text" name="password2" id="reg_password2" value="" />
+            <input type="password" class="woocommerce-Input input-text" name="password2" id="reg_password2" value="" />
             <small><?php _e( 'Por favor, repita la contraseña para confirmar.', 'woocommerce' ); ?></small>
         </p>
         <?php
-    }
+    } 
 
-    add_action( 'woocommerce_register_form_start', 'custom_woocommerce_registration_fields' );
+    add_action( 'woocommerce_register_form_start', 'custom_woocommerce_registration_fields' );*/
 
     // Validar los campos de registro incluyendo la contraseña y la repetición de la contraseña
     function custom_woocommerce_registration_errors( $errors, $username, $email ) {
