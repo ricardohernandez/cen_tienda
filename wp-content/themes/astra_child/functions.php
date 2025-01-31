@@ -1,5 +1,17 @@
 <?php
 
+add_action('init', function () {
+    $current_url = $_SERVER['REQUEST_URI'];
+    
+    // Redirige si acceden al wp-login
+    if (strpos($current_url, 'wp-login.php') !== false && !is_user_logged_in()) {
+        wp_redirect(home_url('/mi-cuenta/'));
+        exit;
+    }
+});
+
+
+
 
 function astra_child_enqueue_styles() {
     wp_enqueue_style('astra-parent-style', get_template_directory_uri() . '/style.css');
@@ -711,6 +723,96 @@ function add_store_address_after_pickup_radio_button($method, $index) {
     }, 10, 3);
     
 
+
+    
+/*****************LOGIN Y REGISTRO************/ 
+    // Mostrar los campos de nombre, apellido, teléfono, correo y contraseña en el formulario de registro
+    function custom_woocommerce_registration_fields() {
+        ?>
+        <p class="form-row form-row-first">
+            <label for="reg_first_name"><?php _e( 'Nombre', 'woocommerce' ); ?> <span class="required">*</span></label>
+            <input type="text" class="input-text" name="first_name" id="reg_first_name" value="<?php if ( ! empty( $_POST['first_name'] ) ) echo esc_attr( wp_unslash( $_POST['first_name'] ) ); ?>" />
+        </p>
+        <p class="form-row form-row-last">
+            <label for="reg_last_name"><?php _e( 'Apellido', 'woocommerce' ); ?> <span class="required">*</span></label>
+            <input type="text" class="input-text" name="last_name" id="reg_last_name" value="<?php if ( ! empty( $_POST['last_name'] ) ) echo esc_attr( wp_unslash( $_POST['last_name'] ) ); ?>" />
+        </p>
+    
+        <p class="form-row form-row-wide">
+            <label for="reg_phone"><?php _e( 'Teléfono', 'woocommerce' ); ?> <span class="required">*</span></label>
+            <input type="tel" class="input-text" name="phone" id="reg_phone" value="<?php if ( ! empty( $_POST['phone'] ) ) echo esc_attr( wp_unslash( $_POST['phone'] ) ); ?>" />
+        </p>
+        <p class="form-row form-row-wide">
+            <label for="reg_password"><?php _e( 'Contraseña', 'woocommerce' ); ?> <span class="required">*</span></label>
+            <input type="password" class="input-text" name="password" id="reg_password" value="" />
+            <small><?php _e( 'La contraseña debe tener al menos 8 caracteres, incluir una letra y un número.', 'woocommerce' ); ?></small>
+        </p>
+        <p class="form-row form-row-wide">
+            <label for="reg_password2"><?php _e( 'Repetir Contraseña', 'woocommerce' ); ?> <span class="required">*</span></label>
+            <input type="password" class="input-text" name="password2" id="reg_password2" value="" />
+            <small><?php _e( 'Por favor, repita la contraseña para confirmar.', 'woocommerce' ); ?></small>
+        </p>
+        <?php
+    }
+
+    add_action( 'woocommerce_register_form_start', 'custom_woocommerce_registration_fields' );
+
+    // Validar los campos de registro incluyendo la contraseña y la repetición de la contraseña
+    function custom_woocommerce_registration_errors( $errors, $username, $email ) {
+        // Validación de la contraseña (basada en las reglas predeterminadas de WooCommerce)
+        if ( isset( $_POST['password'] ) && ! empty( $_POST['password'] ) ) {
+            $password = $_POST['password'];
+            
+            // Validación de longitud mínima
+            if ( strlen( $password ) < 8 ) {
+                $errors->add( 'password_error', __( 'La contraseña debe tener al menos 8 caracteres.', 'woocommerce' ) );
+            }
+
+            // Validación de al menos un número
+            if ( ! preg_match( '/[0-9]/', $password ) ) {
+                $errors->add( 'password_number', __( 'La contraseña debe contener al menos un número.', 'woocommerce' ) );
+            }
+
+            // Validación de al menos una letra
+            if ( ! preg_match( '/[a-zA-Z]/', $password ) ) {
+                $errors->add( 'password_letter', __( 'La contraseña debe contener al menos una letra.', 'woocommerce' ) );
+            }
+
+            // Validación de que la contraseña y la repetición coincidan
+            if ( $_POST['password'] !== $_POST['password2'] ) {
+                $errors->add( 'password_mismatch', __( 'Las contraseñas no coinciden.', 'woocommerce' ) );
+            }
+        } else {
+            $errors->add( 'password_empty', __( 'Por favor, ingrese una contraseña.', 'woocommerce' ) );
+        }
+
+        // Validación del campo "Repetir contraseña"
+        if ( isset( $_POST['password2'] ) && empty( $_POST['password2'] ) ) {
+            $errors->add( 'password2_empty', __( 'Por favor, repita la contraseña.', 'woocommerce' ) );
+        }
+
+        return $errors;
+    }
+
+    add_filter( 'woocommerce_registration_errors', 'custom_woocommerce_registration_errors', 10, 3 );
+
+    // Guardar los campos personalizados (nombre, apellido, teléfono)
+    function custom_woocommerce_save_registration_fields( $customer_id ) {
+        if ( isset( $_POST['first_name'] ) ) {
+            update_user_meta( $customer_id, 'first_name', sanitize_text_field( $_POST['first_name'] ) );
+        }
+        if ( isset( $_POST['last_name'] ) ) {
+            update_user_meta( $customer_id, 'last_name', sanitize_text_field( $_POST['last_name'] ) );
+        }
+        if ( isset( $_POST['phone'] ) ) {
+            update_user_meta( $customer_id, 'phone', sanitize_text_field( $_POST['phone'] ) );
+        }
+    }
+
+    add_action( 'woocommerce_created_customer', 'custom_woocommerce_save_registration_fields' );
+
+
+    
 add_action('wp_footer', 'custom_footer_content');
 function custom_footer_content() {
     ?>
