@@ -823,6 +823,14 @@ function redirect_after_registration($redirect) {
 
 
 
+function restringir_acceso_registrar() {
+    // Verifica si el usuario está logueado y si la página es "registrar"
+    if (is_user_logged_in() && is_page('registrar')) {
+        wp_redirect(home_url()); // Redirige al inicio o a cualquier otra página
+        exit;
+    }
+}
+add_action('template_redirect', 'restringir_acceso_registrar');
 
     
 add_action('wp_footer', 'custom_footer_content');
