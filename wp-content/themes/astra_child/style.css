@@ -64,7 +64,36 @@ body.admin-bar {
     border:0!important;
 }
 
+.woocommerce-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .woocommerce-links span {
+    width: 50%;
+    text-align: center;
+  }
+  
+  .woocommerce-LostPassword a, 
+  .woocommerce-register-link a {
+    color: #1e88e5;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+ 
+  }
 
+  .woocommerce-LostPassword a{
+     margin-top: 0!important;
+     text-align: left!important;
+  }
+  
+  .woocommerce-LostPassword a:hover,
+  .woocommerce-register-link a:hover {
+    color: #1565c0;
+  }
+  
 
 .wp-block-woocommerce-cart{
     margin-top: 15px!important;

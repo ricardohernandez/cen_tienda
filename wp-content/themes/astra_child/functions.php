@@ -812,6 +812,18 @@ function add_store_address_after_pickup_radio_button($method, $index) {
     add_action( 'woocommerce_created_customer', 'custom_woocommerce_save_registration_fields' );
 
 
+
+ // Redirigir después de un registro exitoso en WooCommerce
+add_action('woocommerce_registration_redirect', 'redirect_after_registration');
+
+function redirect_after_registration($redirect) {
+    // Cambia la redirección a la página de Mi Cuenta
+    return wc_get_page_permalink('myaccount');
+}
+
+
+
+
     
 add_action('wp_footer', 'custom_footer_content');
 function custom_footer_content() {
