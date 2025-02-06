@@ -64,6 +64,10 @@ body.admin-bar {
     border:0!important;
 }
 
+
+.woocommerce-privacy-policy-text{
+    font-size: 13px;
+}
 .woocommerce-links {
     display: flex;
     justify-content: space-between;
