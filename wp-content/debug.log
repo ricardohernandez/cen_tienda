@@ -2488,3 +2488,59 @@ Stack trace:
 [07-Feb-2025 03:43:56 UTC] WordPress database error Table 'wordpress.wp_postmeta' doesn't exist for query SELECT post_id, meta_key, meta_value FROM wp_postmeta WHERE post_id IN (2009) ORDER BY meta_id ASC made by do_action_ref_array('spectra_regenerate_post_assets'), WP_Hook->do_action, WP_Hook->apply_filters, UAGB_Front_Assets->update_current_post_assets, get_post_meta, get_metadata, get_metadata_raw, update_meta_cache
 [07-Feb-2025 03:43:56 UTC] WordPress database error Table 'wordpress.wp_postmeta' doesn't exist for query SELECT post_id, meta_key, meta_value FROM wp_postmeta WHERE post_id IN (451) ORDER BY meta_id ASC made by do_action_ref_array('spectra_regenerate_post_assets'), WP_Hook->do_action, WP_Hook->apply_filters, UAGB_Front_Assets->update_current_post_assets, get_post_meta, get_metadata, get_metadata_raw, update_meta_cache
 [07-Feb-2025 03:43:56 UTC] WordPress database error Table 'wordpress.wp_postmeta' doesn't exist for query SELECT post_id, meta_key, meta_value FROM wp_postmeta WHERE post_id IN (546) ORDER BY meta_id ASC made by do_action_ref_array('spectra_regenerate_post_assets'), WP_Hook->do_action, WP_Hook->apply_filters, UAGB_Front_Assets->update_current_post_assets, get_post_meta, get_metadata, get_metadata_raw, update_meta_cache
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "theme_location" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\megamenu.php on line 449
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 187
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_before" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "link_after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 201
+[07-Feb-2025 05:54:09 UTC] PHP Warning:  Attempt to read property "after" on array in C:\xampp\htdocs\wordpress\wp-content\plugins\megamenu\classes\walker.class.php on line 245
+[07-Feb-2025 15:48:13 UTC] Automatic updates starting...
+[07-Feb-2025 15:48:16 UTC]   Automatic plugin updates starting...
+[07-Feb-2025 15:48:16 UTC]   Automatic plugin updates complete.
+[07-Feb-2025 15:48:16 UTC]   Automatic theme updates starting...
+[07-Feb-2025 15:48:16 UTC]   Automatic theme updates complete.
+[07-Feb-2025 15:48:16 UTC] Automatic updates complete.

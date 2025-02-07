@@ -11,8 +11,6 @@ add_action('init', function () {
 });
 
 
-
-
 function astra_child_enqueue_styles() {
     wp_enqueue_style('astra-parent-style', get_template_directory_uri() . '/style.css');
     wp_enqueue_style('astra-child-style', get_stylesheet_directory_uri() . '/style.css', array('astra-parent-style'), wp_get_theme()->get('Version'));
@@ -68,6 +66,7 @@ function productos_no_destacados_en_stock_shortcode( $atts ) {
 
     return ob_get_clean();
 }
+
 add_shortcode( 'productos_no_destacados', 'productos_no_destacados_en_stock_shortcode' );
 
 
@@ -336,266 +335,266 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
   
 //CARRITO
 
-/* add_action('woocommerce_before_cart', function() {
-    foreach (WC()->cart->get_cart() as $cart_item) {
-        $product = wc_get_product($cart_item['product_id']);
-        $shipping_class_id = $product->get_shipping_class_id();
-        echo 'Clase de envío: ' . $shipping_class_id . '<br>';
-    }
-});  */
-
-/* add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
-
-function custom_adjust_shipping_methods($rates, $package) {
-    $all_products_free_shipping = true;
-    $free_shipping_slug = 'despacho-gratis';
-    $flat_rate_method = 'flat_rate';  // Método de envío "Precio Fijo"
-
-    // Verificar si todos los productos califican para "Envío gratis"
-    foreach (WC()->cart->get_cart() as $cart_item) {
-        $product = wc_get_product($cart_item['product_id']);
-        $shipping_class_slug = $product->get_shipping_class();
-
-        // Si algún producto no tiene la clase "despacho-gratis", no se aplica "Envío gratis"
-        if ($shipping_class_slug !== $free_shipping_slug) {
-            $all_products_free_shipping = false;
-            break;
+    /* add_action('woocommerce_before_cart', function() {
+        foreach (WC()->cart->get_cart() as $cart_item) {
+            $product = wc_get_product($cart_item['product_id']);
+            $shipping_class_id = $product->get_shipping_class_id();
+            echo 'Clase de envío: ' . $shipping_class_id . '<br>';
         }
-    }
+    });  */
 
-    // Si todos los productos son "despacho-gratis", eliminar "Precio Fijo" y mostrar "Envío Gratis"
-    if ($all_products_free_shipping) {
-        foreach ($rates as $rate_id => $rate) {
-            // Eliminar todos los métodos que no sean "Envío gratis"
-            if ($rate->method_id !== 'free_shipping') {
-                unset($rates[$rate_id]);
-            } else {
-                // Seleccionar "Envío Gratis" por defecto
-                $rates[$rate_id]->cost = 0; // Asegura que el costo sea 0
+    /* add_filter('woocommerce_package_rates', 'custom_adjust_shipping_methods', 10, 2);
+
+    function custom_adjust_shipping_methods($rates, $package) {
+        $all_products_free_shipping = true;
+        $free_shipping_slug = 'despacho-gratis';
+        $flat_rate_method = 'flat_rate';  // Método de envío "Precio Fijo"
+
+        // Verificar si todos los productos califican para "Envío gratis"
+        foreach (WC()->cart->get_cart() as $cart_item) {
+            $product = wc_get_product($cart_item['product_id']);
+            $shipping_class_slug = $product->get_shipping_class();
+
+            // Si algún producto no tiene la clase "despacho-gratis", no se aplica "Envío gratis"
+            if ($shipping_class_slug !== $free_shipping_slug) {
+                $all_products_free_shipping = false;
+                break;
             }
         }
-    } else {
-        // Si hay productos que no son "despacho-gratis", eliminar "Envío gratis" y dejar los demás métodos
-        foreach ($rates as $rate_id => $rate) {
-            if ($rate->method_id === 'free_shipping') {
-                unset($rates[$rate_id]);
+
+        // Si todos los productos son "despacho-gratis", eliminar "Precio Fijo" y mostrar "Envío Gratis"
+        if ($all_products_free_shipping) {
+            foreach ($rates as $rate_id => $rate) {
+                // Eliminar todos los métodos que no sean "Envío gratis"
+                if ($rate->method_id !== 'free_shipping') {
+                    unset($rates[$rate_id]);
+                } else {
+                    // Seleccionar "Envío Gratis" por defecto
+                    $rates[$rate_id]->cost = 0; // Asegura que el costo sea 0
+                }
             }
-        }
-    }
-
-    return $rates;
-}
-
-
-// Función para obtener el costo de envío según la clase de envío
-function get_shipping_cost_for_class($class_id) {
-    if (!$class_id) {
-        return null; // Sin clase de envío asignada
-    }
-
-    // Obtener zonas de envío y métodos disponibles
-    $zones = WC_Shipping_Zones::get_zones();
-
-    foreach ($zones as $zone) {
-        foreach ($zone['shipping_methods'] as $method) {
-            // Verificar si el método tiene configuraciones de costos por clase
-            if ($method->supports('shipping-zones') && isset($method->instance_id)) {
-                $class_costs = $method->get_option('class_cost_' . $class_id); // Obtener el costo de la clase
-                if ($class_costs) {
-                    // Extraer el valor numérico del costo (eliminar etiquetas como "[qty]")
-                    return wc_format_decimal(preg_replace('/\D/', '', $class_costs));
+        } else {
+            // Si hay productos que no son "despacho-gratis", eliminar "Envío gratis" y dejar los demás métodos
+            foreach ($rates as $rate_id => $rate) {
+                if ($rate->method_id === 'free_shipping') {
+                    unset($rates[$rate_id]);
                 }
             }
         }
+
+        return $rates;
     }
 
-    return null; // No se encontró un costo definido
-} */
+
+    // Función para obtener el costo de envío según la clase de envío
+    function get_shipping_cost_for_class($class_id) {
+        if (!$class_id) {
+            return null; // Sin clase de envío asignada
+        }
+
+        // Obtener zonas de envío y métodos disponibles
+        $zones = WC_Shipping_Zones::get_zones();
+
+        foreach ($zones as $zone) {
+            foreach ($zone['shipping_methods'] as $method) {
+                // Verificar si el método tiene configuraciones de costos por clase
+                if ($method->supports('shipping-zones') && isset($method->instance_id)) {
+                    $class_costs = $method->get_option('class_cost_' . $class_id); // Obtener el costo de la clase
+                    if ($class_costs) {
+                        // Extraer el valor numérico del costo (eliminar etiquetas como "[qty]")
+                        return wc_format_decimal(preg_replace('/\D/', '', $class_costs));
+                    }
+                }
+            }
+        }
+
+        return null; // No se encontró un costo definido
+    } */
 
 
-// Añadir la barra de progreso como fragmento del carrito
-add_filter('woocommerce_add_to_cart_fragments', 'actualizar_envio_gratis_barra');
+    // Añadir la barra de progreso como fragmento del carrito
+    add_filter('woocommerce_add_to_cart_fragments', 'actualizar_envio_gratis_barra');
 
-function actualizar_envio_gratis_barra($fragments) {
-    // Obtén la configuración del envío gratuito
-    $shipping_settings = get_option('woocommerce_flexible_shipping_single_8_settings');
-    $rules = json_decode($shipping_settings['method_rules'], true);
-    $free_shipping_threshold = $shipping_settings['method_free_shipping'];
+    function actualizar_envio_gratis_barra($fragments) {
+        // Obtén la configuración del envío gratuito
+        $shipping_settings = get_option('woocommerce_flexible_shipping_single_8_settings');
+        $rules = json_decode($shipping_settings['method_rules'], true);
+        $free_shipping_threshold = $shipping_settings['method_free_shipping'];
 
-    // Obtén el total del carrito sin incluir envío
-    $cart_total_without_shipping = WC()->cart->get_cart_contents_total();
+        // Obtén el total del carrito sin incluir envío
+        $cart_total_without_shipping = WC()->cart->get_cart_contents_total();
 
-    // Calcula el porcentaje hacia el umbral de envío gratuito
-    $max = $rules[0]['conditions'][0]['max']; // Máximo de la regla
-    $percentage = ($cart_total_without_shipping / $max) * 100;
+        // Calcula el porcentaje hacia el umbral de envío gratuito
+        $max = $rules[0]['conditions'][0]['max']; // Máximo de la regla
+        $percentage = ($cart_total_without_shipping / $max) * 100;
 
-    // Limita el porcentaje al 100%
-    $percentage = ($percentage > 100) ? 100 : $percentage;
+        // Limita el porcentaje al 100%
+        $percentage = ($percentage > 100) ? 100 : $percentage;
 
-    // Calcula cuánto falta para el envío gratuito
-    $amount_remaining = $max - $cart_total_without_shipping;
+        // Calcula cuánto falta para el envío gratuito
+        $amount_remaining = $max - $cart_total_without_shipping;
 
-    // Define el mensaje de progreso
-    $message = ($percentage == 100) 
-        ? 'Aprovecha tu envío gratis agregando más productos.' 
-        : 'Añade ' . wc_price($amount_remaining) . ' más para obtener envío gratuito.';
+        // Define el mensaje de progreso
+        $message = ($percentage == 100) 
+            ? 'Aprovecha tu envío gratis agregando más productos.' 
+            : 'Añade ' . wc_price($amount_remaining) . ' más para obtener envío gratuito.';
 
-    // Generar el contenido de la barra
-    ob_start();
-    ?>
-    <div class="envio-gratis-barra">
-        <div class="barra-progreso">
-            <div class="progreso" style="width: <?php echo $percentage; ?>%; background-color: <?php echo ($percentage == 100) ? '#4CAF50' : '#6E30E8'; ?>;"></div>
+        // Generar el contenido de la barra
+        ob_start();
+        ?>
+        <div class="envio-gratis-barra">
+            <div class="barra-progreso">
+                <div class="progreso" style="width: <?php echo $percentage; ?>%; background-color: <?php echo ($percentage == 100) ? '#4CAF50' : '#6E30E8'; ?>;"></div>
+            </div>
+            <p class="mensaje-envio"><?php echo $message; ?></p>
         </div>
-        <p class="mensaje-envio"><?php echo $message; ?></p>
-    </div>
-    <?php
-    $fragments['.envio-gratis-barra'] = ob_get_clean();
+        <?php
+        $fragments['.envio-gratis-barra'] = ob_get_clean();
 
-    return $fragments;
-}
-
-
-
-add_filter( 'woocommerce_package_rates', 'check_free_shipping_trigger', 10, 2 );
-
-function check_free_shipping_trigger( $rates, $package ) {
-    foreach ( $rates as $rate_id => $rate ) {
-        // Reemplaza 'free_shipping' con el ID o el nombre del método de envío gratuito configurado
-        if ( strpos( $rate_id, 'table_rate' ) !== false && $rate->method_id === 'table_rate' ) {
-            // Inspecciona las propiedades de $rate para verificar detalles
-            $cost = $rate->cost; // Costo actual de este método
-            $label = $rate->label; // Etiqueta del método de envío
-            $id = $rate->id; // ID del método de envío
-
-            // Si encuentras el método de envío gratuito
-            if ( $label === 'Envío gratuito' || $cost == 0 ) {
-                // Aquí puedes guardar o usar el valor activador
-                error_log( "Envío gratuito activado por regla de Table Rate Shipping." );
-            }
-        }
+        return $fragments;
     }
 
-    return $rates;
-}
 
-add_action( 'woocommerce_cart_calculate_fees', 'check_free_shipping_threshold' );
 
-function check_free_shipping_threshold() {
-    $cart_subtotal = WC()->cart->get_subtotal();
-    $shipping_total = WC()->cart->get_shipping_total();
-     
-    // Umbral configurado para envío gratuito en el plugin
-    $free_shipping_threshold = 40000; // Cambia este valor al que configuraste en el plugin
-    error_log($free_shipping_threshold." | ".$cart_subtotal." | ".$shipping_total); 
-}
- 
-add_action('woocommerce_after_cart', 'mostrar_productos_similares_carrito');
+    add_filter( 'woocommerce_package_rates', 'check_free_shipping_trigger', 10, 2 );
 
-function mostrar_productos_similares_carrito() {
-    // Obtén los productos en el carrito
-    $cart_items = WC()->cart->get_cart();
-    $product_ids = array();
+    function check_free_shipping_trigger( $rates, $package ) {
+        foreach ( $rates as $rate_id => $rate ) {
+            // Reemplaza 'free_shipping' con el ID o el nombre del método de envío gratuito configurado
+            if ( strpos( $rate_id, 'table_rate' ) !== false && $rate->method_id === 'table_rate' ) {
+                // Inspecciona las propiedades de $rate para verificar detalles
+                $cost = $rate->cost; // Costo actual de este método
+                $label = $rate->label; // Etiqueta del método de envío
+                $id = $rate->id; // ID del método de envío
 
-    foreach ($cart_items as $item) {
-        $product_ids[] = $item['product_id'];
-    }
-
-    if (!empty($product_ids)) {
-        // Obtén las categorías de los productos en el carrito
-        $categories = array();
-        foreach ($product_ids as $product_id) {
-            $terms = wp_get_post_terms($product_id, 'product_cat', array('fields' => 'ids'));
-            if (!is_wp_error($terms) && !empty($terms)) {
-                $categories = array_merge($categories, $terms);
+                // Si encuentras el método de envío gratuito
+                if ( $label === 'Envío gratuito' || $cost == 0 ) {
+                    // Aquí puedes guardar o usar el valor activador
+                    error_log( "Envío gratuito activado por regla de Table Rate Shipping." );
+                }
             }
         }
 
-        // Asegúrate de que no haya categorías duplicadas
-        $categories = array_unique($categories);
+        return $rates;
+    }
 
-        // Configura los argumentos de la consulta
-        $args = array(
-            'post_type' => 'product',
-            'posts_per_page' => 4, // Cambia este valor si quieres mostrar más productos
-            'post__not_in' => $product_ids, // Excluye los productos ya en el carrito
-            'tax_query' => array(
-                array(
-                    'taxonomy' => 'product_cat',
-                    'field' => 'term_id',
-                    'terms' => $categories,
+    add_action( 'woocommerce_cart_calculate_fees', 'check_free_shipping_threshold' );
+
+    function check_free_shipping_threshold() {
+        $cart_subtotal = WC()->cart->get_subtotal();
+        $shipping_total = WC()->cart->get_shipping_total();
+        
+        // Umbral configurado para envío gratuito en el plugin
+        $free_shipping_threshold = 40000; // Cambia este valor al que configuraste en el plugin
+        error_log($free_shipping_threshold." | ".$cart_subtotal." | ".$shipping_total); 
+    }
+    
+    add_action('woocommerce_after_cart', 'mostrar_productos_similares_carrito');
+
+    function mostrar_productos_similares_carrito() {
+        // Obtén los productos en el carrito
+        $cart_items = WC()->cart->get_cart();
+        $product_ids = array();
+
+        foreach ($cart_items as $item) {
+            $product_ids[] = $item['product_id'];
+        }
+
+        if (!empty($product_ids)) {
+            // Obtén las categorías de los productos en el carrito
+            $categories = array();
+            foreach ($product_ids as $product_id) {
+                $terms = wp_get_post_terms($product_id, 'product_cat', array('fields' => 'ids'));
+                if (!is_wp_error($terms) && !empty($terms)) {
+                    $categories = array_merge($categories, $terms);
+                }
+            }
+
+            // Asegúrate de que no haya categorías duplicadas
+            $categories = array_unique($categories);
+
+            // Configura los argumentos de la consulta
+            $args = array(
+                'post_type' => 'product',
+                'posts_per_page' => 4, // Cambia este valor si quieres mostrar más productos
+                'post__not_in' => $product_ids, // Excluye los productos ya en el carrito
+                'tax_query' => array(
+                    array(
+                        'taxonomy' => 'product_cat',
+                        'field' => 'term_id',
+                        'terms' => $categories,
+                    ),
                 ),
-            ),
-        );
+            );
 
-        // Realiza la consulta
-        $related_products = new WP_Query($args);
+            // Realiza la consulta
+            $related_products = new WP_Query($args);
 
-        // Muestra los productos relacionados
-        if ($related_products->have_posts()) {
-            echo '<div class="productos-similares-wrapper">';
-            echo '<h2 class="productos-similares-titulo">' . __('Productos similares', 'woocommerce') . '</h2>';
-            echo '<ul class="productos-similares products">';
+            // Muestra los productos relacionados
+            if ($related_products->have_posts()) {
+                echo '<div class="productos-similares-wrapper">';
+                echo '<h2 class="productos-similares-titulo">' . __('Productos similares', 'woocommerce') . '</h2>';
+                echo '<ul class="productos-similares products">';
 
-            while ($related_products->have_posts()) {
-                $related_products->the_post();
-                wc_get_template_part('content', 'product');
+                while ($related_products->have_posts()) {
+                    $related_products->the_post();
+                    wc_get_template_part('content', 'product');
+                }
+
+                echo '</ul>';
+                echo '</div>';
             }
 
-            echo '</ul>';
+            wp_reset_postdata();
+        }
+    }
+        
+
+    add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
+
+    /*  remove_action( 'woocommerce_after_single_product_summary', 'woocommerce_output_related_products', 20 ); */
+
+
+    function custom_shipping_method_script() {
+        wp_enqueue_script(
+            'custom-shipping-method',
+            get_stylesheet_directory_uri() . '/assets/js/custom-shipping-method.js', // Ruta correcta del archivo en el tema hijo
+            array('jquery'), // Dependencias
+            null, // Versión
+            true  // Cargar en el footer
+        );
+        
+
+        // Pasar la variable `ajaxurl` a JavaScript
+        wp_localize_script('custom-shipping-method', 'ajaxurl', array(
+            'ajax_url' => admin_url('admin-ajax.php')
+        ));
+    }
+
+    add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
+
+    add_action('woocommerce_after_shipping_rate', 'add_store_address_after_pickup_radio_button', 10, 2);
+
+    function add_store_address_after_pickup_radio_button($method, $index) {
+        // Comprobar si el método de envío es "Retiro en Tienda"
+        if ('pickup_location:0' === $method->id) {
+            // Obtener la dirección de la tienda desde las configuraciones de WooCommerce
+            $store_address = get_option('woocommerce_store_address');
+            $store_city = get_option('woocommerce_store_city');
+            $store_postcode = get_option('woocommerce_store_postcode');
+            $store_country = WC()->countries->countries[get_option('woocommerce_default_country')];
+
+            // Combinar la dirección completa
+            $full_store_address = "{$store_address}, {$store_city}, {$store_postcode}, {$store_country}";
+
+            // Mostrar el texto con la dirección justo después del radio button
+            echo '<div class="woocommerce-store-address">';
+            echo '<p> ' . esc_html($full_store_address) . '</p>';
             echo '</div>';
         }
-
-        wp_reset_postdata();
     }
-}
-    
 
- add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
-
-/*  remove_action( 'woocommerce_after_single_product_summary', 'woocommerce_output_related_products', 20 ); */
-
-
- function custom_shipping_method_script() {
-    wp_enqueue_script(
-        'custom-shipping-method',
-        get_stylesheet_directory_uri() . '/assets/js/custom-shipping-method.js', // Ruta correcta del archivo en el tema hijo
-        array('jquery'), // Dependencias
-        null, // Versión
-        true  // Cargar en el footer
-    );
-    
-
-    // Pasar la variable `ajaxurl` a JavaScript
-    wp_localize_script('custom-shipping-method', 'ajaxurl', array(
-        'ajax_url' => admin_url('admin-ajax.php')
-    ));
-}
-
-add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
-
-add_action('woocommerce_after_shipping_rate', 'add_store_address_after_pickup_radio_button', 10, 2);
-
-function add_store_address_after_pickup_radio_button($method, $index) {
-    // Comprobar si el método de envío es "Retiro en Tienda"
-    if ('pickup_location:0' === $method->id) {
-        // Obtener la dirección de la tienda desde las configuraciones de WooCommerce
-        $store_address = get_option('woocommerce_store_address');
-        $store_city = get_option('woocommerce_store_city');
-        $store_postcode = get_option('woocommerce_store_postcode');
-        $store_country = WC()->countries->countries[get_option('woocommerce_default_country')];
-
-        // Combinar la dirección completa
-        $full_store_address = "{$store_address}, {$store_city}, {$store_postcode}, {$store_country}";
-
-        // Mostrar el texto con la dirección justo después del radio button
-        echo '<div class="woocommerce-store-address">';
-        echo '<p> ' . esc_html($full_store_address) . '</p>';
-        echo '</div>';
-    }
-}
-
-//***CHECKOUT*********//
+//CHECKOUT
 
     // Función unificada para envío de correos
     function enviar_correo_pedido($order_id, $old_status = null, $new_status = null) {
@@ -727,7 +726,7 @@ function add_store_address_after_pickup_radio_button($method, $index) {
 
 
     
-/*****************LOGIN Y REGISTRO************/ 
+//LOGIN Y REGISTRO 
     // Mostrar los campos de nombre, apellido, teléfono, correo y contraseña en el formulario de registro
     /* function custom_woocommerce_registration_fields() {
         ?>
@@ -815,73 +814,73 @@ function add_store_address_after_pickup_radio_button($method, $index) {
 
 
 
- // Redirigir después de un registro exitoso en WooCommerce
-add_action('woocommerce_registration_redirect', 'redirect_after_registration');
+    // Redirigir después de un registro exitoso en WooCommerce
+    add_action('woocommerce_registration_redirect', 'redirect_after_registration');
 
-function redirect_after_registration($redirect) {
-    // Cambia la redirección a la página de Mi Cuenta
-    return wc_get_page_permalink('myaccount');
-}
-
-
-
-function restringir_acceso_registrar() {
-    // Verifica si el usuario está logueado y si la página es "registrar"
-    if (is_user_logged_in() && is_page('registrar')) {
-        wp_redirect(home_url()); // Redirige al inicio o a cualquier otra página
-        exit;
+    function redirect_after_registration($redirect) {
+        // Cambia la redirección a la página de Mi Cuenta
+        return wc_get_page_permalink('myaccount');
     }
-}
-add_action('template_redirect', 'restringir_acceso_registrar');
 
-    
-add_action('wp_footer', 'custom_footer_content');
-function custom_footer_content() {
-    ?>
-   <footer class="custom-footer">
-    <!-- <div class="footer-container">
-        <div class="footer-column">
-            <h3>Ayuda</h3>
-            <ul>
-                <li><a href="#">Centro de ayuda</a></li>
-                <li><a href="#">Seguimiento de mi compra</a></li>
-                <li><a href="#">Formulario de contacto</a></li>
-                <li><a href="#">Bases de concursos</a></li>
-            </ul>
-        </div>
-        <div class="footer-column">
-            <h3>Nosotros</h3>
-            <ul>
-                <li><a href="#">Quiénes somos</a></li>
-                <li><a href="#">Ventas corporativas</a></li>
-                <li><a href="#">SP Labs</a></li>
-                <li><a href="#">Términos y Condiciones</a></li>
-                <li><a href="#">Políticas de privacidad</a></li>
-            </ul>
-        </div>
-        <div class="footer-column">
-            <h3>Comunidad SP</h3>
-            <ul>
-                <li><a href="#">Instagram</a></li>
-                <li><a href="#">SP Labs</a></li>
-                <li><a href="#">Twitch</a></li>
-            </ul>
-        </div>
-    </div>
-    <div class="footer-payment">
-        <h4>Medios de pago</h4>
-        <div class="payment-logos">
-            <img src="path-to-webpay-logo" alt="Webpay">
-            <img src="path-to-mercadopago-logo" alt="Mercado Pago">
-            <img src="path-to-santander-logo" alt="Santander">
-            <img src="path-to-bancoestado-logo" alt="BancoEstado">
-            <img src="path-to-transferencia-logo" alt="Transferencia Bancaria">
-        </div>
-    </div> -->
-    <div class="footer-copyright">
-        © 2025 Tu Empresa. Todos los derechos reservados.
-    </div>
-    </footer>
 
-    <?php
-}
+
+    function restringir_acceso_registrar() {
+        // Verifica si el usuario está logueado y si la página es "registrar"
+        if (is_user_logged_in() && is_page('registrar')) {
+            wp_redirect(home_url()); // Redirige al inicio o a cualquier otra página
+            exit;
+        }
+    }
+    add_action('template_redirect', 'restringir_acceso_registrar');
+
+        
+    add_action('wp_footer', 'custom_footer_content');
+    function custom_footer_content() {
+        ?>
+    <footer class="custom-footer">
+        <!-- <div class="footer-container">
+            <div class="footer-column">
+                <h3>Ayuda</h3>
+                <ul>
+                    <li><a href="#">Centro de ayuda</a></li>
+                    <li><a href="#">Seguimiento de mi compra</a></li>
+                    <li><a href="#">Formulario de contacto</a></li>
+                    <li><a href="#">Bases de concursos</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Nosotros</h3>
+                <ul>
+                    <li><a href="#">Quiénes somos</a></li>
+                    <li><a href="#">Ventas corporativas</a></li>
+                    <li><a href="#">SP Labs</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Políticas de privacidad</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Comunidad SP</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">SP Labs</a></li>
+                    <li><a href="#">Twitch</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-payment">
+            <h4>Medios de pago</h4>
+            <div class="payment-logos">
+                <img src="path-to-webpay-logo" alt="Webpay">
+                <img src="path-to-mercadopago-logo" alt="Mercado Pago">
+                <img src="path-to-santander-logo" alt="Santander">
+                <img src="path-to-bancoestado-logo" alt="BancoEstado">
+                <img src="path-to-transferencia-logo" alt="Transferencia Bancaria">
+            </div>
+        </div> -->
+        <div class="footer-copyright">
+            © 2025 Tu Empresa. Todos los derechos reservados.
+        </div>
+        </footer>
+
+        <?php
+    }
