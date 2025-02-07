@@ -186,6 +186,18 @@ function cambiar_texto_continue_shopping_on_hover() {
 }
 add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
 
+//TIENDA
+
+add_action('pre_get_posts', 'filtrar_productos_publicados_en_tienda');
+
+function filtrar_productos_publicados_en_tienda($query) {
+    if (is_shop() || is_product_category() || is_product_tag()) { // Verifica que sea la página de la tienda o categorías
+        if ($query->is_main_query()) {
+            $query->set('post_status', 'publish');
+        }
+    }
+}
+
 
 //CONTACTO
 
@@ -495,11 +507,11 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
         // Obtén los productos en el carrito
         $cart_items = WC()->cart->get_cart();
         $product_ids = array();
-
+    
         foreach ($cart_items as $item) {
             $product_ids[] = $item['product_id'];
         }
-
+    
         if (!empty($product_ids)) {
             // Obtén las categorías de los productos en el carrito
             $categories = array();
@@ -509,14 +521,15 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
                     $categories = array_merge($categories, $terms);
                 }
             }
-
+    
             // Asegúrate de que no haya categorías duplicadas
             $categories = array_unique($categories);
-
+    
             // Configura los argumentos de la consulta
             $args = array(
                 'post_type' => 'product',
                 'posts_per_page' => 4, // Cambia este valor si quieres mostrar más productos
+                'post_status' => 'publish', // Solo productos publicados
                 'post__not_in' => $product_ids, // Excluye los productos ya en el carrito
                 'tax_query' => array(
                     array(
@@ -526,28 +539,29 @@ add_action('wp_footer', 'cambiar_texto_continue_shopping_on_hover');
                     ),
                 ),
             );
-
+    
             // Realiza la consulta
             $related_products = new WP_Query($args);
-
+    
             // Muestra los productos relacionados
             if ($related_products->have_posts()) {
                 echo '<div class="productos-similares-wrapper">';
                 echo '<h2 class="productos-similares-titulo">' . __('Productos similares', 'woocommerce') . '</h2>';
                 echo '<ul class="productos-similares products">';
-
+    
                 while ($related_products->have_posts()) {
                     $related_products->the_post();
                     wc_get_template_part('content', 'product');
                 }
-
+    
                 echo '</ul>';
                 echo '</div>';
             }
-
+    
             wp_reset_postdata();
         }
     }
+    
         
 
     add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
