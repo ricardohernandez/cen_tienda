@@ -1627,7 +1627,26 @@ ul.products {
   
   }
    
-
+  .related.products ul.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .related.products ul.products li.product {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 0 20px;
+  }
+  
+  @media (min-width: 768px) {
+    .related.products ul.products li.product {
+      width: 20%;
+    }
+  }
+  
 /***FOOTER******/
 
 

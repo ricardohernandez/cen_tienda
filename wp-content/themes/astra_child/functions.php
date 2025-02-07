@@ -552,7 +552,9 @@ function mostrar_productos_similares_carrito() {
     
 
  add_action('wp_enqueue_scripts', 'custom_shipping_method_script');
- 
+
+/*  remove_action( 'woocommerce_after_single_product_summary', 'woocommerce_output_related_products', 20 ); */
+
 
  function custom_shipping_method_script() {
     wp_enqueue_script(
