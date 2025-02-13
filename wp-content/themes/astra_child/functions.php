@@ -651,6 +651,13 @@ function filtrar_productos_publicados_en_tienda($query) {
             );
         }
         
+        $billing_address = $order->get_billing_address_1() . ' ' . $order->get_billing_address_2() . ', ' .
+                   $order->get_billing_city() . ', ' .
+                   $order->get_billing_state() . ', ' .
+                   $order->get_billing_postcode() . ', ' .
+                   $order->get_billing_country();
+
+
         // Datos base comunes
         $data = array(
             'titulo' => 'Detalles de tu Pedido #' . $order_id,
@@ -661,7 +668,7 @@ function filtrar_productos_publicados_en_tienda($query) {
                 'apellido' => $order->get_billing_last_name(),
                 'telefono' => $order->get_billing_phone(),
                 'email' => $order->get_billing_email(),
-                'direccion' => $order->get_formatted_billing_address()
+                'direccion' =>$billing_address
             ),
             'productos' => $productos,
             'total' => formatear_precio_clp($order->get_total()),

@@ -1649,6 +1649,20 @@ ul.products {
     }
     }
 
+    .slider-mobile { 
+        margin-top: 22px;
+     } 
+
+    @media (max-width: 768px) {
+        .slider-desktop { display: none; } 
+    }
+    @media (min-width: 769px) {
+        .slider-mobile { 
+            display: none;
+         } 
+    }
+    
+    
   
 /***FOOTER******/
 

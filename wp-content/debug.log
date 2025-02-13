@@ -2544,3 +2544,523 @@ Stack trace:
 [07-Feb-2025 15:48:16 UTC]   Automatic theme updates starting...
 [07-Feb-2025 15:48:16 UTC]   Automatic theme updates complete.
 [07-Feb-2025 15:48:16 UTC] Automatic updates complete.
+[11-Feb-2025 19:28:08 UTC] 40000 | 4100 | 5000
+[11-Feb-2025 19:28:12 UTC] 40000 | 4100 | 5000
+[11-Feb-2025 19:28:13 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[11-Feb-2025 19:28:18 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:28:18 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[11-Feb-2025 19:28:21 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:28:21 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:28:21 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Wrote backup: woocommerce-es_CL.po -> woocommerce-es_CL-backup-202502111929410.po~" in src/gettext/Compiler.php:75
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/breadcrumbs.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-options/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-email/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/regular-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-sku/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/wc-addons-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-pager.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-thumbnails.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/images/place-holder/place-holder.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/activity-panels-help.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-fields-wrapper.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-information.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-alignment/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/constants.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/attributes/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/tab/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-quantity/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6083.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/shipping-method-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/navigation/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-payment-method-cheque.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/linked-product-list/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-performance.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/leaderboards.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-load-sample-products-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-import-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-homepage-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-tax-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/edit-product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-button-interactivity-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/store-notices.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/components/full-editor-toolbar-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-rtl/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/paragraph-rtl-control/paragraph-rtl-control.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/cart-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/schedule-sale/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/insert-url-menu-item/insert-url-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-alerts.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-large-image-next-previous.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6224.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-checkbox-list.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/actions-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks-classic-template-revert-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/sale-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/upload-files-menu-item/upload-files-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-chips.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/shopping-button-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/number/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/1910.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/command-palette-analytics.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:42 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-label-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:29:45 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:29:45 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:29:45 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Wrote backup: woocommerce-es_CL.po -> woocommerce-es_CL-backup-202502111930050.po~" in src/gettext/Compiler.php:75
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/breadcrumbs.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-options/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-email/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/regular-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-sku/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/wc-addons-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-pager.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-thumbnails.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/images/place-holder/place-holder.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/activity-panels-help.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-fields-wrapper.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-information.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-alignment/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/constants.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/attributes/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/tab/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-quantity/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6083.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/shipping-method-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/navigation/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-payment-method-cheque.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/linked-product-list/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-performance.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/leaderboards.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-load-sample-products-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-import-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-homepage-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-tax-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/edit-product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-button-interactivity-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/store-notices.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/components/full-editor-toolbar-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-rtl/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/paragraph-rtl-control/paragraph-rtl-control.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/cart-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/schedule-sale/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/insert-url-menu-item/insert-url-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-alerts.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-large-image-next-previous.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6224.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-checkbox-list.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/actions-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks-classic-template-revert-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/sale-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/upload-files-menu-item/upload-files-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-chips.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/shopping-button-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/number/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/1910.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/command-palette-analytics.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:05 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-label-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:06 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:30:06 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:30:06 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:30:31 UTC] [Loco.debug] "Wrote backup: woocommerce-es_CL.po -> woocommerce-es_CL-backup-202502111930310.po~" in src/gettext/Compiler.php:75
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/breadcrumbs.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-options/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-email/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/regular-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-sku/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/wc-addons-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-pager.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-thumbnails.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/images/place-holder/place-holder.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/activity-panels-help.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-fields-wrapper.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-information.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-alignment/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/constants.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/attributes/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/tab/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-quantity/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6083.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/shipping-method-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/navigation/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-payment-method-cheque.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/linked-product-list/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-performance.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/leaderboards.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-load-sample-products-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-import-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-homepage-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-tax-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/edit-product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-button-interactivity-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/store-notices.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/components/full-editor-toolbar-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-rtl/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/paragraph-rtl-control/paragraph-rtl-control.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/cart-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/schedule-sale/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/insert-url-menu-item/insert-url-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-alerts.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-large-image-next-previous.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6224.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-checkbox-list.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/actions-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks-classic-template-revert-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/sale-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/upload-files-menu-item/upload-files-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-chips.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/shopping-button-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/number/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/1910.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/command-palette-analytics.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:30:32 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-label-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Wrote backup: woocommerce-es_CL.po -> woocommerce-es_CL-backup-202502111931490.po~" in src/gettext/Compiler.php:75
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/breadcrumbs.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-options/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-email/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/regular-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-items-counter-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-sku/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/wc-addons-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-pager.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-thumbnails.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/images/place-holder/place-holder.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/activity-panels-help.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-fields-wrapper.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/order-confirmation-additional-information.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-alignment/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/constants.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/attributes/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/tab/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/inventory-quantity/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6083.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/shipping-method-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/navigation/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-payment-method-cheque.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/linked-product-list/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-performance.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/leaderboards.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-load-sample-products-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-import-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-homepage-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-product-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/onboarding-tax-notice.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/edit-product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/product-page.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-price.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-button-interactivity-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/store-notices.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/description/components/full-editor-toolbar-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/toolbar/toolbar-button-rtl/index.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/summary/paragraph-rtl-control/paragraph-rtl-control.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/cart-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:49 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/schedule-sale/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/variation-items/variable-product-tour.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/insert-url-menu-item/insert-url-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/store-alerts.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-gallery-large-image-next-previous.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/6224.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-average-rating.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-checkbox-list.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/actions-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/checkout-blocks/terms-style.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/text-area/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/wc-blocks-classic-template-revert-button.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/sale-price/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/product-fields/downloads/upload-files-menu-item/upload-files-menu-item.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/product-filter-chips.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/shopping-button-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/product-editor/blocks/generic/number/edit.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/chunks/1910.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/admin/wp-admin-scripts/command-palette-analytics.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:50 UTC] [Loco.debug] "Skipping JSON for assets/client/blocks/mini-cart-contents-block/title-label-frontend.js; no translations" in src/gettext/Compiler.php:203
+[11-Feb-2025 19:31:51 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:31:51 UTC] 40000 | 4100 | 0
+[11-Feb-2025 19:31:51 UTC] 40000 | 4100 | 0
+[12-Feb-2025 01:01:58 UTC] PHP Warning:  mysqli_real_connect(): (HY000/2002): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\wordpress\wp-includes\class-wpdb.php on line 1982
+[12-Feb-2025 03:00:25 UTC] 40000 | 13000 | 5000
+[12-Feb-2025 03:00:26 UTC] Automatic updates starting...
+[12-Feb-2025 03:00:27 UTC]   Automatic plugin updates starting...
+[12-Feb-2025 03:00:27 UTC]   Automatic plugin updates complete.
+[12-Feb-2025 03:00:27 UTC]   Automatic theme updates starting...
+[12-Feb-2025 03:00:27 UTC]   Automatic theme updates complete.
+[12-Feb-2025 03:00:27 UTC] Automatic updates complete.
+[12-Feb-2025 03:01:43 UTC] Automatic updates starting...
+[12-Feb-2025 03:01:43 UTC]   Automatic plugin updates starting...
+[12-Feb-2025 03:01:43 UTC]   Automatic plugin updates complete.
+[12-Feb-2025 03:01:43 UTC]   Automatic theme updates starting...
+[12-Feb-2025 03:01:43 UTC]   Automatic theme updates complete.
+[12-Feb-2025 03:01:43 UTC] Automatic updates complete.
+[12-Feb-2025 05:15:27 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:15:39 UTC] 40000 | 35000 | 0
+[12-Feb-2025 05:15:43 UTC] 40000 | 35000 | 0
+[12-Feb-2025 05:15:44 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:15:49 UTC] 40000 | 25000 | 0
+[12-Feb-2025 05:15:51 UTC] 40000 | 25000 | 0
+[12-Feb-2025 05:15:51 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:15:55 UTC] 40000 | 24000 | 0
+[12-Feb-2025 05:15:57 UTC] 40000 | 24000 | 0
+[12-Feb-2025 05:15:57 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:16:01 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:04 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:04 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:16:07 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:07 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:16:15 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:15 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:15 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:27 UTC] 40000 | 22000 | 0
+[12-Feb-2025 05:16:27 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:18:02 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:07 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:07 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 05:18:17 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:17 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:17 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:40 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:40 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:40 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:18:44 UTC] Correo enviado exitosamente para pedido #703
+[12-Feb-2025 05:28:19 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:28:19 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:28:19 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:28:23 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:28:23 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:54:58 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:54:58 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:54:58 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:55:10 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:55:10 UTC] 40000 | 23000 | 0
+[12-Feb-2025 05:55:10 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:05:21 UTC] PHP Fatal error:  Uncaught TypeError: Transbank\WooCommerce\WebpayRest\Helpers\TransactionResponseHandler::handleErrorFlow(): Argument #1 ($token) must be of type string, null given, called in C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php on line 110 and defined in C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php:161
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php(110): Transbank\WooCommerce\WebpayRest\Helpers\TransactionResponseHandler->handleErrorFlow(NULL, NULL)
+#1 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Controllers\ResponseController.php(63): Transbank\WooCommerce\WebpayRest\Helpers\TransactionResponseHandler->handleRequestFromTbkReturn(Array)
+#2 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\PaymentGateways\WC_Gateway_Transbank_Webpay_Plus_REST.php(228): Transbank\WooCommerce\WebpayRest\Controllers\ResponseController->response('GET', Array)
+#3 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Transbank\WooCommerce\WebpayRest\PaymentGateways\WC_Gateway_Transbank_Webpay_Plus_REST->check_ipn_response('')
+#4 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Utilities\LegacyRestApiStub.php(162): do_action('woocommerce_api...')
+#7 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Utilities\LegacyRestApiStub.php(91): Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::maybe_process_wc_api_query_var()
+#8 [internal function]: Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::parse_legacy_rest_api_request(Object(WP))
+#9 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Traits\AccessiblePrivateMethods.php(178): call_user_func_array(Array, Array)
+#10 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::__callStatic('parse_legacy_re...', Array)
+#11 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#12 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(565): WP_Hook->do_action(Array)
+#13 C:\xampp\htdocs\wordpress\wp-includes\class-wp.php(418): do_action_ref_array('parse_request', Array)
+#14 C:\xampp\htdocs\wordpress\wp-includes\class-wp.php(813): WP->parse_request('')
+#15 C:\xampp\htdocs\wordpress\wp-includes\functions.php(1336): WP->main('')
+#16 C:\xampp\htdocs\wordpress\wp-blog-header.php(16): wp()
+#17 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#18 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php on line 161
+[12-Feb-2025 06:06:08 UTC] Error de evento de reprogramación de cron para el hook: action_scheduler_run_queue. Código de error: could_not_set. Mensaje de error: No se ha podido guardar la lista de eventos del cron.. Datos: {"schedule":"every_minute","args":["WP Cron"],"interval":60}
+[12-Feb-2025 06:06:16 UTC] PHP Fatal error:  Uncaught TypeError: Transbank\WooCommerce\WebpayRest\Helpers\TransactionResponseHandler::handleErrorFlow(): Argument #1 ($token) must be of type string, null given, called in C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php on line 110 and defined in C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php:161
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php(110): Transbank\WooCommerce\WebpayRest\Helpers\TransactionResponseHandler->handleErrorFlow(NULL, NULL)
+#1 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Controllers\ResponseController.php(63): Transbank\WooCommerce\WebpayRest\Helpers\TransactionResponseHandler->handleRequestFromTbkReturn(Array)
+#2 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\PaymentGateways\WC_Gateway_Transbank_Webpay_Plus_REST.php(228): Transbank\WooCommerce\WebpayRest\Controllers\ResponseController->response('GET', Array)
+#3 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Transbank\WooCommerce\WebpayRest\PaymentGateways\WC_Gateway_Transbank_Webpay_Plus_REST->check_ipn_response('')
+#4 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#5 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#6 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Utilities\LegacyRestApiStub.php(162): do_action('woocommerce_api...')
+#7 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Utilities\LegacyRestApiStub.php(91): Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::maybe_process_wc_api_query_var()
+#8 [internal function]: Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::parse_legacy_rest_api_request(Object(WP))
+#9 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Traits\AccessiblePrivateMethods.php(178): call_user_func_array(Array, Array)
+#10 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::__callStatic('parse_legacy_re...', Array)
+#11 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#12 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(565): WP_Hook->do_action(Array)
+#13 C:\xampp\htdocs\wordpress\wp-includes\class-wp.php(418): do_action_ref_array('parse_request', Array)
+#14 C:\xampp\htdocs\wordpress\wp-includes\class-wp.php(813): WP->parse_request('')
+#15 C:\xampp\htdocs\wordpress\wp-includes\functions.php(1336): WP->main('')
+#16 C:\xampp\htdocs\wordpress\wp-blog-header.php(16): wp()
+#17 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#18 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Helpers\TransactionResponseHandler.php on line 161
+[12-Feb-2025 06:08:06 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:06 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:06 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:12 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:13 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:31 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:31 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:08:31 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:39 UTC] Correo enviado exitosamente para pedido #703
+[12-Feb-2025 06:10:41 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:41 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:41 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:55 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:55 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:55 UTC] 40000 | 23000 | 0
+[12-Feb-2025 06:10:56 UTC] Correo enviado exitosamente para pedido #704
+[12-Feb-2025 06:11:52 UTC] Correo enviado exitosamente para pedido #704
+[12-Feb-2025 06:11:54 UTC] 40000 | 0 | 0
+[12-Feb-2025 07:12:00 UTC] 40000 | 0 | 0
+[12-Feb-2025 07:12:52 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:06 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:07 UTC] PHP Warning:  Undefined array key "CL:CL-RM" in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 599
+[12-Feb-2025 07:13:12 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:12 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:12 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:19 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:19 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:19 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:13:21 UTC] Correo enviado exitosamente para pedido #705
+[12-Feb-2025 07:14:55 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:14:55 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:14:55 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:14:58 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:14:58 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:02 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:02 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:02 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:34 UTC] Correo enviado exitosamente para pedido #705
+[12-Feb-2025 07:15:37 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:37 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:37 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:43 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:43 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:43 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:15:44 UTC] Correo enviado exitosamente para pedido #706
+[12-Feb-2025 07:16:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Automattic\WooCommerce\Admin\Overrides\Order::get_billing_address() in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php:664
+Stack trace:
+#0 C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php(737): enviar_correo_pedido(706, 'pending', 'cancelled')
+#1 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(326): {closure}(706, 'pending', 'cancelled')
+#2 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#3 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-order.php(421): do_action('woocommerce_ord...', 706, 'pending', 'cancelled', Object(WC_Order))
+#5 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-order.php(253): WC_Order->status_transition()
+#6 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\includes\class-wc-order.php(365): WC_Order->save()
+#7 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Controllers\ResponseController.php(240): WC_Order->update_status('cancelled')
+#8 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\Controllers\ResponseController.php(83): Transbank\WooCommerce\WebpayRest\Controllers\ResponseController->setOrderAsCancelledByUser(Object(WC_Order), Object(stdClass))
+#9 C:\xampp\htdocs\wordpress\wp-content\plugins\transbank-webpay-plus-rest\src\PaymentGateways\WC_Gateway_Transbank_Webpay_Plus_REST.php(228): Transbank\WooCommerce\WebpayRest\Controllers\ResponseController->response('GET', Array)
+#10 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Transbank\WooCommerce\WebpayRest\PaymentGateways\WC_Gateway_Transbank_Webpay_Plus_REST->check_ipn_response('')
+#11 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#12 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#13 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Utilities\LegacyRestApiStub.php(162): do_action('woocommerce_api...')
+#14 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Utilities\LegacyRestApiStub.php(91): Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::maybe_process_wc_api_query_var()
+#15 [internal function]: Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::parse_legacy_rest_api_request(Object(WP))
+#16 C:\xampp\htdocs\wordpress\wp-content\plugins\woocommerce\src\Internal\Traits\AccessiblePrivateMethods.php(178): call_user_func_array(Array, Array)
+#17 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(324): Automattic\WooCommerce\Internal\Utilities\LegacyRestApiStub::__callStatic('parse_legacy_re...', Array)
+#18 C:\xampp\htdocs\wordpress\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#19 C:\xampp\htdocs\wordpress\wp-includes\plugin.php(565): WP_Hook->do_action(Array)
+#20 C:\xampp\htdocs\wordpress\wp-includes\class-wp.php(418): do_action_ref_array('parse_request', Array)
+#21 C:\xampp\htdocs\wordpress\wp-includes\class-wp.php(813): WP->parse_request('')
+#22 C:\xampp\htdocs\wordpress\wp-includes\functions.php(1336): WP->main('')
+#23 C:\xampp\htdocs\wordpress\wp-blog-header.php(16): wp()
+#24 C:\xampp\htdocs\wordpress\index.php(17): require('C:\\xampp\\htdocs...')
+#25 {main}
+  thrown in C:\xampp\htdocs\wordpress\wp-content\themes\astra_child\functions.php on line 664
+[12-Feb-2025 07:17:02 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:17:02 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:17:03 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:18:57 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:18:57 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:18:57 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:18:58 UTC] Correo enviado exitosamente para pedido #707
+[12-Feb-2025 07:19:47 UTC] Correo enviado exitosamente para pedido #707
+[12-Feb-2025 07:19:49 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:19:49 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:19:49 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:20:58 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:20:58 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:20:59 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:21:00 UTC] Correo enviado exitosamente para pedido #708
+[12-Feb-2025 07:22:45 UTC] Correo enviado exitosamente para pedido #708
+[12-Feb-2025 07:22:47 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:22:47 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:22:48 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:00 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:00 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:00 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:00 UTC] Correo enviado exitosamente para pedido #709
+[12-Feb-2025 07:24:31 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:31 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:31 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:36 UTC] 40000 | 12000 | 0
+[12-Feb-2025 07:24:36 UTC] 40000 | 12000 | 0
+[12-Feb-2025 16:22:02 UTC] Automatic updates starting...
+[12-Feb-2025 16:22:03 UTC]   Automatic plugin updates starting...
+[12-Feb-2025 16:22:03 UTC]   Automatic plugin updates complete.
+[12-Feb-2025 16:22:04 UTC]   Automatic theme updates starting...
+[12-Feb-2025 16:22:04 UTC]   Automatic theme updates complete.
+[12-Feb-2025 16:22:04 UTC] Automatic updates complete.
+[13-Feb-2025 03:25:36 UTC] Automatic updates starting...
+[13-Feb-2025 03:25:38 UTC]   Automatic plugin updates starting...
+[13-Feb-2025 03:25:38 UTC]   Automatic plugin updates complete.
+[13-Feb-2025 03:25:38 UTC]   Automatic theme updates starting...
+[13-Feb-2025 03:25:38 UTC]   Automatic theme updates complete.
+[13-Feb-2025 03:25:38 UTC] Automatic updates complete.
+[13-Feb-2025 03:35:52 UTC] 40000 | 12000 | 5000

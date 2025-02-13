@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-21 17:33+0000\n"
+"PO-Revision-Date: 2025-02-11 19:31+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -14282,7 +14282,7 @@ msgstr ""
 #: assets/client/blocks/checkout.js:13
 #: assets/client/blocks/order-confirmation-create-account.js:4
 msgid "Create an account with %s"
-msgstr ""
+msgstr "Crear cuenta %s"
 
 #: templates/checkout/form-billing.php:53
 msgid "Create an account?"
@@ -61181,7 +61181,7 @@ msgstr "Has agregado los detalles de la tienda"
 #: assets/client/blocks/checkout-blocks/contact-information-frontend.js:1
 #: assets/client/blocks/checkout.js:12
 msgid "You are currently checking out as a guest."
-msgstr ""
+msgstr "Actualmente estás realizando el pago como invitado."
 
 #. translators: 1: Missing arguments list.
 #: src/Internal/Admin/ProductForm/Field.php:41
