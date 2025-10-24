@@ -1,28 +1,51 @@
+# WordPress .gitignore para Portfolio
+
+# Archivos de configuración sensibles (incluir versiones demo en portfolio)
+# wp-config.php
+
+# WordPress core
 /vendor/
-wp-content/debug.log
-
-# Ignorar todo excepto archivos esenciales
-*
-
-# Permitir wp-content y sus subdirectorios
+wp-admin/
+wp-includes/
+*.php
 !wp-content/
-wp-content/advanced-cache.php
+
+# Uploads y medios de usuarios
+wp-content/uploads/*
+!wp-content/uploads/.htaccess
+wp-content/uploads/2024/
+wp-content/uploads/2025/
+
+# Logs y cache
+wp-content/debug.log
 wp-content/cache/
 wp-content/backups/
-wp-content/uploads/
 wp-content/upgrade/
+wp-content/advanced-cache.php
+wp-content/uploads/wc-logs/
+wp-content/uploads/cartflows-logs/
 
-# Configuración local o dependencias temporales (servidor)
+# WooCommerce uploads temporales
+wp-content/uploads/woocommerce_uploads/
+
+# IDE
 .idea/
 .vscode/
+*.sublime-*
+
+# Dependencias
+node_modules/
+vendor/
+
+# Logs y temporales
 *.log
 *.sql
 *.sql.gz
-node_modules/
-vendor/
 .env
 
-# Configuración estándar
-<none>`
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
 
 
